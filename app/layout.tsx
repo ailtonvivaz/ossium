@@ -172,6 +172,7 @@ export default function RootLayout({
         />
         {/* dns-prefetch only — scripts themselves load after idle when consented */}
         <link rel="dns-prefetch" href="https://cloud.umami.is" />
+        <link rel="dns-prefetch" href="https://app.datasite.sh" />
         <link rel="dns-prefetch" href="https://embed.tawk.to" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.clarity.ms" />
