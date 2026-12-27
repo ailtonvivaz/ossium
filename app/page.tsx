@@ -30,9 +30,9 @@ export const generateMetadata = async (): Promise<Metadata> => {
       images: [
         {
           url: ogImage,
-          width: 1200,
-          height: 630,
-          alt: "ossium — Fast open source discovery and contribution platform",
+          width: 1672,
+          height: 941,
+          alt: "Ossium open-source discovery homepage shown in a browser window",
         },
       ],
       locale: "en_US",

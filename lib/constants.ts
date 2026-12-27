@@ -5,7 +5,7 @@ export const APP_CONFIG = {
   name: "ossium",
   description:
     "Discover and track GitHub repositories, issues, and open source opportunities",
-  defaultOgImage: "/demo/oss_og-toposspage.png",
+  defaultOgImage: "/og/ossium-open-graph.png",
 } as const;
 
 export const SOCIAL_URLS = {
