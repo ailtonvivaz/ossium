@@ -4,9 +4,7 @@ import clsx from "clsx";
 import {
   AlertCircle,
   BadgeCheck,
-  Bell,
   Bookmark,
-  Bot,
   Briefcase,
   Building2,
   ChartNoAxesCombined,
@@ -28,7 +26,7 @@ import {
 import { isMarketplaceEnabled } from "@/lib/feature-flags";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 
 /** Active-item side tick */
 const ACCENT = "#E7E6E8";
@@ -203,15 +201,15 @@ export default function NavLinks({
   isAuthLoading?: boolean;
 }) {
   const pathname = usePathname();
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+  const mounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false,
+  );
 
   return (
     <div
-      className={`sm:flex flex-col mt-16 sm:mt-10 gap-5 sm:px-0.5 py-1 ${isOpen ? "" : "hidden"}`}
+      className={`${isOpen ? "flex" : "hidden"} flex-col mt-16 md:mt-8 gap-5 sm:px-0.5 py-1`}
     >
       {navLinks.map((group) => (
         <div key={group.title} className="space-y-1">

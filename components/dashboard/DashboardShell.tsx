@@ -29,7 +29,7 @@ export default function DashboardShell({ children }: DashboardShellProps) {
                     isAuthenticated={isAuthenticated}
                     isAuthLoading={isAuthLoading}
                 />
-                <main className="grow w-full pt-14 overflow-y-auto overflow-x-hidden bg-transparent relative">
+                <main className="grow w-full pt-2 overflow-y-auto overflow-x-hidden bg-transparent relative">
                     <PageTransition force>{children}</PageTransition>
                 </main>
             </div>

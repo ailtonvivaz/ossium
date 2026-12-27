@@ -98,6 +98,7 @@ export default function Sidenav({
         className={`md:hidden fixed inset-y-0 left-0 w-64 sm:w-72 flex flex-col border-r border-neutral-800/50 bg-[#0E0F10]/50 backdrop-blur-sm z-40 transform transition-transform duration-300 ease-in-out ${isOpen ? 'translate-x-0' : '-translate-x-full'}`}
       >
         <button
+          type="button"
           onClick={onClose}
           className="bg-[#0E0F10]/80 absolute top-4 right-4 p-1.5 flex items-center justify-center text-white hover:bg-[#0E0F10]/80 rounded-md transition"
           aria-label="Close menu"
@@ -128,14 +129,16 @@ export default function Sidenav({
       </aside>
 
       <aside
-        className={`hidden md:flex flex-col pt-10 shrink-0 transition-all duration-300 ease-in-out border-r border-neutral-800/50 bg-[#0E0F10]/95 backdrop-blur-sm relative overflow-visible ${collapsed ? 'w-16' : 'w-64'} `}
+        className={`hidden md:flex flex-col pt-4 shrink-0 transition-all duration-300 ease-in-out border-r border-neutral-800/50 bg-[#0E0F10]/95 backdrop-blur-sm relative overflow-visible ${collapsed ? 'w-16' : 'w-64'} `}
       >
         <div className="absolute top-0 right-0 w-[0.05rem] h-full bg-[#0E0F10]/80" />
 
         <button
+          type="button"
           onClick={() => setCollapsed((prev) => !prev)}
-          className="absolute top-[calc(5rem-2px)] right-3 z-20 p-1.5 cursor-pointer rounded-md text-neutral-400 hover:text-neutral-200 hover:bg-white/[0.05] transition"
+          className="absolute top-3 right-3 z-20 p-1.5 cursor-pointer rounded-md text-neutral-400 hover:text-neutral-200 hover:bg-white/[0.05] transition"
           aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}
+          aria-expanded={!collapsed}
         >
           {collapsed ? (
             <PanelLeftOpen className="w-5 h-5" />
@@ -145,7 +148,7 @@ export default function Sidenav({
         </button>
 
         <div className="flex h-full flex-col justify-between overflow-x-visible">
-          <nav className={`w-full grow ${collapsed ? 'mt-6' : ''} overflow-y-auto scrollbar-custom`} role="navigation" aria-label="Sidebar">
+          <nav className="w-full grow overflow-y-auto scrollbar-custom" role="navigation" aria-label="Sidebar">
             <div className="px-4">
               <NavLinks
                 isOpen={true}

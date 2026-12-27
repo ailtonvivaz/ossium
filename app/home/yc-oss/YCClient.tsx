@@ -4,7 +4,7 @@ import Select from "@/components/ui/Select";
 import { BadgeCheck, Building2, ChevronLeft, ChevronRight, ExternalLink, MapPin, Users } from 'lucide-react';
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 const ITEMS_PER_PAGE = 30;
 
@@ -74,9 +74,11 @@ export default function YCClient() {
     const [isLoading, setIsLoading] = useState(true);
     const [error, setError] = useState<string | null>(null);
     const [query, setQuery] = useState('');
-    const [batch, setBatch] = useState('');
+    const [batchFilter, setBatchFilter] = useState<string[]>([]);
+    const [batchDropdownOpen, setBatchDropdownOpen] = useState(false);
     const [stage, setStage] = useState('');
     const [currentPage, setCurrentPage] = useState(1);
+    const batchDropdownRef = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
         let ignore = false;
@@ -155,15 +157,41 @@ export default function YCClient() {
                 company.one_liner?.toLowerCase().includes(q) ||
                 company.tags?.some((t) => t.toLowerCase().includes(q)) ||
                 company.all_locations?.toLowerCase().includes(q);
-            const matchesBatch = batch === "" || company.batch === batch;
+            const matchesBatch =
+                batchFilter.length === 0 || batchFilter.includes(company.batch);
             const matchesStage = stage === "" || company.stage === stage;
             return matchesQuery && matchesBatch && matchesStage;
         });
-    }, [query, batch, stage, companies]);
+    }, [query, batchFilter, stage, companies]);
+
+    const handleBatchToggle = (value: string) => {
+        setBatchFilter((prev) =>
+            prev.includes(value) ? prev.filter((b) => b !== value) : [...prev, value]
+        );
+        setCurrentPage(1);
+    };
 
     useEffect(() => {
-        setCurrentPage(1);
-    }, [query, batch, stage]);
+        const handleClickOutside = (event: MouseEvent) => {
+            if (
+                batchDropdownRef.current &&
+                !batchDropdownRef.current.contains(event.target as Node)
+            ) {
+                setBatchDropdownOpen(false);
+            }
+        };
+        const handleKeyDown = (event: KeyboardEvent) => {
+            if (event.key === 'Escape') {
+                setBatchDropdownOpen(false);
+            }
+        };
+        document.addEventListener('mousedown', handleClickOutside);
+        document.addEventListener('keydown', handleKeyDown);
+        return () => {
+            document.removeEventListener('mousedown', handleClickOutside);
+            document.removeEventListener('keydown', handleKeyDown);
+        };
+    }, []);
 
     const totalPages = Math.max(1, Math.ceil(filteredCompanies.length / ITEMS_PER_PAGE));
     const safePage = Math.min(currentPage, totalPages);
@@ -205,7 +233,10 @@ export default function YCClient() {
                             <input
                                 type="text"
                                 value={query}
-                                onChange={(e) => setQuery(e.target.value)}
+                                onChange={(e) => {
+                                    setQuery(e.target.value);
+                                    setCurrentPage(1);
+                                }}
                                 placeholder="Search YC open source companies..."
                                 aria-label="Search companies"
                                 className="pl-8 pr-2 py-1 w-full text-sm text-neutral-500 tracking-tight border-2 bg-transparent focus:outline-none focus:ring-1 transition"
@@ -218,16 +249,67 @@ export default function YCClient() {
                     </div>
 
                     <div className="flex flex-col sm:flex-row gap-3">
-                        <Select
-                            value={batch}
-                            onChange={(e) => setBatch(e.target.value)}
-                            options={allBatches.map((b) => ({ value: b, label: b }))}
-                            placeholder="All Batches"
-                        />
+                        <div className="relative" ref={batchDropdownRef}>
+                            <button
+                                className="bg-neutral-800/50 border border-neutral-700/50 px-4 py-2 text-neutral-300 text-sm focus:outline-none focus:ring-1 focus:ring-neutral-500/50 focus:ring-offset-0 transition flex items-center gap-2 min-w-35 justify-between w-full sm:w-auto"
+                                onClick={() => setBatchDropdownOpen((open) => !open)}
+                                type="button"
+                                title="Filter by YC batch"
+                                aria-expanded={batchDropdownOpen}
+                                aria-controls="yc-batch-options"
+                            >
+                                <span>
+                                    {batchFilter.length === 0
+                                        ? 'All Batches'
+                                        : `${batchFilter.length} Batch${batchFilter.length > 1 ? 'es' : ''}`}
+                                </span>
+                                <svg
+                                    className={`w-4 h-4 transition-transform ${batchDropdownOpen ? 'rotate-180' : ''}`}
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        strokeLinecap="round"
+                                        strokeLinejoin="round"
+                                        strokeWidth={2}
+                                        d="M19 9l-7 7-7-7"
+                                    />
+                                </svg>
+                            </button>
+                            {batchDropdownOpen && (
+                                <div
+                                    id="yc-batch-options"
+                                    role="group"
+                                    aria-label="YC batches"
+                                    className="absolute top-full left-0 mt-1 bg-[#181819] border border-neutral-700/50 rounded-lg shadow-xl z-50 min-w-50 max-h-75 overflow-y-auto"
+                                >
+                                    <div className="p-2">
+                                        {allBatches.map((b) => (
+                                            <label
+                                                key={b}
+                                                className="flex items-center gap-2 px-3 py-2 hover:bg-neutral-800/50 cursor-pointer transition text-sm"
+                                            >
+                                                <input
+                                                    type="checkbox"
+                                                    checked={batchFilter.includes(b)}
+                                                    onChange={() => handleBatchToggle(b)}
+                                                    className="w-4 h-4 accent-orange-500"
+                                                />
+                                                <span className="text-neutral-300">{b}</span>
+                                            </label>
+                                        ))}
+                                    </div>
+                                </div>
+                            )}
+                        </div>
 
                         <Select
                             value={stage}
-                            onChange={(e) => setStage(e.target.value)}
+                            onChange={(e) => {
+                                setStage(e.target.value);
+                                setCurrentPage(1);
+                            }}
                             options={allStages.map((s) => ({ value: s, label: s }))}
                             placeholder="All Stages"
                         />
