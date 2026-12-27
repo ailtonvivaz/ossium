@@ -1,0 +1,195 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1751963470948,
+      "tag": "0000_natural_ender_wiggin",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1764832712224,
+      "tag": "0001_dapper_rictor",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1764911268229,
+      "tag": "0002_watery_loki",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1764912048140,
+      "tag": "0003_dazzling_mantis",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1765195705622,
+      "tag": "0004_clammy_blink",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1765378164027,
+      "tag": "0005_remarkable_peter_parker",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1765378164028,
+      "tag": "0006_add_is_valid_for_leaderboard",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1765626282551,
+      "tag": "0007_nebulous_nico_minoru",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1765725344944,
+      "tag": "0008_flat_mongu",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1765726628581,
+      "tag": "0009_conscious_zarek",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1765727644523,
+      "tag": "0010_useful_gertrude_yorkes",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1765806055546,
+      "tag": "0011_foamy_justin_hammer",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1765807149511,
+      "tag": "0012_windy_wraith",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1765888128474,
+      "tag": "0013_powerful_blackheart",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1765892637000,
+      "tag": "0014_majestic_psylocke",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1780636931401,
+      "tag": "0015_pretty_scarecrow",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1780639471524,
+      "tag": "0016_hot_harrier",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1780642647297,
+      "tag": "0017_add_forum_social",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1780672160344,
+      "tag": "0018_eager_tinkerer",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1783656251499,
+      "tag": "0019_public_tempest",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1784200000000,
+      "tag": "0022_add_oss_submission",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1785200000000,
+      "tag": "0033_session_tracking",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1787115299472,
+      "tag": "0022_chilly_phil_sheldon",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1787123503901,
+      "tag": "0023_fuzzy_morg",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1787456859117,
+      "tag": "0024_subscription_model",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "7",
+      "when": 1788596401783,
+      "tag": "0025_slimy_winter_soldier",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1795589755238,
+      "tag": "0026_remove_calendar_and_ads",
+      "breakpoints": true
+    }
+  ]
+}

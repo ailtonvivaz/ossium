@@ -1,0 +1,18 @@
+# Local Workers secrets only. Copy to .dev.vars and use test credentials.
+# .env.local contains build-time NEXT_PUBLIC_* values; never put secrets there.
+# Override Hyperdrive's local URL without changing the committed placeholder:
+CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE=postgres://postgres:postgres@127.0.0.1:5432/postgres
+BETTER_AUTH_SECRET=replace-with-at-least-32-random-characters
+GOOGLE_CLIENT_ID=replace-local-google-client
+GOOGLE_CLIENT_SECRET=replace-local-google-secret
+GITHUB_CLIENT_ID=replace-local-github-client
+GITHUB_CLIENT_SECRET=replace-local-github-secret
+CRON_SECRET=replace-with-a-random-local-secret
+RESEND_API_KEY=re_replace
+RESEND_FROM_EMAIL=help@mail.ossium.in
+CLOUDINARY_CLOUD_NAME=replace
+CLOUDINARY_API_KEY=replace
+CLOUDINARY_API_SECRET=replace
+GITHUB_TOKEN=
+OPENROUTER_API_KEY=
+ADMIN_EMAILS=

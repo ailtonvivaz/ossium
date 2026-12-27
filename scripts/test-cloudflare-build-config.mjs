@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { selectBuildSettings, assertGeneratedBuild } from './cloudflare-build-config.mjs';
+
+const config = JSON.parse(fs.readFileSync('wrangler.jsonc', 'utf8'));
+const defaults = selectBuildSettings(config, undefined, {});
+assert.equal(defaults.environment, 'production');
+assert.equal(defaults.settings.name, 'ossium');
+assert.equal(defaults.publicVariables.NEXT_PUBLIC_APP_URL, 'https://ossium.in');
+assert.equal(selectBuildSettings(config, undefined, {CI:'true', WRANGLER_CI_OVERRIDE_NAME:'ossium'}).environment,'production');
+assert.equal(selectBuildSettings(config, undefined, {CI:'true', WRANGLER_CI_OVERRIDE_NAME:'ossium-preview'}).environment,'preview');
+assert.equal(selectBuildSettings(config, undefined, {CLOUDFLARE_ENV:'preview'}).environment,'preview');
+assert.equal(selectBuildSettings(config, 'production', {CLOUDFLARE_ENV:'preview'}).environment,'production');
+assert.equal(selectBuildSettings(config, 'local', {}).settings.vars.APP_ENV,'local');
+assert.throws(()=>selectBuildSettings(config, 'local', {CI:'true'}),/placeholder/);
+assert.throws(()=>selectBuildSettings(config, 'preview', {WRANGLER_CI_OVERRIDE_NAME:'ossium'}),/does not match/);
+const bad=structuredClone(config);
+bad.env.production.kv_namespaces[0].id='0'.repeat(32);
+assert.throws(()=>selectBuildSettings(bad, 'production', {}),/real production KV IDs/);
+assert.throws(()=>assertGeneratedBuild({...config,env:undefined},defaults),/does not match/);
+assertGeneratedBuild({...defaults.settings},defaults);
+assert.throws(()=>assertGeneratedBuild({...defaults.settings,vars:{...defaults.settings.vars,NEXT_PUBLIC_APP_URL:'http://localhost:3000'}},defaults),/does not match/);
+console.log('Cloudflare default/explicit/CI environment selection and placeholder/flattened-config guards passed');

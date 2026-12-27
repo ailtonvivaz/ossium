@@ -1,0 +1,643 @@
+@import "tailwindcss";
+
+/* Satoshi display font (loaded via CDNfonts) */
+:root {
+  --font-display: "Satoshi", system-ui, sans-serif;
+}
+
+/* Global Inter 500 for all home content */
+.home-content {
+  font-family: var(--font-inter), "Inter Fallback", system-ui, sans-serif;
+  font-weight: 500;
+  color: lab(91.068 0 0);
+}
+
+/**
+ * Shared landing section content width (mirrors <Container />).
+ * max-width 1280px, centered, consistent horizontal padding.
+ * Use for full-bleed sections: put backgrounds on the section,
+ * nest .section-container (or <Container>) around content only.
+ */
+.section-container {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1.5rem; /* px-6 */
+}
+
+@media (min-width: 768px) {
+  .section-container {
+    padding-inline: 2rem; /* md:px-8 */
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-container {
+    padding-inline: 3rem; /* lg:px-12 */
+  }
+}
+
+@keyframes cookieBannerIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.cookie-consent-enter {
+  animation: cookieBannerIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Chat typing indicator (remocn-style bouncing dots) */
+@keyframes ossium-typing-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateY(calc(var(--typing-amp, 4px) * -1));
+    opacity: 1;
+  }
+}
+
+/* Route change page enter — opacity only.
+   Avoid transform here: a transformed ancestor breaks position:fixed
+   (landing Navbar would scroll with the page). */
+@keyframes ossium-page-enter {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.ossium-page-enter {
+  animation: ossium-page-enter 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: opacity;
+}
+
+.ossium-page-idle {
+  animation: none;
+}
+
+/* Chat input — rotating gradient border (adapted from Uiverse.io by ElSombrero2) */
+.chat-input-glow {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  overflow: hidden;
+  border-radius: 1rem;
+  box-shadow: 0 0 3px 1px #00000066;
+}
+
+.chat-input-glow__inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  border-radius: calc(1rem - 2px);
+  background: #171717;
+  margin: 2px;
+}
+
+.chat-input-glow__inner::before {
+  content: "";
+  opacity: 0;
+  transition: opacity 300ms;
+  display: block;
+  background: white;
+  width: 6px;
+  height: 50px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  filter: blur(50px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.chat-input-glow:hover .chat-input-glow__inner::before,
+.chat-input-glow:focus-within .chat-input-glow__inner::before {
+  opacity: 1;
+}
+
+.chat-input-glow__spin {
+  opacity: 0.35;
+  content: "";
+  position: absolute;
+  display: block;
+  width: 40%;
+  min-width: 120px;
+  height: 220%;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  background: linear-gradient(#ff2288, #387ef0);
+  transition: opacity 300ms;
+  animation: chat-input-spin 8000ms infinite linear;
+  animation-play-state: paused;
+  pointer-events: none;
+}
+
+.chat-input-glow:hover .chat-input-glow__spin,
+.chat-input-glow:focus-within .chat-input-glow__spin {
+  opacity: 1;
+  animation-play-state: running;
+}
+
+@keyframes chat-input-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Subtle cursor feedback while a client navigation is in flight */
+html[data-navigating="true"],
+html[data-navigating="true"] body {
+  cursor: progress;
+}
+
+html[data-navigating="true"] a {
+  cursor: progress;
+}
+
+:root {
+  --background: #0e0f10;
+  --foreground: #0e0f10;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --btn-border-color: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0e0f10;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  scrollbar-width: thin;
+  scrollbar-color: #525252 transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #525252;
+  border-radius: 4px;
+}
+
+/* Custom scrollbar for sidebar */
+.scrollbar-custom {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0) transparent;
+}
+
+.scrollbar-custom::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 10px;
+  margin: 8px 0;
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    rgba(139, 92, 246, 0.15) 0%,
+    rgba(139, 92, 246, 0.08) 100%
+  );
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    rgba(139, 92, 246, 0.3) 0%,
+    rgba(139, 92, 246, 0.18) 100%
+  );
+  box-shadow: 0 0 4px rgba(139, 92, 246, 0.2);
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(
+    180deg,
+    rgba(139, 92, 246, 0.4) 0%,
+    rgba(139, 92, 246, 0.25) 100%
+  );
+}
+
+.font-instrument {
+  font-family: var(--font-instrument-serif), serif;
+}
+.font-vt323 {
+  font-family: var(--font-vt323), monospace;
+}
+
+@keyframes navActive {
+  0% {
+    opacity: 0.5;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.card-title {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #0a0a0a;
+  color: #f4f4f4;
+  padding: 4px 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow:
+    0 12px 20px #1a1a1a inset,
+    0 0 20px #2a2a2a inset,
+    0 0 8px #151515 inset,
+    0 0 12px #1f1f1f inset,
+    0 1px 1px #333333 inset;
+  text-align: center;
+  border: 2px solid #3a3a3a;
+}
+
+/* No background and no box-shadow for Button when noBg is true */
+.card-title.no-bg {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.corner {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  box-sizing: border-box;
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.corner.top.left {
+  top: -2px;
+  left: -2px;
+  border-top: 2px solid var(--btn-border-color);
+  border-left: 2px solid var(--btn-border-color);
+}
+
+.corner.top.right {
+  top: -2px;
+  right: -2px;
+  border-top: 2px solid var(--btn-border-color);
+  border-right: 2px solid var(--btn-border-color);
+}
+
+.corner.bottom.left {
+  bottom: -2px;
+  left: -2px;
+  border-bottom: 2px solid var(--btn-border-color);
+  border-left: 2px solid var(--btn-border-color);
+}
+
+.corner.bottom.right {
+  bottom: -2px;
+  right: -2px;
+  border-bottom: 2px solid var(--btn-border-color);
+  border-right: 2px solid var(--btn-border-color);
+}
+
+/* Hover animations - corners spread outward */
+.card-title:hover .corner.top.left {
+  top: -8px;
+  left: -8px;
+}
+
+.card-title:hover .corner.top.right {
+  top: -8px;
+  right: -8px;
+}
+
+.card-title:hover .corner.bottom.left {
+  bottom: -8px;
+  left: -8px;
+}
+
+.card-title:hover .corner.bottom.right {
+  bottom: -8px;
+  right: -8px;
+}
+
+@media (max-width: 700px) {
+  .card-title {
+    font-size: 0.9rem;
+    padding: 2px 8px;
+  }
+  .corner {
+    width: 6px;
+    height: 6px;
+  }
+
+  .card-title:hover .corner.top.left {
+    top: -6px;
+    left: -6px;
+  }
+
+  .card-title:hover .corner.top.right {
+    top: -6px;
+    right: -6px;
+  }
+
+  .card-title:hover .corner.bottom.left {
+    bottom: -6px;
+    left: -6px;
+  }
+
+  .card-title:hover .corner.bottom.right {
+    bottom: -6px;
+    right: -6px;
+  }
+}
+
+@media (max-width: 360px) {
+  .card-title {
+    font-size: 0.8rem;
+    padding: 2px 6px;
+  }
+  .corner {
+    width: 5px;
+    height: 5px;
+  }
+
+  .card-title:hover .corner.top.left {
+    top: -5px;
+    left: -5px;
+  }
+
+  .card-title:hover .corner.top.right {
+    top: -5px;
+    right: -5px;
+  }
+
+  .card-title:hover .corner.bottom.left {
+    bottom: -5px;
+    left: -5px;
+  }
+
+  .card-title:hover .corner.bottom.right {
+    bottom: -5px;
+    right: -5px;
+  }
+}
+
+.card-title-with-image {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  background: #faf8ea0a;
+  color: #fefdf4ff;
+  padding: 4px 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow:
+    0 12px 20px #1a1a1a inset,
+    0 0 20px #2a2a2a inset,
+    0 0 8px #151515 inset,
+    0 0 12px #1f1f1f inset,
+    0 1px 1px #333333 inset;
+  text-align: center;
+  border: 2px solid #3a3a3a;
+  text-decoration: none;
+}
+
+/* No background and no box-shadow for ButtonWithImage when noBg is true */
+.card-title-with-image.no-bg {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.button-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  z-index: 1;
+}
+
+.button-text {
+  display: inline-block;
+}
+
+.button-image {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.card-title-with-image:hover .button-image {
+  transform: translateX(3px);
+}
+
+.image-icon {
+  object-fit: contain;
+}
+
+/* Corner styles for the new button */
+.card-title-with-image .corner {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  box-sizing: border-box;
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.card-title-with-image .corner.top.left {
+  top: -2px;
+  left: -2px;
+  border-top: 2px solid #e5e5fa;
+  border-left: 2px solid #e5e5fa;
+}
+@supports (color: oklch(88.837% 0.0001 271.152)) {
+  .card-title-with-image .corner.top.left {
+    border-top: 2px solid oklch(88.837% 0.0001 271.152);
+    border-left: 2px solid oklch(88.837% 0.0001 271.152);
+  }
+}
+
+.card-title-with-image .corner.top.right {
+  top: -2px;
+  right: -2px;
+  border-top: 2px solid #e5e5fa;
+  border-right: 2px solid #e5e5fa;
+}
+@supports (color: oklch(88.837% 0.0001 271.152)) {
+  .card-title-with-image .corner.top.right {
+    border-top: 2px solid oklch(88.837% 0.0001 271.152);
+    border-right: 2px solid oklch(88.837% 0.0001 271.152);
+  }
+}
+
+.card-title-with-image .corner.bottom.left {
+  bottom: -2px;
+  left: -2px;
+  border-bottom: 2px solid #e5e5fa;
+  border-left: 2px solid #e5e5fa;
+}
+@supports (color: oklch(88.837% 0.0001 271.152)) {
+  .card-title-with-image .corner.bottom.left {
+    border-bottom: 2px solid oklch(88.837% 0.0001 271.152);
+    border-left: 2px solid oklch(88.837% 0.0001 271.152);
+  }
+}
+
+.card-title-with-image .corner.bottom.right {
+  bottom: -2px;
+  right: -2px;
+  border-bottom: 2px solid #e5e5fa;
+  border-right: 2px solid #e5e5fa;
+}
+@supports (color: oklch(88.837% 0.0001 271.152)) {
+  .card-title-with-image .corner.bottom.right {
+    border-bottom: 2px solid oklch(88.837% 0.0001 271.152);
+    border-right: 2px solid oklch(88.837% 0.0001 271.152);
+  }
+}
+
+/* Hover animations - only corners move */
+.card-title-with-image:hover .corner.top.left {
+  top: -8px;
+  left: -8px;
+}
+
+.card-title-with-image:hover .corner.top.right {
+  top: -8px;
+  right: -8px;
+}
+
+.card-title-with-image:hover .corner.bottom.left {
+  bottom: -8px;
+  left: -8px;
+}
+
+.card-title-with-image:hover .corner.bottom.right {
+  bottom: -8px;
+  right: -8px;
+}
+
+/* Repo Analyzer scan loader — adapted from Uiverse.io by kat_2522 */
+.repo-scan-loader {
+  max-width: fit-content;
+  color: rgb(242, 255, 240);
+  font-size: clamp(2rem, 6vw, 3.125rem);
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  position: relative;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0;
+  user-select: none;
+}
+
+.repo-scan-loader span {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  animation: repo-scan-cut 2s infinite;
+  transition: 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.repo-scan-loader:hover {
+  color: #fcffdf;
+}
+
+.repo-scan-loader::after {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 6px;
+  border-radius: 4px;
+  background-color: #ff828291;
+  top: 0;
+  filter: blur(10px);
+  animation: repo-scan-line 2s infinite;
+  left: 0;
+  z-index: 0;
+  transition: 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.repo-scan-loader::before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 5px;
+  border-radius: 4px;
+  background-color: #ff8282;
+  top: 0;
+  animation: repo-scan-line 2s infinite;
+  left: 0;
+  z-index: 1;
+  filter: opacity(0.9);
+  transition: 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes repo-scan-line {
+  0% {
+    top: 0;
+  }
+  25% {
+    top: 100%;
+  }
+  50% {
+    top: 0;
+  }
+  75% {
+    top: 100%;
+  }
+  100% {
+    top: 0;
+  }
+}
+
+@keyframes repo-scan-cut {
+  0% {
+    clip-path: inset(0 0 0 0);
+  }
+  25% {
+    clip-path: inset(100% 0 0 0);
+  }
+  50% {
+    clip-path: inset(0 0 100% 0);
+  }
+  75% {
+    clip-path: inset(0 0 0 0);
+  }
+  100% {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+

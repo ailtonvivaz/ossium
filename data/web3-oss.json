@@ -1,0 +1,1199 @@
+[
+  {
+    "logo": "https://github.com/bitcoin.png",
+    "company": "Bitcoin",
+    "repo": "bitcoin/bitcoin",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/FuelLabs.png",
+    "company": "FuelLabs",
+    "repo": "FuelLabs/sway",
+    "category": "tooling",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/FuelLabs.png",
+    "company": "FuelLabs",
+    "repo": "FuelLabs/fuel-core",
+    "category": "layer2",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum.png",
+    "company": "Ethereum",
+    "repo": "ethereum/go-ethereum",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenZeppelin.png",
+    "company": "OpenZeppelin",
+    "repo": "OpenZeppelin/openzeppelin-contracts",
+    "category": "tooling",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hyperledger.png",
+    "company": "Hyperledger",
+    "repo": "hyperledger/fabric",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dogecoin.png",
+    "company": "Dogecoin",
+    "repo": "dogecoin/dogecoin",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum.png",
+    "company": "Ethereum",
+    "repo": "ethereum/EIPs",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/MetaMask.png",
+    "company": "MetaMask",
+    "repo": "MetaMask/metamask-extension",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Chia-Network.png",
+    "company": "Chia-Network",
+    "repo": "Chia-Network/chia-blockchain",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/bitcoin.png",
+    "company": "Bitcoin",
+    "repo": "bitcoin/bips",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/monero-project.png",
+    "company": "Monero Project",
+    "repo": "monero-project/monero",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/smartcontractkit.png",
+    "company": "Smartcontractkit",
+    "repo": "smartcontractkit/chainlink",
+    "category": "oracle",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/btcpayserver.png",
+    "company": "Btcpayserver",
+    "repo": "btcpayserver/btcpayserver",
+    "category": "infrastructure",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cosmos.png",
+    "company": "Cosmos",
+    "repo": "cosmos/cosmos-sdk",
+    "category": "sdk",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum-optimism.png",
+    "company": "Ethereum Optimism",
+    "repo": "ethereum-optimism/optimism",
+    "category": "layer2",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/crytic.png",
+    "company": "Crytic",
+    "repo": "crytic/slither",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Uniswap.png",
+    "company": "Uniswap",
+    "repo": "Uniswap/interface",
+    "category": "defi",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vyperlang.png",
+    "company": "Vyperlang",
+    "repo": "vyperlang/vyper",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/blockscout.png",
+    "company": "Blockscout",
+    "repo": "blockscout/blockscout",
+    "category": "infrastructure",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum.png",
+    "company": "Ethereum",
+    "repo": "ethereum/consensus-specs",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OffchainLabs.png",
+    "company": "OffchainLabs",
+    "repo": "OffchainLabs/prysm",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/neo-project.png",
+    "company": "NEO Project",
+    "repo": "neo-project/neo",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nanocurrency.png",
+    "company": "Nanocurrency",
+    "repo": "nanocurrency/nano-node",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/sigp.png",
+    "company": "Sigp",
+    "repo": "sigp/lighthouse",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/stellar.png",
+    "company": "Stellar",
+    "repo": "stellar/stellar-core",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/matter-labs.png",
+    "company": "Matter Labs",
+    "repo": "matter-labs/zksync-era",
+    "category": "layer2",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/storj.png",
+    "company": "Storj",
+    "repo": "storj/storj",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/graphprotocol.png",
+    "company": "Graphprotocol",
+    "repo": "graphprotocol/graph-node",
+    "category": "indexer",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/crytic.png",
+    "company": "Crytic",
+    "repo": "crytic/echidna",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hyperledger.png",
+    "company": "Hyperledger",
+    "repo": "hyperledger/fabric-samples",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereumjs.png",
+    "company": "Ethereumjs",
+    "repo": "ethereumjs/ethereumjs-monorepo",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/MetaMask.png",
+    "company": "MetaMask",
+    "repo": "MetaMask/metamask-mobile",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/paritytech.png",
+    "company": "Paritytech",
+    "repo": "paritytech/polkadot-sdk",
+    "category": "sdk",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ProjectOpenSea.png",
+    "company": "ProjectOpenSea",
+    "repo": "ProjectOpenSea/opensea-js",
+    "category": "nft",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ProjectOpenSea.png",
+    "company": "ProjectOpenSea",
+    "repo": "ProjectOpenSea/seaport",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenZeppelin.png",
+    "company": "OpenZeppelin",
+    "repo": "OpenZeppelin/ethernaut",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/MinaProtocol.png",
+    "company": "MinaProtocol",
+    "repo": "MinaProtocol/mina",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/monero-project.png",
+    "company": "Monero Project",
+    "repo": "monero-project/monero-gui",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/steemit.png",
+    "company": "Steemit",
+    "repo": "steemit/steem",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/starkware-libs.png",
+    "company": "Starkware Libs",
+    "repo": "starkware-libs/cairo",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum.png",
+    "company": "Ethereum",
+    "repo": "ethereum/pm",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hyperledger.png",
+    "company": "Hyperledger",
+    "repo": "hyperledger/besu",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vechain.png",
+    "company": "Vechain",
+    "repo": "vechain/vechain-dapp-kit",
+    "category": "sdk",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dfinity.png",
+    "company": "Dfinity",
+    "repo": "dfinity/ic",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Consensys.png",
+    "company": "Consensys",
+    "repo": "Consensys/gnark",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/WalletConnect.png",
+    "company": "WalletConnect",
+    "repo": "WalletConnect/walletconnect-monorepo",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/iotexproject.png",
+    "company": "Iotexproject",
+    "repo": "iotexproject/iotex-core",
+    "category": "defi",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dashpay.png",
+    "company": "Dashpay",
+    "repo": "dashpay/dash",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/fetchai.png",
+    "company": "Fetchai",
+    "repo": "fetchai/uAgents",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethersphere.png",
+    "company": "Ethersphere",
+    "repo": "ethersphere/bee",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/harmony-one.png",
+    "company": "Harmony ONE",
+    "repo": "harmony-one/harmony",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ripple.png",
+    "company": "Ripple",
+    "repo": "ripple/opensource.ripple.com",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/NethermindEth.png",
+    "company": "NethermindEth",
+    "repo": "NethermindEth/nethermind",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/algorand.png",
+    "company": "Algorand",
+    "repo": "algorand/go-algorand",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vergecurrency.png",
+    "company": "Vergecurrency",
+    "repo": "vergecurrency/verge",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/duneanalytics.png",
+    "company": "Duneanalytics",
+    "repo": "duneanalytics/spellbook",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ChainSafe.png",
+    "company": "ChainSafe",
+    "repo": "ChainSafe/lodestar",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/holochain.png",
+    "company": "Holochain",
+    "repo": "holochain/holochain",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Bitcoin-ABC.png",
+    "company": "Bitcoin-ABC",
+    "repo": "Bitcoin-ABC/bitcoin-abc",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/input-output-hk.png",
+    "company": "Input Output HK",
+    "repo": "input-output-hk/daedalus",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/qtumproject.png",
+    "company": "Qtumproject",
+    "repo": "qtumproject/qtum",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/MetaMask.png",
+    "company": "MetaMask",
+    "repo": "MetaMask/eth-phishing-detect",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nervosnetwork.png",
+    "company": "Nervosnetwork",
+    "repo": "nervosnetwork/ckb",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/decentraland.png",
+    "company": "Decentraland",
+    "repo": "decentraland/marketplace",
+    "category": "nft",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenZeppelin.png",
+    "company": "OpenZeppelin",
+    "repo": "OpenZeppelin/openzeppelin-contracts-upgradeable",
+    "category": "tooling",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum.png",
+    "company": "Ethereum",
+    "repo": "ethereum/execution-apis",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/0xPolygon.png",
+    "company": "0xPolygon",
+    "repo": "0xPolygon/bor",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum.png",
+    "company": "Ethereum",
+    "repo": "ethereum/execution-specs",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rocket-pool.png",
+    "company": "Rocket Pool",
+    "repo": "rocket-pool/rocketpool",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenZeppelin.png",
+    "company": "OpenZeppelin",
+    "repo": "OpenZeppelin/cairo-contracts",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/unlock-protocol.png",
+    "company": "Unlock Protocol",
+    "repo": "unlock-protocol/unlock",
+    "category": "nft",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OffchainLabs.png",
+    "company": "OffchainLabs",
+    "repo": "OffchainLabs/nitro",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/zcash.png",
+    "company": "Zcash",
+    "repo": "zcash/halo2",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vechain.png",
+    "company": "Vechain",
+    "repo": "vechain/thor",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/MetaMask.png",
+    "company": "MetaMask",
+    "repo": "MetaMask/snaps",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/MetaMask.png",
+    "company": "MetaMask",
+    "repo": "MetaMask/metamask-docs",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/decred.png",
+    "company": "Decred",
+    "repo": "decred/dcrd",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/celo-org.png",
+    "company": "Celo ORG",
+    "repo": "celo-org/celo-monorepo",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/status-im.png",
+    "company": "Status IM",
+    "repo": "status-im/status-go",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Consensys.png",
+    "company": "Consensys",
+    "repo": "Consensys/teku",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tronprotocol.png",
+    "company": "Tronprotocol",
+    "repo": "tronprotocol/wallet-cli",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Conflux-Chain.png",
+    "company": "Conflux-Chain",
+    "repo": "Conflux-Chain/conflux-rust",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/btcpayserver.png",
+    "company": "Btcpayserver",
+    "repo": "btcpayserver/btcpayserver-docker",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ChainSafe.png",
+    "company": "ChainSafe",
+    "repo": "ChainSafe/forest",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/stellar.png",
+    "company": "Stellar",
+    "repo": "stellar/js-stellar-sdk",
+    "category": "sdk",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenZeppelin.png",
+    "company": "OpenZeppelin",
+    "repo": "OpenZeppelin/openzeppelin-upgrades",
+    "category": "tooling",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/status-im.png",
+    "company": "Status IM",
+    "repo": "status-im/nimbus-eth2",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/status-im.png",
+    "company": "Status IM",
+    "repo": "status-im/nimbus-eth1",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dappnode.png",
+    "company": "Dappnode",
+    "repo": "dappnode/DAppNode",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/l2beat.png",
+    "company": "L2beat",
+    "repo": "l2beat/l2beat",
+    "category": "layer2",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cosmos.png",
+    "company": "Cosmos",
+    "repo": "cosmos/ibc-go",
+    "category": "bridge",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/input-output-hk.png",
+    "company": "Input Output HK",
+    "repo": "input-output-hk/haskell.nix",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/celo-org.png",
+    "company": "Celo ORG",
+    "repo": "celo-org/celo-blockchain",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dfinity.png",
+    "company": "Dfinity",
+    "repo": "dfinity/examples",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/stellar.png",
+    "company": "Stellar",
+    "repo": "stellar/stellar-protocol",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hyperledger.png",
+    "company": "Hyperledger",
+    "repo": "hyperledger/firefly",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/livepeer.png",
+    "company": "Livepeer",
+    "repo": "livepeer/go-livepeer",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Consensys.png",
+    "company": "Consensys",
+    "repo": "Consensys/gnark-crypto",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dfinity.png",
+    "company": "Dfinity",
+    "repo": "dfinity/motoko",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cosmos.png",
+    "company": "Cosmos",
+    "repo": "cosmos/chain-registry",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/0xPolygon.png",
+    "company": "0xPolygon",
+    "repo": "0xPolygon/matic.js",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cosmos.png",
+    "company": "Cosmos",
+    "repo": "cosmos/gaia",
+    "category": "bridge",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/onflow.png",
+    "company": "Onflow",
+    "repo": "onflow/flow-go",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/MetaMask.png",
+    "company": "MetaMask",
+    "repo": "MetaMask/contract-metadata",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/matter-labs.png",
+    "company": "Matter Labs",
+    "repo": "matter-labs/era-contracts",
+    "category": "layer2",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/curvefi.png",
+    "company": "Curvefi",
+    "repo": "curvefi/curve-stablecoin",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/iotaledger.png",
+    "company": "Iotaledger",
+    "repo": "iotaledger/firefly",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Uniswap.png",
+    "company": "Uniswap",
+    "repo": "Uniswap/universal-router",
+    "category": "nft",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/flashbots.png",
+    "company": "Flashbots",
+    "repo": "flashbots/mev-boost-relay",
+    "category": "infrastructure",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/flashbots.png",
+    "company": "Flashbots",
+    "repo": "flashbots/rbuilder",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/steemit.png",
+    "company": "Steemit",
+    "repo": "steemit/steem-js",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/paritytech.png",
+    "company": "Paritytech",
+    "repo": "paritytech/subxt",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/smartcontractkit.png",
+    "company": "Smartcontractkit",
+    "repo": "smartcontractkit/documentation",
+    "category": "oracle",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenZeppelin.png",
+    "company": "OpenZeppelin",
+    "repo": "OpenZeppelin/solidity-docgen",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dfinity.png",
+    "company": "Dfinity",
+    "repo": "dfinity/internet-identity",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/aave.png",
+    "company": "Aave",
+    "repo": "aave/interface",
+    "category": "defi",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/golemfactory.png",
+    "company": "Golemfactory",
+    "repo": "golemfactory/yagna",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Consensys.png",
+    "company": "Consensys",
+    "repo": "Consensys/doc.linea",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/NethermindEth.png",
+    "company": "NethermindEth",
+    "repo": "NethermindEth/juno",
+    "category": "layer2",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vechain.png",
+    "company": "Vechain",
+    "repo": "vechain/x-app-template",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/graphprotocol.png",
+    "company": "Graphprotocol",
+    "repo": "graphprotocol/graph-tooling",
+    "category": "indexer",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/btcpayserver.png",
+    "company": "Btcpayserver",
+    "repo": "btcpayserver/btcpayserver-doc",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/paritytech.png",
+    "company": "Paritytech",
+    "repo": "paritytech/polkavm",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Uniswap.png",
+    "company": "Uniswap",
+    "repo": "Uniswap/default-token-list",
+    "category": "defi",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/status-im.png",
+    "company": "Status IM",
+    "repo": "status-im/nim-chronos",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/RequestNetwork.png",
+    "company": "RequestNetwork",
+    "repo": "RequestNetwork/requestNetwork",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/FuelLabs.png",
+    "company": "FuelLabs",
+    "repo": "FuelLabs/fuel-vm",
+    "category": "layer2",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/input-output-hk.png",
+    "company": "Input Output HK",
+    "repo": "input-output-hk/jormungandr",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/openhive-network.png",
+    "company": "Openhive Network",
+    "repo": "openhive-network/hive",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/MetaMask.png",
+    "company": "MetaMask",
+    "repo": "MetaMask/core",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/onflow.png",
+    "company": "Onflow",
+    "repo": "onflow/flow",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/oasisprotocol.png",
+    "company": "Oasisprotocol",
+    "repo": "oasisprotocol/oasis-core",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/zcash.png",
+    "company": "Zcash",
+    "repo": "zcash/librustzcash",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/graphprotocol.png",
+    "company": "Graphprotocol",
+    "repo": "graphprotocol/contracts",
+    "category": "indexer",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/status-im.png",
+    "company": "Status IM",
+    "repo": "status-im/status-desktop",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Chia-Network.png",
+    "company": "Chia-Network",
+    "repo": "Chia-Network/chia-blockchain-gui",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/iotaledger.png",
+    "company": "Iotaledger",
+    "repo": "iotaledger/identity",
+    "category": "identity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/onflow.png",
+    "company": "Onflow",
+    "repo": "onflow/fcl-js",
+    "category": "sdk",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Chia-Network.png",
+    "company": "Chia-Network",
+    "repo": "Chia-Network/bladebit",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/NemProject.png",
+    "company": "NemProject",
+    "repo": "NemProject/nem",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/crypto-org-chain.png",
+    "company": "Crypto ORG Chain",
+    "repo": "crypto-org-chain/cronos",
+    "category": "defi",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum-optimism.png",
+    "company": "Ethereum Optimism",
+    "repo": "ethereum-optimism/ethereum-optimism.github.io",
+    "category": "layer2",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hyperledger.png",
+    "company": "Hyperledger",
+    "repo": "hyperledger/fabric-chaincode-java",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ProjectOpenSea.png",
+    "company": "ProjectOpenSea",
+    "repo": "ProjectOpenSea/seadrop",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/algorand.png",
+    "company": "Algorand",
+    "repo": "algorand/js-algorand-sdk",
+    "category": "sdk",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dfinity.png",
+    "company": "Dfinity",
+    "repo": "dfinity/candid",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dydxprotocol.png",
+    "company": "Dydxprotocol",
+    "repo": "dydxprotocol/v4-chain",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/iotaledger.png",
+    "company": "Iotaledger",
+    "repo": "iotaledger/wasp-legacy",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/smartcontractkit.png",
+    "company": "Smartcontractkit",
+    "repo": "smartcontractkit/external-adapters-js",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenZeppelin.png",
+    "company": "OpenZeppelin",
+    "repo": "OpenZeppelin/contracts-wizard",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/paritytech.png",
+    "company": "Paritytech",
+    "repo": "paritytech/parity-bridges-common",
+    "category": "bridge",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/paritytech.png",
+    "company": "Paritytech",
+    "repo": "paritytech/parity-scale-codec",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/algorand.png",
+    "company": "Algorand",
+    "repo": "algorand/py-algorand-sdk",
+    "category": "sdk",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/FuelLabs.png",
+    "company": "FuelLabs",
+    "repo": "FuelLabs/fuelup",
+    "category": "tooling",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/paritytech.png",
+    "company": "Paritytech",
+    "repo": "paritytech/parity-db",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/paritytech.png",
+    "company": "Paritytech",
+    "repo": "paritytech/trie",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/paritytech.png",
+    "company": "Paritytech",
+    "repo": "paritytech/substrate-api-sidecar",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ProjectOpenSea.png",
+    "company": "ProjectOpenSea",
+    "repo": "ProjectOpenSea/seaport-js",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hyperledger.png",
+    "company": "Hyperledger",
+    "repo": "hyperledger/fabric-chaincode-node",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/diadata-org.png",
+    "company": "Diadata ORG",
+    "repo": "diadata-org/diadata",
+    "category": "oracle",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/graphprotocol.png",
+    "company": "Graphprotocol",
+    "repo": "graphprotocol/indexer",
+    "category": "indexer",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/starkware-libs.png",
+    "company": "Starkware Libs",
+    "repo": "starkware-libs/stwo-cairo",
+    "category": "privacy",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/input-output-hk.png",
+    "company": "Input Output HK",
+    "repo": "input-output-hk/cardano-js-sdk",
+    "category": "sdk",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/holochain.png",
+    "company": "Holochain",
+    "repo": "holochain/scaffolding",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OffchainLabs.png",
+    "company": "OffchainLabs",
+    "repo": "OffchainLabs/arbitrum-docs",
+    "category": "layer2",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/onflow.png",
+    "company": "Onflow",
+    "repo": "onflow/flow-go-sdk",
+    "category": "sdk",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/onflow.png",
+    "company": "Onflow",
+    "repo": "onflow/flow-cli",
+    "category": "protocol",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/stellar.png",
+    "company": "Stellar",
+    "repo": "stellar/quickstart",
+    "category": "other",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nervosnetwork.png",
+    "company": "Nervosnetwork",
+    "repo": "nervosnetwork/neuron",
+    "category": "wallet",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dashpay.png",
+    "company": "Dashpay",
+    "repo": "dashpay/dash-wallet",
+    "category": "wallet",
+    "overrideLogo": "no"
+  }
+]

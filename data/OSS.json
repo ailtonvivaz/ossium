@@ -1,0 +1,5392 @@
+[
+  {
+    "logo": "https://github.com/AppFlowy-IO.png",
+    "company": "AppFlowy",
+    "repo": "AppFlowy-IO/appflowy",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://mx-icons.vercel.app/mx-icons.png",
+    "company": "Mx Icons",
+    "repo": "ig-imanish/mx-icons",
+    "category": "design",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://github.com/ArroyoSystems.png",
+    "company": "Arroyo",
+    "repo": "ArroyoSystems/arroyo",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rakheOmar.png",
+    "company": "Markdrop",
+    "repo": "rakheOmar/Markdrop",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ClickHouse.png",
+    "company": "ClickHouse",
+    "repo": "ClickHouse/ClickHouse",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/CommonPaper.png",
+    "company": "Common Paper",
+    "repo": "CommonPaper/Mutual-NDA",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/DAGWorks-Inc.png",
+    "company": "DAGWorks Inc.",
+    "repo": "DAGWorks-Inc/hamilton",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/FlowiseAI.png",
+    "company": "FlowiseAI",
+    "repo": "FlowiseAI/Flowise",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/kstonekuan/tambourine-voice/raw/main/app/src-tauri/icons/icon.png",
+    "company": "Tambourine Voice",
+    "repo": "kstonekuan/tambourine-voice",
+    "category": "ai",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://github.com/FortAwesome.png",
+    "company": "Font Awesome",
+    "repo": "FortAwesome/Font-Awesome",
+    "category": "design",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/FreeCAD.png",
+    "company": "FreeCAD",
+    "repo": "FreeCAD/FreeCAD",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Helicone.png",
+    "company": "Helicone",
+    "repo": "Helicone/helicone",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Infisical.png",
+    "company": "Infisical",
+    "repo": "Infisical/infisical",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Matomo-org.png",
+    "company": "Matomo",
+    "repo": "Matomo-org/matomo",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/NangoHQ.png",
+    "company": "Nango",
+    "repo": "NangoHQ/nango",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/NationalSecurityAgency.png",
+    "company": "Ghidra",
+    "repo": "NationalSecurityAgency/ghidra",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenPipe.png",
+    "company": "OpenPipe",
+    "repo": "OpenPipe/OpenPipe",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/PeerDB-io.png",
+    "company": "PeerDB",
+    "repo": "PeerDB-io/peerdb",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/PipedreamHQ.png",
+    "company": "Pipedream",
+    "repo": "PipedreamHQ/pipedream",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/PostHog.png",
+    "company": "PostHog",
+    "repo": "PostHog/posthog",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/RecipeUI.png",
+    "company": "RecipeUI",
+    "repo": "RecipeUI/RecipeUI",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/moazamtech/shadway/blob/main/public/logo.png?raw=true",
+    "company": "Shadway",
+    "repo": "moazamtech/shadway",
+    "category": "design",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://github.com/RocketChat.png",
+    "company": "Rocket.Chat",
+    "repo": "RocketChat/Rocket.Chat",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/SigNoz.png",
+    "company": "SigNoz",
+    "repo": "SigNoz/signoz",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Skyvern-AI.png",
+    "company": "Skyvern",
+    "repo": "Skyvern-AI/skyvern",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Snapchat.png",
+    "company": "KeyDB",
+    "repo": "Snapchat/KeyDB",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/activeloopai.png",
+    "company": "Activeloop",
+    "repo": "activeloopai/deeplake",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/activepieces.png",
+    "company": "Activepieces",
+    "repo": "activepieces/activepieces",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/airbytehq.png",
+    "company": "Airbyte",
+    "repo": "airbytehq/airbyte",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apache.png",
+    "company": "Apache Superset",
+    "repo": "apache/superset",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apollographql.png",
+    "company": "Apollo",
+    "repo": "apollographql/apollo-client",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/appsmithorg.png",
+    "company": "Appsmith",
+    "repo": "appsmithorg/appsmith",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/appwrite.png",
+    "company": "AppWrite",
+    "repo": "appwrite/appwrite",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/authzed.png",
+    "company": "authzed",
+    "repo": "authzed/spicedb",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/balderdashy.png",
+    "company": "Sails Co.",
+    "repo": "balderdashy/sails",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ballerine-io.png",
+    "company": "Ballerine",
+    "repo": "ballerine-io/ballerine",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/bendHQ.png",
+    "company": "bend",
+    "repo": "bendHQ/bend",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/bigbluebutton.png",
+    "company": "bigbluebutton",
+    "repo": "bigbluebutton/bigbluebutton",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/brave.png",
+    "company": "Brave Browser",
+    "repo": "brave/brave-browser",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/chatwoot.png",
+    "company": "Chatwoot",
+    "repo": "chatwoot/chatwoot",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/citusdata.png",
+    "company": "Citus Data",
+    "repo": "citusdata/citus",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/continuedev.png",
+    "company": "Continue",
+    "repo": "continuedev/continue",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dbeaver.png",
+    "company": "DBeaver",
+    "repo": "dbeaver/dbeaver",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/defog-ai.png",
+    "company": "Defog.ai",
+    "repo": "defog-ai/sqlcoder",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/devflowinc.png",
+    "company": "Trieve",
+    "repo": "devflowinc/trieve",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dittofeed.png",
+    "company": "Dittofeed",
+    "repo": "dittofeed/dittofeed",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/docker.png",
+    "company": "Docker",
+    "repo": "docker/cli",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/element-hq.png",
+    "company": "Element web",
+    "repo": "element-hq/element-web",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/elementary-data.png",
+    "company": "Elementary",
+    "repo": "elementary-data/elementary",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/embrace-io.png",
+    "company": "Embrace",
+    "repo": "embrace-io/embrace-android-sdk",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/evidentlyai.png",
+    "company": "Evidently AI",
+    "repo": "evidentlyai/evidently",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/explodinggradients.png",
+    "company": "Ragas",
+    "repo": "explodinggradients/ragas",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://docusaurus.io&size=128",
+    "company": "Docusaurus",
+    "repo": "facebook/docusaurus",
+    "category": "web",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://github.com/fern-api.png",
+    "company": "Fern",
+    "repo": "fern-api/fern",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/firezone.png",
+    "company": "Firezone",
+    "repo": "firezone/firezone",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/forem.png",
+    "company": "Forem",
+    "repo": "forem/forem",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/frain-dev.png",
+    "company": "Convoy",
+    "repo": "frain-dev/convoy",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/frappe.png",
+    "company": "Erpnext",
+    "repo": "frappe/erpnext",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/getlago.png",
+    "company": "Lago",
+    "repo": "getlago/lago",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/getredash.png",
+    "company": "Redash",
+    "repo": "getredash/redash",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/getsentry.png",
+    "company": "Sentry",
+    "repo": "getsentry/sentry",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/gitlabhq.png",
+    "company": "GitLab",
+    "repo": "gitlabhq/gitlabhq",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Review-scope.png",
+    "company": "ReviewScope",
+    "repo": "Review-scope/ReviewScope",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/go-gitea.png",
+    "company": "Gitea",
+    "repo": "go-gitea/gitea",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/godotengine.png",
+    "company": "Godot",
+    "repo": "godotengine/godot",
+    "category": "gaming",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/gogs.png",
+    "company": "Gogs",
+    "repo": "gogs/gogs",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/grafana.png",
+    "company": "Grafana",
+    "repo": "grafana/grafana",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/grafana.png",
+    "company": "Pyroscope",
+    "repo": "grafana/pyroscope",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/grai-io.png",
+    "company": "Grai",
+    "repo": "grai-io/grai-core",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/growthbook.png",
+    "company": "GrowthBook",
+    "repo": "growthbook/growthbook",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hashicorp.png",
+    "company": "HashiCorp Vault",
+    "repo": "hashicorp/vault",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hatchet-dev.png",
+    "company": "Hatchet",
+    "repo": "hatchet-dev/hatchet",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/highlight.png",
+    "company": "highlight.io",
+    "repo": "highlight/highlight",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/SuperCmdLabs.png",
+    "company": "SuperCmd",
+    "repo": "SuperCmdLabs/SuperCmd",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/home-assistant.png",
+    "company": "Core",
+    "repo": "home-assistant/core",
+    "category": "iot",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hoppscotch.png",
+    "company": "Hoppscotch",
+    "repo": "hoppscotch/hoppscotch",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hyperdxio.png",
+    "company": "HyperDX",
+    "repo": "hyperdxio/hyperdx",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/influxdata.png",
+    "company": "InfluxData",
+    "repo": "influxdata/influxdb",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/infracost.png",
+    "company": "Infracost",
+    "repo": "infracost/infracost-azure-devops",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/itshover.png",
+    "company": "itshover",
+    "repo": "itshover/itshover",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jgraph.png",
+    "company": "draw.io",
+    "repo": "jgraph/drawio",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/keephq.png",
+    "company": "Keep",
+    "repo": "keephq/keep",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/keycloak.png",
+    "company": "keycloak",
+    "repo": "keycloak/keycloak",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/khoj-ai.png",
+    "company": "Khoj",
+    "repo": "khoj-ai/khoj",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/kirodotdev.png",
+    "company": "Kiro",
+    "repo": "kirodotdev/Kiro",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/kubernetes/minikube/raw/master/images/logo/logo.png",
+    "company": "Kubernetes Minikube",
+    "repo": "kubernetes/minikube",
+    "category": "devops",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://github.com/langfuse.png",
+    "company": "Langfuse",
+    "repo": "langfuse/langfuse",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/lanterndata.png",
+    "company": "Lantern",
+    "repo": "lanterndata/lantern",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/laudspeaker.png",
+    "company": "Laudspeaker",
+    "repo": "laudspeaker/laudspeaker",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/lightdash.png",
+    "company": "Lightdash",
+    "repo": "lightdash/lightdash",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/louislam/uptime-kuma/raw/master/public/icon.svg",
+    "company": "Uptime Kuma",
+    "repo": "louislam/uptime-kuma",
+    "category": "observability",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://github.com/magento.png",
+    "company": "Magento",
+    "repo": "magento/magento2",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mastodon.png",
+    "company": "Mastodon",
+    "repo": "mastodon/mastodon",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/matanolabs.png",
+    "company": "Matano",
+    "repo": "matanolabs/matano",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mattermost.png",
+    "company": "Mattermost",
+    "repo": "mattermost/mattermost",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/medplum.png",
+    "company": "Medplum",
+    "repo": "medplum/medplum",
+    "category": "science",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/metabase.png",
+    "company": "Metabase",
+    "repo": "metabase/metabase",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mindsdb.png",
+    "company": "MindsDB",
+    "repo": "mindsdb/mindsdb",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/monosidev.png",
+    "company": "Monosi",
+    "repo": "monosidev/monosi",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/moonrepo.png",
+    "company": "moonrepo",
+    "repo": "moonrepo/moon",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/musescore.png",
+    "company": "MuseScore",
+    "repo": "musescore/MuseScore",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/n8n-io.png",
+    "company": "n8n",
+    "repo": "n8n-io/n8n",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nCompass-tech.png",
+    "company": "nCompass Technologies",
+    "repo": "nCompass-tech/nCompass",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/neovim.png",
+    "company": "Neovim",
+    "repo": "neovim/neovim",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nextcloud.png",
+    "company": "Nextcloud",
+    "repo": "nextcloud/server",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/obsproject.png",
+    "company": "OBS Studio",
+    "repo": "obsproject/obs-studio",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/odoo.png",
+    "company": "Odoo",
+    "repo": "odoo/odoo",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/okteto.png",
+    "company": "Okteto",
+    "repo": "okteto/okteto",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ollama.png",
+    "company": "Ollama",
+    "repo": "ollama/ollama",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/openclaw.png",
+    "company": "Openclaw",
+    "repo": "openclaw/openclaw",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/openfoundry-ai.png",
+    "company": "OpenFoundry",
+    "repo": "openfoundry-ai/model_manager",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/openreplay.png",
+    "company": "OpenReplay",
+    "repo": "openreplay/openreplay",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/paradedb.png",
+    "company": "ParadeDB",
+    "repo": "paradedb/paradedb",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/VoidenHQ.png",
+    "company": "Voiden",
+    "repo": "VoidenHQ/voiden",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/payloadcms.png",
+    "company": "Payload",
+    "repo": "payloadcms/payload",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pingcap.png",
+    "company": "TiDB",
+    "repo": "pingcap/tidb",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pipelinedb.png",
+    "company": "PipelineDB",
+    "repo": "pipelinedb/pipelinedb",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/prestashop.png",
+    "company": "PrestaShop",
+    "repo": "prestashop/prestashop",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pretzelai.png",
+    "company": "Pretzel AI",
+    "repo": "pretzelai/pretzelai",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/prometheus.png",
+    "company": "Prometheus",
+    "repo": "prometheus/prometheus",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/qgis.png",
+    "company": "QGIS",
+    "repo": "qgis/QGIS",
+    "category": "science",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/questdb.png",
+    "company": "QuestDB",
+    "repo": "questdb/questdb",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/redotvideo.png",
+    "company": "Revideo",
+    "repo": "redotvideo/revideo",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/refinedev.png",
+    "company": "refine",
+    "repo": "refinedev/refine",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/reflex-dev.png",
+    "company": "Reflex",
+    "repo": "reflex-dev/reflex",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/requestly.png",
+    "company": "Requestly",
+    "repo": "requestly/requestly",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rethinkdb.png",
+    "company": "RethinkDB",
+    "repo": "rethinkdb/rethinkdb",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/reworkd.png",
+    "company": "Reworkd",
+    "repo": "reworkd/AgentGPT",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rivet-gg.png",
+    "company": "Rivet",
+    "repo": "rivet-gg/rivet",
+    "category": "gaming",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/shuttle-hq.png",
+    "company": "Shuttle",
+    "repo": "shuttle-hq/shuttle",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/signalapp.png",
+    "company": "Signal Android",
+    "repo": "signalapp/Signal-Android",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/sst.png",
+    "company": "SST",
+    "repo": "sst/sst",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/strapi.png",
+    "company": "Strapi",
+    "repo": "strapi/strapi",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/supabase.png",
+    "company": "Supabase",
+    "repo": "supabase/supabase",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/superagent-ai.png",
+    "company": "Superagent",
+    "repo": "superagent-ai/superagent",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/supertokens.png",
+    "company": "SuperTokens",
+    "repo": "supertokens/supertokens-core",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/svix.png",
+    "company": "Svix",
+    "repo": "svix/svix-webhooks",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tableflowhq.png",
+    "company": "TableFlow",
+    "repo": "tableflowhq/csv-import",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tensil-ai.png",
+    "company": "Tensil",
+    "repo": "tensil-ai/tensil",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/thingsboard.png",
+    "company": "ThingsBoard",
+    "repo": "thingsboard/thingsboard",
+    "category": "iot",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tooljet.png",
+    "company": "Tooljet",
+    "repo": "tooljet/tooljet",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/traceloop.png",
+    "company": "Traceloop",
+    "repo": "traceloop/openllmetry",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/traefik.png",
+    "company": "Traefik",
+    "repo": "traefik/traefik",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/triggerdotdev.png",
+    "company": "Trigger.dev",
+    "repo": "triggerdotdev/trigger.dev",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/twentyhq.png",
+    "company": "Twenty",
+    "repo": "twentyhq/twenty",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/uselotus.png",
+    "company": "Lotus",
+    "repo": "uselotus/lotus",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://mdify.vedant.works/logo.svg",
+    "company": "mdify",
+    "repo": "vedantlavale/mdify",
+    "category": "devtools",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://github.com/vocodedev.png",
+    "company": "Vocode",
+    "repo": "vocodedev/vocode-core",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/warrant-dev.png",
+    "company": "Warrant",
+    "repo": "warrant-dev/warrant",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/wasmerio.png",
+    "company": "Wasmer",
+    "repo": "wasmerio/wasmer",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/webiny.png",
+    "company": "Webiny",
+    "repo": "webiny/webiny-js",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/windmill-labs.png",
+    "company": "Windmill",
+    "repo": "windmill-labs/windmill",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/woocommerce.png",
+    "company": "WooCommerce",
+    "repo": "woocommerce/woocommerce",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/zulip.png",
+    "company": "Zulip",
+    "repo": "zulip/zulip",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/netdata.png",
+    "company": "Netdata",
+    "repo": "netdata/netdata",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/directus.png",
+    "company": "Directus",
+    "repo": "directus/directus",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mpv-player.png",
+    "company": "mpv",
+    "repo": "mpv-player/mpv",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/parse-community.png",
+    "company": "Parse",
+    "repo": "parse-community/parse-server",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/taosdata.png",
+    "company": "TDengine",
+    "repo": "taosdata/TDengine",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/logseq.png",
+    "company": "Logseq",
+    "repo": "logseq/logseq",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/audacity.png",
+    "company": "Audacity",
+    "repo": "audacity/audacity",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/opensearch-project.png",
+    "company": "OpenSearch",
+    "repo": "opensearch-project/OpenSearch",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dagster-io.png",
+    "company": "Dagster",
+    "repo": "dagster-io/dagster",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jellyfin.png",
+    "company": "Jellyfin",
+    "repo": "jellyfin/jellyfin",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/heartexlabs.png",
+    "company": "Label Studio",
+    "repo": "heartexlabs/label-studio",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rustdesk.png",
+    "company": "RustDesk",
+    "repo": "rustdesk/rustdesk",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/wekan.png",
+    "company": "Wekan",
+    "repo": "wekan/wekan",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ShareX.png",
+    "company": "ShareX",
+    "repo": "ShareX/ShareX",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/containers.png",
+    "company": "Podman",
+    "repo": "containers/podman",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Kong.png",
+    "company": "Insomnia",
+    "repo": "Kong/insomnia",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vuejs.png",
+    "company": "VuePress",
+    "repo": "vuejs/vuepress",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Dolibarr.png",
+    "company": "Dolibarr",
+    "repo": "Dolibarr/dolibarr",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/misskey-dev.png",
+    "company": "Misskey",
+    "repo": "misskey-dev/misskey",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/spree.png",
+    "company": "Spree",
+    "repo": "spree/spree",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jitsi.png",
+    "company": "Jitsi Meet",
+    "repo": "jitsi/jitsi-meet",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/photoprism.png",
+    "company": "PhotoPrism",
+    "repo": "photoprism/photoprism",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/organicmaps.png",
+    "company": "Organic Maps",
+    "repo": "organicmaps/organicmaps",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apache.png",
+    "company": "Apache APISIX",
+    "repo": "apache/apisix",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/prefecthq.png",
+    "company": "Prefect",
+    "repo": "prefecthq/prefect",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cube-js.png",
+    "company": "Cube",
+    "repo": "cube-js/cube.js",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mattermost.png",
+    "company": "Focalboard",
+    "repo": "mattermost/focalboard",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/TryGhost.png",
+    "company": "Ghost",
+    "repo": "TryGhost/Ghost",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/medusajs.png",
+    "company": "Medusa",
+    "repo": "medusajs/medusa",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/projectdiscovery.png",
+    "company": "Nuclei",
+    "repo": "projectdiscovery/nuclei",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/netbox-community.png",
+    "company": "NetBox",
+    "repo": "netbox-community/netbox",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/makeplane.png",
+    "company": "Plane",
+    "repo": "makeplane/plane",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://openhero.art/svg/logo-openhero.svg",
+    "company": "Openhero",
+    "repo": "CristianOlivera1/openhero",
+    "category": "devtools",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://i.postimg.cc/25gx0cT6/Group-1000002896.png",
+    "company": "Openvid",
+    "repo": "CristianOlivera1/openvid",
+    "category": "media",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://boiler.iamabhinav.dev/_astro/logo.DKe5qaTa.svg",
+    "company": "Boiler",
+    "repo": "Rishiyaduwanshi/boiler",
+    "category": "devtools",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://raw.githubusercontent.com/Simon-He95/markstream-vue/main/docs/public/app-icon.svg",
+    "company": "Markstream",
+    "repo": "Simon-He95/markstream-vue",
+    "category": "devtools",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://github.com/Tura-AI.png",
+    "company": "Tura",
+    "repo": "Tura-AI/tura",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/raycast.png",
+    "company": "Raycast",
+    "repo": "raycast/extensions",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ApeWorX.png",
+    "company": "web3.py",
+    "repo": "ApeWorX/web3.py",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/maximhq.png",
+    "company": "bifrost",
+    "repo": "maximhq/bifrost",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/kelektiv.png",
+    "company": "node-cron",
+    "repo": "kelektiv/node-cron",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/gchq.png",
+    "company": "CyberChef",
+    "repo": "gchq/CyberChef",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Guake.png",
+    "company": "guake",
+    "repo": "Guake/guake",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vuetifyjs.png",
+    "company": "vuetify",
+    "repo": "vuetifyjs/vuetify",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hashicorp.png",
+    "company": "terraform-provider-azurerm",
+    "repo": "hashicorp/terraform-provider-azurerm",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dimforge.png",
+    "company": "nalgebra",
+    "repo": "dimforge/nalgebra",
+    "category": "science",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/deskflow.png",
+    "company": "deskflow",
+    "repo": "deskflow/deskflow",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rakudo.png",
+    "company": "rakudo",
+    "repo": "rakudo/rakudo",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/sitespeedio.png",
+    "company": "sitespeed.io",
+    "repo": "sitespeedio/sitespeed.io",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vimeo.png",
+    "company": "psalm",
+    "repo": "vimeo/psalm",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/symfony.png",
+    "company": "symfony",
+    "repo": "symfony/symfony",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/scipy.png",
+    "company": "scipy",
+    "repo": "scipy/scipy",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apache.png",
+    "company": "openwhisk",
+    "repo": "apache/openwhisk",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vim-test.png",
+    "company": "vim-test",
+    "repo": "vim-test/vim-test",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Chocobozzz.png",
+    "company": "PeerTube",
+    "repo": "Chocobozzz/PeerTube",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/camunda.png",
+    "company": "camunda",
+    "repo": "camunda/camunda",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apache.png",
+    "company": "shardingsphere",
+    "repo": "apache/shardingsphere",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/globaleaks.png",
+    "company": "globaleaks-whistleblowing-software",
+    "repo": "globaleaks/globaleaks-whistleblowing-software",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenLiveWriter.png",
+    "company": "OpenLiveWriter",
+    "repo": "OpenLiveWriter/OpenLiveWriter",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ipython.png",
+    "company": "ipython",
+    "repo": "ipython/ipython",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/arc53.png",
+    "company": "DocsGPT",
+    "repo": "arc53/DocsGPT",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/osm-search.png",
+    "company": "Nominatim",
+    "repo": "osm-search/Nominatim",
+    "category": "science",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/openzfs.png",
+    "company": "zfs",
+    "repo": "openzfs/zfs",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rubocop.png",
+    "company": "rubocop",
+    "repo": "rubocop/rubocop",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mimblewimble.png",
+    "company": "grin",
+    "repo": "mimblewimble/grin",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/microsoft.png",
+    "company": "GSL",
+    "repo": "microsoft/GSL",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pester.png",
+    "company": "Pester",
+    "repo": "pester/Pester",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/eclipse-che.png",
+    "company": "che",
+    "repo": "eclipse-che/che",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/linkedin.png",
+    "company": "cruise-control",
+    "repo": "linkedin/cruise-control",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vmware.png",
+    "company": "versatile-data-kit",
+    "repo": "vmware/versatile-data-kit",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mljar.png",
+    "company": "mljar-supervised",
+    "repo": "mljar/mljar-supervised",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/GoogleChrome.png",
+    "company": "lighthouse",
+    "repo": "GoogleChrome/lighthouse",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/wordpress-mobile.png",
+    "company": "WordPress-Android",
+    "repo": "wordpress-mobile/WordPress-Android",
+    "category": "mobile",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/validatorjs.png",
+    "company": "validator.js",
+    "repo": "validatorjs/validator.js",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tizonia.png",
+    "company": "tizonia-openmax-il",
+    "repo": "tizonia/tizonia-openmax-il",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jupyter-widgets.png",
+    "company": "ipywidgets",
+    "repo": "jupyter-widgets/ipywidgets",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/supercollider.png",
+    "company": "supercollider",
+    "repo": "supercollider/supercollider",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/borgbackup.png",
+    "company": "borg",
+    "repo": "borgbackup/borg",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/certbot.png",
+    "company": "certbot",
+    "repo": "certbot/certbot",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/internetarchive.png",
+    "company": "openlibrary",
+    "repo": "internetarchive/openlibrary",
+    "category": "education",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tektoncd.png",
+    "company": "pipeline",
+    "repo": "tektoncd/pipeline",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/DynamoRIO.png",
+    "company": "dynamorio",
+    "repo": "DynamoRIO/dynamorio",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apache.png",
+    "company": "dubbo",
+    "repo": "apache/dubbo",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/glpi-project.png",
+    "company": "glpi",
+    "repo": "glpi-project/glpi",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/catboost.png",
+    "company": "catboost",
+    "repo": "catboost/catboost",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/elastic.png",
+    "company": "kibana",
+    "repo": "elastic/kibana",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/panda3d.png",
+    "company": "panda3d",
+    "repo": "panda3d/panda3d",
+    "category": "gaming",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/appbaseio.png",
+    "company": "ReactiveSearch",
+    "repo": "appbaseio/reactivesearch",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/alibaba.png",
+    "company": "nacos",
+    "repo": "alibaba/nacos",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Lightning-AI.png",
+    "company": "pytorch-lightning",
+    "repo": "Lightning-AI/pytorch-lightning",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/syncthing.png",
+    "company": "syncthing",
+    "repo": "syncthing/syncthing",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/quarkusio.png",
+    "company": "quarkus",
+    "repo": "quarkusio/quarkus",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/typetools.png",
+    "company": "checker-framework",
+    "repo": "typetools/checker-framework",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/GoogleChromeLabs.png",
+    "company": "squoosh",
+    "repo": "GoogleChromeLabs/squoosh",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/p4lang.png",
+    "company": "behavioral-model",
+    "repo": "p4lang/behavioral-model",
+    "category": "iot",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dotnet.png",
+    "company": "BenchmarkDotNet",
+    "repo": "dotnet/BenchmarkDotNet",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dotnet.png",
+    "company": "extensions",
+    "repo": "dotnet/extensions",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/JuliaLang.png",
+    "company": "julia",
+    "repo": "JuliaLang/julia",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/argoproj.png",
+    "company": "argo-workflows",
+    "repo": "argoproj/argo-workflows",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/getgauge.png",
+    "company": "taiko",
+    "repo": "getgauge/taiko",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/eslint.png",
+    "company": "eslint",
+    "repo": "eslint/eslint",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/collective.png",
+    "company": "icalendar",
+    "repo": "collective/icalendar",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/graphhopper.png",
+    "company": "graphhopper",
+    "repo": "graphhopper/graphhopper",
+    "category": "science",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/microsoft.png",
+    "company": "PowerToys",
+    "repo": "microsoft/PowerToys",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/TeamNewPipe.png",
+    "company": "NewPipe",
+    "repo": "TeamNewPipe/NewPipe",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/oxyplot.png",
+    "company": "oxyplot",
+    "repo": "oxyplot/oxyplot",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/renovatebot.png",
+    "company": "renovate",
+    "repo": "renovatebot/renovate",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/glideapps.png",
+    "company": "quicktype",
+    "repo": "glideapps/quicktype",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/AssemblyScript.png",
+    "company": "assemblyscript",
+    "repo": "AssemblyScript/assemblyscript",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/spack.png",
+    "company": "spack",
+    "repo": "spack/spack",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apache.png",
+    "company": "trafficserver",
+    "repo": "apache/trafficserver",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Provenance-Emu.png",
+    "company": "Provenance",
+    "repo": "Provenance-Emu/Provenance",
+    "category": "gaming",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/transact-rs.png",
+    "company": "sqlx",
+    "repo": "transact-rs/sqlx",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/spotbugs.png",
+    "company": "spotbugs",
+    "repo": "spotbugs/spotbugs",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenTTD.png",
+    "company": "OpenTTD",
+    "repo": "OpenTTD/OpenTTD",
+    "category": "gaming",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/diesel-rs.png",
+    "company": "diesel",
+    "repo": "diesel-rs/diesel",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/aws.png",
+    "company": "aws-cdk",
+    "repo": "aws/aws-cdk",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/PalisadoesFoundation.png",
+    "company": "talawa-admin",
+    "repo": "PalisadoesFoundation/talawa-admin",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pnpm.png",
+    "company": "pnpm",
+    "repo": "pnpm/pnpm",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/miroiu.png",
+    "company": "nodify",
+    "repo": "miroiu/nodify",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/python-visualization.png",
+    "company": "folium",
+    "repo": "python-visualization/folium",
+    "category": "science",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/statsmodels.png",
+    "company": "statsmodels",
+    "repo": "statsmodels/statsmodels",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/redux-saga.png",
+    "company": "redux-saga",
+    "repo": "redux-saga/redux-saga",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/billimarie.png",
+    "company": "prosecutor-database",
+    "repo": "billimarie/prosecutor-database",
+    "category": "science",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/smallstep.png",
+    "company": "cli",
+    "repo": "smallstep/cli",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rapidsai.png",
+    "company": "cuml",
+    "repo": "rapidsai/cuml",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/flipt-io.png",
+    "company": "Flipt",
+    "repo": "flipt-io/flipt",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/isomorphic-git.png",
+    "company": "isomorphic-git",
+    "repo": "isomorphic-git/isomorphic-git",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/getzola.png",
+    "company": "zola",
+    "repo": "getzola/zola",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nodeSolidServer.png",
+    "company": "node-solid-server",
+    "repo": "nodeSolidServer/node-solid-server",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/http4s.png",
+    "company": "http4s",
+    "repo": "http4s/http4s",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cake-build.png",
+    "company": "website",
+    "repo": "cake-build/website",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dotnet.png",
+    "company": "spark",
+    "repo": "dotnet/spark",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/TeamAmaze.png",
+    "company": "AmazeFileManager",
+    "repo": "TeamAmaze/AmazeFileManager",
+    "category": "mobile",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rodrigo-arenas.png",
+    "company": "Sklearn-genetic-opt",
+    "repo": "rodrigo-arenas/Sklearn-genetic-opt",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/fastify.png",
+    "company": "fastify",
+    "repo": "fastify/fastify",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/grafana.png",
+    "company": "loki",
+    "repo": "grafana/loki",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/purpleidea.png",
+    "company": "mgmt",
+    "repo": "purpleidea/mgmt",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/stumpy-dev.png",
+    "company": "stumpy",
+    "repo": "stumpy-dev/stumpy",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cvat-ai.png",
+    "company": "cvat",
+    "repo": "cvat-ai/cvat",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ankidroid.png",
+    "company": "Anki-Android",
+    "repo": "ankidroid/Anki-Android",
+    "category": "education",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/facebook.png",
+    "company": "fresco",
+    "repo": "facebook/fresco",
+    "category": "mobile",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/StackStorm.png",
+    "company": "StackStorm",
+    "repo": "StackStorm/st2",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/alteryx.png",
+    "company": "featuretools",
+    "repo": "alteryx/featuretools",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pyupio.png",
+    "company": "safety",
+    "repo": "pyupio/safety",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apify.png",
+    "company": "crawlee",
+    "repo": "apify/crawlee",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/compas-dev.png",
+    "company": "compas_fab",
+    "repo": "compas-dev/compas_fab",
+    "category": "iot",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/snabbdom.png",
+    "company": "snabbdom",
+    "repo": "snabbdom/snabbdom",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Icinga.png",
+    "company": "icinga2",
+    "repo": "Icinga/icinga2",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tchiotludo.png",
+    "company": "akhq",
+    "repo": "tchiotludo/akhq",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/kestra-io.png",
+    "company": "kestra",
+    "repo": "kestra-io/kestra",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/valhalla.png",
+    "company": "valhalla",
+    "repo": "valhalla/valhalla",
+    "category": "science",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rust-lang.png",
+    "company": "rust-clippy",
+    "repo": "rust-lang/rust-clippy",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/serverless.png",
+    "company": "serverless",
+    "repo": "serverless/serverless",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/UPC.png",
+    "company": "ravada",
+    "repo": "UPC/ravada",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mesonbuild.png",
+    "company": "meson",
+    "repo": "mesonbuild/meson",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/grafana.png",
+    "company": "k6",
+    "repo": "grafana/k6",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ember-cli.png",
+    "company": "ember-cli",
+    "repo": "ember-cli/ember-cli",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenBeta.png",
+    "company": "open-tacos",
+    "repo": "OpenBeta/open-tacos",
+    "category": "science",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jupyterhub.png",
+    "company": "binderhub",
+    "repo": "jupyterhub/binderhub",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mike42.png",
+    "company": "escpos-php",
+    "repo": "mike42/escpos-php",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/linkerd.png",
+    "company": "linkerd2",
+    "repo": "linkerd/linkerd2",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/helm.png",
+    "company": "helm",
+    "repo": "helm/helm",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jenkins-x.png",
+    "company": "jx",
+    "repo": "jenkins-x/jx",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/whitesmith.png",
+    "company": "rubycritic",
+    "repo": "whitesmith/rubycritic",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/aws.png",
+    "company": "s2n-tls",
+    "repo": "aws/s2n-tls",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/bitwarden.png",
+    "company": "clients",
+    "repo": "bitwarden/clients",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/automl.png",
+    "company": "auto-sklearn",
+    "repo": "automl/auto-sklearn",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/MaterialDesignInXAML.png",
+    "company": "MaterialDesignInXamlToolkit",
+    "repo": "MaterialDesignInXAML/MaterialDesignInXamlToolkit",
+    "category": "design",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/bazelbuild.png",
+    "company": "bazel",
+    "repo": "bazelbuild/bazel",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/backstage.png",
+    "company": "backstage",
+    "repo": "backstage/backstage",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/lark-parser.png",
+    "company": "lark",
+    "repo": "lark-parser/lark",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/haproxy.png",
+    "company": "haproxy",
+    "repo": "haproxy/haproxy",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/elastic.png",
+    "company": "beats",
+    "repo": "elastic/beats",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/angular.png",
+    "company": "components",
+    "repo": "angular/components",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/kubernetes-sigs.png",
+    "company": "krew",
+    "repo": "kubernetes-sigs/krew",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apache.png",
+    "company": "doris",
+    "repo": "apache/doris",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/marmelab.png",
+    "company": "react-admin",
+    "repo": "marmelab/react-admin",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/angular.png",
+    "company": "angular",
+    "repo": "angular/angular",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dotfiles.png",
+    "company": "dotfiles.github.com",
+    "repo": "dotfiles/dotfiles.github.com",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nannou-org.png",
+    "company": "nannou",
+    "repo": "nannou-org/nannou",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nextcloud.png",
+    "company": "android",
+    "repo": "nextcloud/android",
+    "category": "mobile",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/juspay.png",
+    "company": "hyperswitch",
+    "repo": "juspay/hyperswitch",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/openemr.png",
+    "company": "openemr",
+    "repo": "openemr/openemr",
+    "category": "science",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/buildpacks.png",
+    "company": "pack",
+    "repo": "buildpacks/pack",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jvondermarck.png",
+    "company": "dinosaur-exploder",
+    "repo": "jvondermarck/dinosaur-exploder",
+    "category": "gaming",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/clojure-emacs.png",
+    "company": "cider",
+    "repo": "clojure-emacs/cider",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/newsboat.png",
+    "company": "newsboat",
+    "repo": "newsboat/newsboat",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/flarum.png",
+    "company": "Flarum",
+    "repo": "flarum/framework",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/imsnif.png",
+    "company": "bandwhich",
+    "repo": "imsnif/bandwhich",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Noovolari.png",
+    "company": "leapp",
+    "repo": "Noovolari/leapp",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tenancy.png",
+    "company": "multi-tenant",
+    "repo": "tenancy/multi-tenant",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/react.png",
+    "company": "react-native",
+    "repo": "react/react-native",
+    "category": "mobile",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/coder.png",
+    "company": "terraform-provider-coder",
+    "repo": "coder/terraform-provider-coder",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pywinauto.png",
+    "company": "pywinauto",
+    "repo": "pywinauto/pywinauto",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/gomods.png",
+    "company": "athens",
+    "repo": "gomods/athens",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/UniversalMediaServer.png",
+    "company": "UniversalMediaServer",
+    "repo": "UniversalMediaServer/UniversalMediaServer",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/qtop.png",
+    "company": "qtop",
+    "repo": "qtop/qtop",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/namhyung.png",
+    "company": "uftrace",
+    "repo": "namhyung/uftrace",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/GoogleContainerTools.png",
+    "company": "jib",
+    "repo": "GoogleContainerTools/jib",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/projectcontour.png",
+    "company": "contour",
+    "repo": "projectcontour/contour",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/4paradigm.png",
+    "company": "OpenMLDB",
+    "repo": "4paradigm/OpenMLDB",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/winstonjs.png",
+    "company": "winston",
+    "repo": "winstonjs/winston",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/radareorg.png",
+    "company": "radare2",
+    "repo": "radareorg/radare2",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/elastic.png",
+    "company": "elasticsearch",
+    "repo": "elastic/elasticsearch",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/gnuradio.png",
+    "company": "gnuradio",
+    "repo": "gnuradio/gnuradio",
+    "category": "iot",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/camel-ai.png",
+    "company": "camel",
+    "repo": "camel-ai/camel",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/WordPress.png",
+    "company": "gutenberg",
+    "repo": "WordPress/gutenberg",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/solidusio.png",
+    "company": "solidus",
+    "repo": "solidusio/solidus",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dotnet.png",
+    "company": "command-line-api",
+    "repo": "dotnet/command-line-api",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pytorch.png",
+    "company": "pytorch",
+    "repo": "pytorch/pytorch",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/amelioro.png",
+    "company": "ameliorate",
+    "repo": "amelioro/ameliorate",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jupyterlab.png",
+    "company": "jupyterlab",
+    "repo": "jupyterlab/jupyterlab",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/software-mansion.png",
+    "company": "react-native-svg",
+    "repo": "software-mansion/react-native-svg",
+    "category": "mobile",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/collectd.png",
+    "company": "collectd",
+    "repo": "collectd/collectd",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/diasurgical.png",
+    "company": "DevilutionX",
+    "repo": "diasurgical/DevilutionX",
+    "category": "gaming",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/compiler-explorer.png",
+    "company": "compiler-explorer",
+    "repo": "compiler-explorer/compiler-explorer",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/aboutcode-org.png",
+    "company": "scancode-toolkit",
+    "repo": "aboutcode-org/scancode-toolkit",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Agenta-AI.png",
+    "company": "agenta",
+    "repo": "Agenta-AI/agenta",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/beautifier.png",
+    "company": "js-beautify",
+    "repo": "beautifier/js-beautify",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/PointCloudLibrary.png",
+    "company": "pcl",
+    "repo": "PointCloudLibrary/pcl",
+    "category": "science",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apache.png",
+    "company": "incubator-seata",
+    "repo": "apache/incubator-seata",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tmpvar.png",
+    "company": "jsdom",
+    "repo": "tmpvar/jsdom",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dotnet.png",
+    "company": "docs",
+    "repo": "dotnet/docs",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/sstephenson.png",
+    "company": "rbenv",
+    "repo": "sstephenson/rbenv",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Microsoft.png",
+    "company": "vscode",
+    "repo": "Microsoft/vscode",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/WindowsAzure.png",
+    "company": "azure-sdk-for-net",
+    "repo": "WindowsAzure/azure-sdk-for-net",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/godotengine.png",
+    "company": "godot-docs",
+    "repo": "godotengine/godot-docs",
+    "category": "gaming",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nim-lang.png",
+    "company": "Nim",
+    "repo": "nim-lang/Nim",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nltk.png",
+    "company": "nltk",
+    "repo": "nltk/nltk",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/keepassxreboot.png",
+    "company": "KeePassXC",
+    "repo": "keepassxreboot/keepassxc",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/salesagility.png",
+    "company": "SuiteCRM",
+    "repo": "salesagility/SuiteCRM",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/invoiceninja.png",
+    "company": "Invoice Ninja",
+    "repo": "invoiceninja/invoiceninja",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/harness.png",
+    "company": "Drone",
+    "repo": "harness/drone",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Budibase.png",
+    "company": "Budibase",
+    "repo": "Budibase/budibase",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/BookStackApp.png",
+    "company": "BookStack",
+    "repo": "BookStackApp/BookStack",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/coollabsio.png",
+    "company": "Coolify",
+    "repo": "coollabsio/coolify",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/penpot.png",
+    "company": "Penpot",
+    "repo": "penpot/penpot",
+    "category": "design",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/humhub.png",
+    "company": "HumHub",
+    "repo": "humhub/humhub",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nopSolutions.png",
+    "company": "nopCommerce",
+    "repo": "nopSolutions/nopCommerce",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ckan.png",
+    "company": "CKAN",
+    "repo": "ckan/ckan",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/VictoriaMetrics.png",
+    "company": "VictoriaMetrics",
+    "repo": "VictoriaMetrics/VictoriaMetrics",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/unoplatform.png",
+    "company": "Uno Platform",
+    "repo": "unoplatform/uno",
+    "category": "mobile",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/iv-org.png",
+    "company": "Invidious",
+    "repo": "iv-org/invidious",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mautic.png",
+    "company": "Mautic",
+    "repo": "mautic/mautic",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/meilisearch.png",
+    "company": "Meilisearch",
+    "repo": "meilisearch/meilisearch",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/beekeeper-studio.png",
+    "company": "Beekeeper Studio",
+    "repo": "beekeeper-studio/beekeeper-studio",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/xournalpp.png",
+    "company": "Xournal++",
+    "repo": "xournalpp/xournalpp",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/LMMS.png",
+    "company": "LMMS",
+    "repo": "LMMS/lmms",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/buildbot.png",
+    "company": "Buildbot",
+    "repo": "buildbot/buildbot",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/owncloud.png",
+    "company": "ownCloud",
+    "repo": "owncloud/core",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ether.png",
+    "company": "Etherpad",
+    "repo": "ether/etherpad-lite",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/arangodb.png",
+    "company": "ArangoDB",
+    "repo": "arangodb/arangodb",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/openscad.png",
+    "company": "OpenSCAD",
+    "repo": "openscad/openscad",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ankitects.png",
+    "company": "Anki",
+    "repo": "ankitects/anki",
+    "category": "education",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/timescale.png",
+    "company": "TimescaleDB",
+    "repo": "timescale/timescaledb",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/outline.png",
+    "company": "Outline",
+    "repo": "outline/outline",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mikecao.png",
+    "company": "Umami",
+    "repo": "mikecao/umami",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/streetwriters.png",
+    "company": "Notesnook",
+    "repo": "streetwriters/notesnook",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/filebrowser.png",
+    "company": "File Browser",
+    "repo": "filebrowser/filebrowser",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/minio.png",
+    "company": "MinIO",
+    "repo": "minio/minio",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ONLYOFFICE.png",
+    "company": "ONLYOFFICE",
+    "repo": "ONLYOFFICE/DocumentServer",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/neo4j.png",
+    "company": "Neo4j",
+    "repo": "neo4j/neo4j",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nvaccess.png",
+    "company": "NVDA",
+    "repo": "nvaccess/nvda",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Sylius.png",
+    "company": "Sylius",
+    "repo": "Sylius/Sylius",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/baptisteArno.png",
+    "company": "Typebot",
+    "repo": "baptisteArno/typebot.io",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/JanusGraph.png",
+    "company": "JanusGraph",
+    "repo": "JanusGraph/janusgraph",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/shopware.png",
+    "company": "Shopware",
+    "repo": "shopware/platform",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mifi.png",
+    "company": "LosslessCut",
+    "repo": "mifi/lossless-cut",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/typesense.png",
+    "company": "Typesense",
+    "repo": "typesense/typesense",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/wallabag.png",
+    "company": "wallabag",
+    "repo": "wallabag/wallabag",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/darktable-org.png",
+    "company": "darktable",
+    "repo": "darktable-org/darktable",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/qdrant.png",
+    "company": "Qdrant",
+    "repo": "qdrant/qdrant",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/deepset-ai.png",
+    "company": "Haystack",
+    "repo": "deepset-ai/haystack",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/allinurl.png",
+    "company": "GoAccess",
+    "repo": "allinurl/goaccess",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/FreeTubeApp.png",
+    "company": "FreeTube",
+    "repo": "FreeTubeApp/FreeTube",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pimcore.png",
+    "company": "Pimcore",
+    "repo": "pimcore/pimcore",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/returntocorp.png",
+    "company": "Semgrep",
+    "repo": "returntocorp/semgrep",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/semi-technologies.png",
+    "company": "Weaviate",
+    "repo": "semi-technologies/weaviate",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/temporalio.png",
+    "company": "Temporal",
+    "repo": "temporalio/temporal",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Requarks.png",
+    "company": "Wiki.js",
+    "repo": "Requarks/wiki",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/firefly-iii.png",
+    "company": "Firefly III",
+    "repo": "firefly-iii/firefly-iii",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/steven-tey.png",
+    "company": "Dub",
+    "repo": "steven-tey/dub",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ant-media.png",
+    "company": "Ant Media Server",
+    "repo": "ant-media/Ant-Media-Server",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vendure-ecommerce.png",
+    "company": "Vendure",
+    "repo": "vendure-ecommerce/vendure",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cryptomator.png",
+    "company": "Cryptomator",
+    "repo": "cryptomator/cryptomator",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rrweb-io.png",
+    "company": "rrweb",
+    "repo": "rrweb-io/rrweb",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/netbirdio.png",
+    "company": "NetBird",
+    "repo": "netbirdio/netbird",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/LemmyNet.png",
+    "company": "Lemmy",
+    "repo": "LemmyNet/lemmy",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/radix-ui.png",
+    "company": "Radix UI",
+    "repo": "radix-ui/primitives",
+    "category": "design",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenBB-finance.png",
+    "company": "OpenBB",
+    "repo": "OpenBB-finance/OpenBBTerminal",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/VSCodium.png",
+    "company": "VSCodium",
+    "repo": "VSCodium/vscodium",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/FlaxEngine.png",
+    "company": "Flax Engine",
+    "repo": "FlaxEngine/FlaxEngine",
+    "category": "gaming",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Zettlr.png",
+    "company": "Zettlr",
+    "repo": "Zettlr/Zettlr",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/splitbrain.png",
+    "company": "DokuWiki",
+    "repo": "splitbrain/dokuwiki",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/webmin.png",
+    "company": "Webmin",
+    "repo": "webmin/webmin",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/docmost.png",
+    "company": "Docmost",
+    "repo": "docmost/docmost",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/manticoresoftware.png",
+    "company": "Manticore Search",
+    "repo": "manticoresoftware/manticoresearch",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/haiwen.png",
+    "company": "Seafile",
+    "repo": "haiwen/seafile",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/opentoonz.png",
+    "company": "OpenToonz",
+    "repo": "opentoonz/opentoonz",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/CollaboraOnline.png",
+    "company": "Collabora Online",
+    "repo": "CollaboraOnline/online",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/gitroomhq.png",
+    "company": "Postiz",
+    "repo": "gitroomhq/postiz-app",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dokku.png",
+    "company": "Dokku",
+    "repo": "dokku/dokku",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ory.png",
+    "company": "Ory Hydra",
+    "repo": "ory/hydra",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/TeamPiped.png",
+    "company": "Piped",
+    "repo": "TeamPiped/Piped",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/YOURLS.png",
+    "company": "YOURLS",
+    "repo": "YOURLS/YOURLS",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/bitwarden.png",
+    "company": "Bitwarden",
+    "repo": "bitwarden/server",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/advplyr.png",
+    "company": "Audiobookshelf",
+    "repo": "advplyr/audiobookshelf",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/plankanban.png",
+    "company": "Planka",
+    "repo": "plankanban/planka",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/authelia.png",
+    "company": "Authelia",
+    "repo": "authelia/authelia",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/HeidiSQL.png",
+    "company": "HeidiSQL",
+    "repo": "HeidiSQL/HeidiSQL",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/sandstorm-io.png",
+    "company": "Sandstorm",
+    "repo": "sandstorm-io/sandstorm",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/knadh.png",
+    "company": "listmonk",
+    "repo": "knadh/listmonk",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/quickwit-oss.png",
+    "company": "Quickwit",
+    "repo": "quickwit-oss/quickwit",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/reactioncommerce.png",
+    "company": "Reaction Commerce",
+    "repo": "reactioncommerce/reaction",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/juanfont.png",
+    "company": "Headscale",
+    "repo": "juanfont/headscale",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/binwiederhier.png",
+    "company": "ntfy",
+    "repo": "binwiederhier/ntfy",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/formbricks.png",
+    "company": "Formbricks",
+    "repo": "formbricks/formbricks",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/CapRover.png",
+    "company": "CapRover",
+    "repo": "CapRover/CapRover",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Piwigo.png",
+    "company": "Piwigo",
+    "repo": "Piwigo/Piwigo",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pocketbase.png",
+    "company": "PocketBase",
+    "repo": "pocketbase/pocketbase",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/navidrome.png",
+    "company": "Navidrome",
+    "repo": "navidrome/navidrome",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/serghey-rodin.png",
+    "company": "Vesta",
+    "repo": "serghey-rodin/vesta",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Cisco-Talos.png",
+    "company": "ClamAV",
+    "repo": "Cisco-Talos/clamav",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vuestorefront.png",
+    "company": "Vue Storefront",
+    "repo": "vuestorefront/vue-storefront",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/fritzing.png",
+    "company": "Fritzing",
+    "repo": "fritzing/fritzing-app",
+    "category": "iot",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/friendica.png",
+    "company": "Friendica",
+    "repo": "friendica/friendica",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/AutomaApp.png",
+    "company": "Automa",
+    "repo": "AutomaApp/automa",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/bagisto.png",
+    "company": "Bagisto",
+    "repo": "bagisto/bagisto",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dream-num.png",
+    "company": "Univer",
+    "repo": "dream-num/univer",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/opnsense.png",
+    "company": "OPNsense",
+    "repo": "opnsense/core",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/leantime.png",
+    "company": "Leantime",
+    "repo": "leantime/leantime",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/webstudio-is.png",
+    "company": "Webstudio",
+    "repo": "webstudio-is/webstudio-designer",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ever-co.png",
+    "company": "Ever Gauzy",
+    "repo": "ever-co/ever-gauzy",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/openfaas.png",
+    "company": "OpenFaaS",
+    "repo": "openfaas/faas",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mickael-kerjean.png",
+    "company": "Filestash",
+    "repo": "mickael-kerjean/filestash",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/gravitl.png",
+    "company": "Netmaker",
+    "repo": "gravitl/netmaker",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/microweber.png",
+    "company": "Microweber",
+    "repo": "microweber/microweber",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/BuilderIO.png",
+    "company": "Builder.io",
+    "repo": "BuilderIO/builder",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/homebridge.png",
+    "company": "Homebridge",
+    "repo": "homebridge/homebridge",
+    "category": "iot",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/storj.png",
+    "company": "Storj",
+    "repo": "storj/storj",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dgraph-io.png",
+    "company": "Dgraph",
+    "repo": "dgraph-io/dgraph",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mltframework.png",
+    "company": "Shotcut",
+    "repo": "mltframework/shotcut",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/gristlabs.png",
+    "company": "Grist",
+    "repo": "gristlabs/grist-core",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hestiacp.png",
+    "company": "HestiaCP",
+    "repo": "hestiacp/hestiacp",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tinacms.png",
+    "company": "TinaCMS",
+    "repo": "tinacms/tinacms",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/lbryio.png",
+    "company": "LBRY",
+    "repo": "lbryio/lbry-sdk",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/xwiki-labs.png",
+    "company": "CryptPad",
+    "repo": "xwiki-labs/cryptpad",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/lobsters.png",
+    "company": "Lobsters",
+    "repo": "lobsters/lobsters",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/filecxx.png",
+    "company": "FileCentipede",
+    "repo": "filecxx/FileCentipede",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/saltcorn.png",
+    "company": "Saltcorn",
+    "repo": "saltcorn/saltcorn",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/discourse.png",
+    "company": "Discourse",
+    "repo": "discourse/discourse",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Flagsmith.png",
+    "company": "Flagsmith",
+    "repo": "Flagsmith/flagsmith",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/erxes.png",
+    "company": "Erxes",
+    "repo": "erxes/erxes",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ActivityWatch.png",
+    "company": "ActivityWatch",
+    "repo": "ActivityWatch/activitywatch",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/kevinpapst.png",
+    "company": "Kimai",
+    "repo": "kevinpapst/kimai2",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/crowdsecurity.png",
+    "company": "CrowdSec",
+    "repo": "crowdsecurity/crowdsec",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/woodpecker-ci.png",
+    "company": "Woodpecker CI",
+    "repo": "woodpecker-ci/woodpecker",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hedgedoc.png",
+    "company": "HedgeDoc",
+    "repo": "hedgedoc/hedgedoc",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jenkinsci.png",
+    "company": "Jenkins",
+    "repo": "jenkinsci/jenkins",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cloudquery.png",
+    "company": "CloudQuery",
+    "repo": "cloudquery/cloudquery",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/illacloud.png",
+    "company": "ILLA",
+    "repo": "illacloud/illa-builder",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apostrophecms.png",
+    "company": "ApostropheCMS",
+    "repo": "apostrophecms/apostrophe",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jina-ai.png",
+    "company": "Jina",
+    "repo": "jina-ai/jina",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/armory3d.png",
+    "company": "ArmorPaint",
+    "repo": "armory3d/armorpaint",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/NatronGitHub.png",
+    "company": "Natron",
+    "repo": "NatronGitHub/Natron",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/freeplane.png",
+    "company": "Freeplane",
+    "repo": "freeplane/freeplane",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/TwiN.png",
+    "company": "Gatus",
+    "repo": "TwiN/gatus",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dendronhq.png",
+    "company": "Dendron",
+    "repo": "dendronhq/dendron",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/greenshot.png",
+    "company": "Greenshot",
+    "repo": "greenshot/greenshot",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/plausible.png",
+    "company": "Plausible",
+    "repo": "plausible/analytics",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/olive-editor.png",
+    "company": "Olive",
+    "repo": "olive-editor/olive",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/superseriousbusiness.png",
+    "company": "GoToSocial",
+    "repo": "superseriousbusiness/gotosocial",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/akaunting.png",
+    "company": "Akaunting",
+    "repo": "akaunting/akaunting",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/concrete5.png",
+    "company": "Concrete CMS",
+    "repo": "concrete5/concrete5",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/postalserver.png",
+    "company": "Postal",
+    "repo": "postalserver/postal",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/CrowdDotDev.png",
+    "company": "Crowd.dev",
+    "repo": "CrowdDotDev/crowd.dev",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/clickvote.png",
+    "company": "Clickvote",
+    "repo": "clickvote/clickvote",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/sulu.png",
+    "company": "Sulu",
+    "repo": "sulu/sulu",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/silexlabs.png",
+    "company": "Silex",
+    "repo": "silexlabs/Silex",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/uvdesk.png",
+    "company": "UVdesk",
+    "repo": "uvdesk/community-skeleton",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/automatisch.png",
+    "company": "Automatisch",
+    "repo": "automatisch/automatisch",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/teamhanko.png",
+    "company": "Hanko",
+    "repo": "teamhanko/hanko",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/bleachbit.png",
+    "company": "BleachBit",
+    "repo": "bleachbit/bleachbit",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/valeriansaliou.png",
+    "company": "Sonic",
+    "repo": "valeriansaliou/sonic",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/countly.png",
+    "company": "Countly",
+    "repo": "countly/countly-server",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cortexlabs.png",
+    "company": "Cortex",
+    "repo": "cortexlabs/cortex",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/nhost.png",
+    "company": "Nhost",
+    "repo": "nhost/nhost",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/prabhatsharma.png",
+    "company": "Zinc",
+    "repo": "prabhatsharma/zinc",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/beemdevelopment.png",
+    "company": "Aegis",
+    "repo": "beemdevelopment/Aegis",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/videolan.png",
+    "company": "VLC",
+    "repo": "videolan/vlc",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mfts.png",
+    "company": "Papermark",
+    "repo": "mfts/papermark",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cortezaproject.png",
+    "company": "Corteza",
+    "repo": "cortezaproject/corteza-server",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/filegator.png",
+    "company": "FileGator",
+    "repo": "filegator/filegator",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/postgres.png",
+    "company": "PostgreSQL",
+    "repo": "postgres/postgres",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mybb.png",
+    "company": "MyBB",
+    "repo": "mybb/mybb",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cinnyapp.png",
+    "company": "Cinny",
+    "repo": "cinnyapp/cinny",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/moodle.png",
+    "company": "Moodle",
+    "repo": "moodle/moodle",
+    "category": "education",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/unleash.png",
+    "company": "Unleash",
+    "repo": "unleash/unleash",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/LibrePCB.png",
+    "company": "LibrePCB",
+    "repo": "LibrePCB/LibrePCB",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/getfider.png",
+    "company": "Fider",
+    "repo": "getfider/fider",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/umputun.png",
+    "company": "Remark42",
+    "repo": "umputun/remark42",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/HiEventsDev.png",
+    "company": "Hi.Events",
+    "repo": "HiEventsDev/hi.events",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/CachetHQ.png",
+    "company": "Cachet",
+    "repo": "CachetHQ/Cachet",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/espocrm.png",
+    "company": "EspoCRM",
+    "repo": "espocrm/espocrm",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/berty.png",
+    "company": "Berty",
+    "repo": "berty/berty",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/YetiForceCompany.png",
+    "company": "YetiForce CRM",
+    "repo": "YetiForceCompany/YetiForceCRM",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apioo.png",
+    "company": "Fusio",
+    "repo": "apioo/fusio",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/safing.png",
+    "company": "Portmaster",
+    "repo": "safing/portmaster",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/oxen-io.png",
+    "company": "Session",
+    "repo": "oxen-io/session-desktop",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/authpass.png",
+    "company": "AuthPass",
+    "repo": "authpass/authpass",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/RestyaPlatform.png",
+    "company": "Restyaboard",
+    "repo": "RestyaPlatform/board",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/memgraph.png",
+    "company": "Memgraph",
+    "repo": "memgraph/memgraph",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/helpyio.png",
+    "company": "Helpy",
+    "repo": "helpyio/helpy",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/padams.png",
+    "company": "Open Web Analytics",
+    "repo": "padams/Open-Web-Analytics",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/writeas.png",
+    "company": "WriteFreely",
+    "repo": "writeas/writefreely",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/linagora.png",
+    "company": "Twake",
+    "repo": "linagora/Twake",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rowyio.png",
+    "company": "Rowy",
+    "repo": "rowyio/rowy",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/krayin.png",
+    "company": "Krayin CRM",
+    "repo": "krayin/laravel-crm",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/chaskiq.png",
+    "company": "Chaskiq",
+    "repo": "chaskiq/chaskiq",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/posativ.png",
+    "company": "Isso",
+    "repo": "posativ/isso",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/boxbilling.png",
+    "company": "BoxBilling",
+    "repo": "boxbilling/boxbilling",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/wireapp.png",
+    "company": "Wire",
+    "repo": "wireapp/wire",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/KlausSchaefers.png",
+    "company": "Quant-UX",
+    "repo": "KlausSchaefers/quant-ux",
+    "category": "design",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/orangehrm.png",
+    "company": "OrangeHRM",
+    "repo": "orangehrm/orangehrm",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/opf.png",
+    "company": "OpenProject",
+    "repo": "opf/openproject",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/blender.png",
+    "company": "Blender",
+    "repo": "blender/blender",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ploomber.png",
+    "company": "Ploomber",
+    "repo": "ploomber/ploomber",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/spacecloud-io.png",
+    "company": "Space Cloud",
+    "repo": "spacecloud-io/space-cloud",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/orchest.png",
+    "company": "Orchest",
+    "repo": "orchest/orchest",
+    "category": "ml",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apache.png",
+    "company": "Apache NiFi",
+    "repo": "apache/nifi",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ciur.png",
+    "company": "PaperMerge",
+    "repo": "ciur/papermerge",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/BoostIO.png",
+    "company": "Boost Note",
+    "repo": "BoostIO/BoostNote-App",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mayeaux.png",
+    "company": "NodeTube",
+    "repo": "mayeaux/nodetube",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/lesspass.png",
+    "company": "LessPass",
+    "repo": "lesspass/lesspass",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/thelia.png",
+    "company": "Thelia",
+    "repo": "thelia/thelia",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/redmine.png",
+    "company": "Redmine",
+    "repo": "redmine/redmine",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/oxen-io.png",
+    "company": "Lokinet",
+    "repo": "oxen-io/lokinet",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cozystack.png",
+    "company": "Cozystack",
+    "repo": "cozystack/cozystack",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/lukevella.png",
+    "company": "Rallly",
+    "repo": "lukevella/rallly",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Foundry376.png",
+    "company": "Mailspring",
+    "repo": "Foundry376/Mailspring",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/hitobito.png",
+    "company": "Hitobito",
+    "repo": "hitobito/hitobito",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/movim.png",
+    "company": "Movim",
+    "repo": "movim/movim",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/padloc.png",
+    "company": "Padloc",
+    "repo": "padloc/padloc",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cedrozor.png",
+    "company": "Myrtille",
+    "repo": "cedrozor/myrtille",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/arp242.png",
+    "company": "GoatCounter",
+    "repo": "arp242/goatcounter",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tolgee.png",
+    "company": "Tolgee",
+    "repo": "tolgee/server",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tsuru.png",
+    "company": "Tsuru",
+    "repo": "tsuru/tsuru",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/paperless-ngx.png",
+    "company": "Paperless-ngx",
+    "repo": "paperless-ngx/paperless-ngx",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/electerious.png",
+    "company": "Ackee",
+    "repo": "electerious/Ackee",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tracim.png",
+    "company": "Tracim",
+    "repo": "tracim/tracim",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pfsense.png",
+    "company": "pfSense",
+    "repo": "pfsense/pfsense",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jitsucom.png",
+    "company": "Jitsu",
+    "repo": "jitsucom/jitsu",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/miroslavpejic85.png",
+    "company": "MiroTalk",
+    "repo": "miroslavpejic85/mirotalk",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/kontalk.png",
+    "company": "Kontalk",
+    "repo": "kontalk/androidclient",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/rudderlabs.png",
+    "company": "RudderStack",
+    "repo": "rudderlabs/rudder-server",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/passbolt.png",
+    "company": "Passbolt",
+    "repo": "passbolt/passbolt_api",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vanilla.png",
+    "company": "Vanilla Forums",
+    "repo": "vanilla/vanilla",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/vkohaupt.png",
+    "company": "vokoscreenNG",
+    "repo": "vkohaupt/vokoscreenNG",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/cerbos.png",
+    "company": "Cerbos",
+    "repo": "cerbos/cerbos",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mettle.png",
+    "company": "SendPortal",
+    "repo": "mettle/sendportal",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Kovah.png",
+    "company": "LinkAce",
+    "repo": "Kovah/LinkAce",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Peppermint-Lab.png",
+    "company": "Peppermint",
+    "repo": "Peppermint-Lab/peppermint",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/LineageOS.png",
+    "company": "LineageOS",
+    "repo": "LineageOS/android",
+    "category": "mobile",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/theonedev.png",
+    "company": "OneDev",
+    "repo": "theonedev/onedev",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/sozi-projects.png",
+    "company": "Sozi",
+    "repo": "sozi-projects/Sozi",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/opengrep.png",
+    "company": "Opengrep",
+    "repo": "opengrep/opengrep",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/boxyhq.png",
+    "company": "BoxyHQ",
+    "repo": "boxyhq/jackson",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tantaman.png",
+    "company": "Strut",
+    "repo": "tantaman/Strut",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/curiefense.png",
+    "company": "Curiefense",
+    "repo": "curiefense/curiefense",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/openstack.png",
+    "company": "OpenStack Swift",
+    "repo": "openstack/swift",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tone-row.png",
+    "company": "Flowchart Fun",
+    "repo": "tone-row/flowchart-fun",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/lowdefy.png",
+    "company": "Lowdefy",
+    "repo": "lowdefy/lowdefy",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/AOT-Technologies.png",
+    "company": "formsflow.ai",
+    "repo": "AOT-Technologies/forms-flow-ai",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/weserv.png",
+    "company": "weserv/images",
+    "repo": "weserv/images",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/testsigmahq.png",
+    "company": "Testsigma",
+    "repo": "testsigmahq/testsigma",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pentacent.png",
+    "company": "Keila",
+    "repo": "pentacent/keila",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/usefathom.png",
+    "company": "Fathom",
+    "repo": "usefathom/fathom",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/KDE.png",
+    "company": "Krita",
+    "repo": "KDE/krita",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/taigaio.png",
+    "company": "Taiga",
+    "repo": "taigaio/taiga-back",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/TomBursch.png",
+    "company": "KitchenOwl",
+    "repo": "TomBursch/kitchenowl",
+    "category": "app",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/GrapheneOS.png",
+    "company": "GrapheneOS Camera",
+    "repo": "GrapheneOS/Camera",
+    "category": "mobile",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/miroslavpejic85.png",
+    "company": "MiroTalk SFU",
+    "repo": "miroslavpejic85/mirotalksfu",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/fonoster.png",
+    "company": "Fonoster",
+    "repo": "fonoster/fonoster",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/holtwick.png",
+    "company": "Briefing",
+    "repo": "holtwick/briefing",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/LibreOffice.png",
+    "company": "LibreOffice",
+    "repo": "LibreOffice/core",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/plasmicapp.png",
+    "company": "Plasmic",
+    "repo": "plasmicapp/plasmic",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/phpbb.png",
+    "company": "phpBB",
+    "repo": "phpbb/phpbb",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/standardnotes.png",
+    "company": "Standard Notes",
+    "repo": "standardnotes/web",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tribe29.png",
+    "company": "Checkmk",
+    "repo": "tribe29/checkmk",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/PaddiM8.png",
+    "company": "Kalker",
+    "repo": "PaddiM8/kalker",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/samba-team.png",
+    "company": "Samba",
+    "repo": "samba-team/samba",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/towhee-io.png",
+    "company": "Towhee",
+    "repo": "towhee-io/towhee",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/wundergraph.png",
+    "company": "WunderGraph",
+    "repo": "wundergraph/wundergraph",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/lost-pixel.png",
+    "company": "Lost Pixel",
+    "repo": "lost-pixel/lost-pixel",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Soundux.png",
+    "company": "Soundux",
+    "repo": "Soundux/Soundux",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/warmuuh.png",
+    "company": "Milkman",
+    "repo": "warmuuh/milkman",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/KDE.png",
+    "company": "Kdenlive",
+    "repo": "KDE/kdenlive",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/logchimp.png",
+    "company": "LogChimp",
+    "repo": "logchimp/logchimp",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/flyimg.png",
+    "company": "Flyimg",
+    "repo": "flyimg/flyimg",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/inverse-inc.png",
+    "company": "SOGo",
+    "repo": "inverse-inc/sogo",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/bangle-io.png",
+    "company": "Bangle",
+    "repo": "bangle-io/bangle-io",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/terrateamio.png",
+    "company": "Terrateam",
+    "repo": "terrateamio/terrateam",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/bram2w.png",
+    "company": "Baserow",
+    "repo": "bram2w/baserow",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/apache.png",
+    "company": "Apache OpenOffice",
+    "repo": "apache/openoffice",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/kuzzleio.png",
+    "company": "Kuzzle",
+    "repo": "kuzzleio/kuzzle",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/fosscord.png",
+    "company": "Fosscord",
+    "repo": "fosscord/fosscord",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Enalean.png",
+    "company": "Tuleap",
+    "repo": "Enalean/tuleap",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Qovery.png",
+    "company": "Qovery",
+    "repo": "Qovery/engine",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/trycompai.png",
+    "company": "Comp AI",
+    "repo": "trycompai/comp",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/getprobo.png",
+    "company": "Probo",
+    "repo": "getprobo/probo",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jam-systems.png",
+    "company": "Jam",
+    "repo": "jam-systems/jam",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenZeppelin.png",
+    "company": "OpenZeppelin",
+    "repo": "OpenZeppelin/ethernaut",
+    "category": "education",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/paritytech.png",
+    "company": "Parity Technologies",
+    "repo": "paritytech/polkadot-sdk",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/MetaMask.png",
+    "company": "MetaMask",
+    "repo": "MetaMask/metamask-mobile",
+    "category": "mobile",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum.png",
+    "company": "Ethereum",
+    "repo": "ethereum/solidity",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/eth-brownie.png",
+    "company": "Brownie",
+    "repo": "eth-brownie/brownie",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum.png",
+    "company": "Ethereum",
+    "repo": "ethereum/ethereum-org-website",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum.png",
+    "company": "Ethereum",
+    "repo": "ethereum/web3.py",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/web3.png",
+    "company": "Web3.js",
+    "repo": "web3/web3.js",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Uniswap.png",
+    "company": "Uniswap",
+    "repo": "Uniswap/web3-react",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum.png",
+    "company": "Ethereum",
+    "repo": "ethereum/mist",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/trufflesuite.png",
+    "company": "Truffle",
+    "repo": "trufflesuite/truffle",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/subquery.png",
+    "company": "SubQuery",
+    "repo": "subquery/subql",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/smartcontractkit.png",
+    "company": "Chainlink",
+    "repo": "smartcontractkit/full-blockchain-solidity-course-js",
+    "category": "education",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/solana-labs.png",
+    "company": "Solana",
+    "repo": "solana-labs/solana",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/MetaMask.png",
+    "company": "MetaMask",
+    "repo": "MetaMask/metamask-extension",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethers-io.png",
+    "company": "Ethers.js",
+    "repo": "ethers-io/ethers.js",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/paritytech.png",
+    "company": "Parity Technologies",
+    "repo": "paritytech/polkadot",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ProjectOpenSea.png",
+    "company": "OpenSea",
+    "repo": "ProjectOpenSea/seaport",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/WalletConnect.png",
+    "company": "WalletConnect",
+    "repo": "WalletConnect/web3modal",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/farcasterxyz.png",
+    "company": "Farcaster",
+    "repo": "farcasterxyz/snapchain",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/status-im.png",
+    "company": "Status",
+    "repo": "status-im/status-mobile",
+    "category": "mobile",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/lens-protocol.png",
+    "company": "Lens Protocol",
+    "repo": "lens-protocol/core",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/neo-project.png",
+    "company": "Neo",
+    "repo": "neo-project/neo",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/aave.png",
+    "company": "Aave",
+    "repo": "aave/aave-v3-core",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/aave.png",
+    "company": "Aave",
+    "repo": "aave/aave-protocol",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ArweaveTeam.png",
+    "company": "Arweave",
+    "repo": "ArweaveTeam/arweave",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ipfs.png",
+    "company": "IPFS",
+    "repo": "ipfs/ipfs",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dbpunk-labs.png",
+    "company": "DB3",
+    "repo": "dbpunk-labs/db3",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ethereum.png",
+    "company": "Ethereum",
+    "repo": "ethereum/go-ethereum",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/WalletConnect.png",
+    "company": "WalletConnect",
+    "repo": "WalletConnect/walletconnect-monorepo",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ApeWorX.png",
+    "company": "ApeWorX",
+    "repo": "ApeWorX/ape",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/subsquid.png",
+    "company": "Subsquid",
+    "repo": "subsquid/squid-sdk",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/holochain.png",
+    "company": "Holochain",
+    "repo": "holochain/holochain",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dmotz.png",
+    "company": "Trystero",
+    "repo": "dmotz/trystero",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/kairos-io.png",
+    "company": "Kairos",
+    "repo": "kairos-io/kairos",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/polkadot-js.png",
+    "company": "Polkadot.js",
+    "repo": "polkadot-js/api",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/monero-project.png",
+    "company": "Monero",
+    "repo": "monero-project/monero",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/DimensionDev.png",
+    "company": "Mask Network",
+    "repo": "DimensionDev/Maskbook",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/wevm.png",
+    "company": "wevm",
+    "repo": "wevm/viem",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ggml-org.png",
+    "company": "ggml",
+    "repo": "ggml-org/whisper.cpp",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/recharts.png",
+    "company": "Recharts",
+    "repo": "recharts/recharts",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/gnolang.png",
+    "company": "Gno",
+    "repo": "gnolang/gno",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/TraderAlice.png",
+    "company": "OpenAlice",
+    "repo": "TraderAlice/OpenAlice",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/slymnoyann.png",
+    "company": "hey-1",
+    "repo": "slymnoyann/hey-1",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/amark.png",
+    "company": "GUN",
+    "repo": "amark/gun",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Jon-Becker.png",
+    "company": "Jon Becker",
+    "repo": "Jon-Becker/prediction-market-analysis",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/legions-developer.png",
+    "company": "EvilCharts",
+    "repo": "legions-developer/evilcharts",
+    "category": "design",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/pmxt-dev.png",
+    "company": "pmxt",
+    "repo": "pmxt-dev/pmxt",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/C2SP.png",
+    "company": "C2SP",
+    "repo": "C2SP/wycheproof",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/anza-xyz.png",
+    "company": "Anza",
+    "repo": "anza-xyz/agave",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/wevm.png",
+    "company": "wevm",
+    "repo": "wevm/wagmi",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Enrichfun.png",
+    "company": "Enrichfun",
+    "repo": "Enrichfun/solclaw",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/SunWeb3Sec.png",
+    "company": "SunWeb3Sec",
+    "repo": "SunWeb3Sec/DeFiHackLabs",
+    "category": "security",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenZeppelin.png",
+    "company": "OpenZeppelin",
+    "repo": "OpenZeppelin/openzeppelin-contracts",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/remix-project-org.png",
+    "company": "Remix",
+    "repo": "remix-project-org/remix-project",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/open-telemetry.png",
+    "company": "OpenTelemetry",
+    "repo": "open-telemetry/community",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/open-telemetry.png",
+    "company": "OpenTelemetry",
+    "repo": "open-telemetry/opentelemetry-specification",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/open-telemetry.png",
+    "company": "OpenTelemetry",
+    "repo": "open-telemetry/opentelemetry-proto",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/open-telemetry.png",
+    "company": "OpenTelemetry",
+    "repo": "open-telemetry/opentelemetry-demo",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/open-telemetry.png",
+    "company": "OpenTelemetry",
+    "repo": "open-telemetry/semantic-conventions",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/open-telemetry.png",
+    "company": "OpenTelemetry",
+    "repo": "open-telemetry/opentelemetry.io",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/CircuitVerse.png",
+    "company": "CircuitVerse",
+    "repo": "CircuitVerse/CircuitVerse",
+    "category": "education",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/lingodotdev.png",
+    "company": "Lingo.dev",
+    "repo": "lingodotdev/lingo.dev",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/browser-use.png",
+    "company": "Browser Use",
+    "repo": "browser-use/browser-use",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/aden-hive.png",
+    "company": "Hive",
+    "repo": "aden-hive/hive",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Nano-Collective.png",
+    "company": "Nanocoder",
+    "repo": "Nano-Collective/nanocoder",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dodopayments.png",
+    "company": "Dodo Payments",
+    "repo": "dodopayments/dodopayments-node",
+    "category": "ecommerce",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/ghostfolio.png",
+    "company": "Ghostfolio",
+    "repo": "ghostfolio/ghostfolio",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpsiMate.png",
+    "company": "OpsiMate",
+    "repo": "OpsiMate/OpsiMate",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/NEARBuilders.png",
+    "company": "BOS Workspace",
+    "repo": "NEARBuilders/bos-workspace",
+    "category": "web3",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/asyncapi.png",
+    "company": "AsyncAPI Spec",
+    "repo": "asyncapi/spec",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/mui.png",
+    "company": "MUI",
+    "repo": "mui/material-ui",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/kubernetes-sigs.png",
+    "company": "Kustomize",
+    "repo": "kubernetes-sigs/kustomize",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/meshery.png",
+    "company": "Meshery",
+    "repo": "meshery/meshery",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/excalidraw.png",
+    "company": "Excalidraw",
+    "repo": "excalidraw/excalidraw",
+    "category": "design",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/umami-software.png",
+    "company": "Umami",
+    "repo": "umami-software/umami",
+    "category": "observability",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/stagewise-io.png",
+    "company": "Stagewise",
+    "repo": "stagewise-io/stagewise",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/webpack.png",
+    "company": "Webpack",
+    "repo": "webpack/webpack",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/zoxilsi.png",
+    "company": "zoxilsi studio",
+    "repo": "zoxilsi/studio",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Subhan-code.png",
+    "company": "Amicro",
+    "repo": "Subhan-code/Amicro--Micro-transitions-",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Guliveer.png",
+    "company": "Twitch Miner GO",
+    "repo": "Guliveer/twitch-miner-go",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/oblien.png",
+    "company": "Openship",
+    "repo": "oblien/openship",
+    "category": "automation",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/debpalash.png",
+    "company": "OmniVoice Studio",
+    "repo": "debpalash/OmniVoice-Studio",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/federicodeponte.png",
+    "company": "OpenDraft",
+    "repo": "federicodeponte/opendraft",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Kanaries.png",
+    "company": "Graphic Walker",
+    "repo": "Kanaries/graphic-walker",
+    "category": "data",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/OpenWhispr.png",
+    "company": "OpenWhispr",
+    "repo": "OpenWhispr/openwhispr",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/CoreBunch.png",
+    "company": "Instatic",
+    "repo": "CoreBunch/instatic",
+    "category": "web",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/earthtojake.png",
+    "company": "Text-to-CAD",
+    "repo": "earthtojake/text-to-cad",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/every-app.png",
+    "company": "Open SEO",
+    "repo": "every-app/open-seo",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/different-ai.png",
+    "company": "OpenWork",
+    "repo": "different-ai/openwork",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/block.png",
+    "company": "Buzz",
+    "repo": "block/buzz",
+    "category": "communication",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/dqev.png",
+    "company": "Reicon",
+    "repo": "dqev/reicon",
+    "category": "design",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Nano-Collective.png",
+    "company": "get-md",
+    "repo": "Nano-Collective/get-md",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Nano-Collective.png",
+    "company": "Nanotune",
+    "repo": "Nano-Collective/nanotune",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/tempestai-dev/tempest/blob/main/media/_logo.png",
+    "company": "Tempest",
+    "repo": "tempestai-dev/tempest",
+    "category": "ai",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://github.com/bholmesdev.png",
+    "company": "hubble.md",
+    "repo": "bholmesdev/hubble.md",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/jo-duchan.png",
+    "company": "tapflow",
+    "repo": "jo-duchan/tapflow",
+    "category": "mobile",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://raw.githubusercontent.com/GCWing/BitFun/main/png/BitFun-Logo.png",
+    "company": "BitFun",
+    "repo": "GCWing/BitFun",
+    "category": "ai",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://github.com/looptroop-ai/LoopTroop/blob/main/public/logo.png?raw=true",
+    "company": "LoopTroop",
+    "repo": "looptroop-ai/LoopTroop",
+    "category": "ai",
+    "overrideLogo": "yes"
+  },
+  {
+    "logo": "https://github.com/shashank-sn.png",
+    "company": "hold your voice",
+    "repo": "shashank-sn/holdyourvoice",
+    "category": "productivity",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/onyx-dot-app.png",
+    "company": "Onyx",
+    "repo": "onyx-dot-app/onyx",
+    "category": "ai",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Orange-OpenSource.png",
+    "company": "Hurl",
+    "repo": "Orange-OpenSource/hurl",
+    "category": "devtools",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/remotion-dev.png",
+    "company": "Remotion",
+    "repo": "remotion-dev/remotion",
+    "category": "media",
+    "overrideLogo": "no"
+  },
+  {
+    "logo": "https://github.com/Vanilagy.png",
+    "company": "Mediabunny",
+    "repo": "Vanilagy/mediabunny",
+    "category": "media",
+    "overrideLogo": "no"
+  }
+]

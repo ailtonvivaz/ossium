@@ -1,0 +1,136 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ossium-local",
+  "account_id": "b1abc93ad89ebe1e0538f9c60a2d1533",
+  "main": "worker.ts",
+  "compatibility_date": "2026-11-24",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "run_worker_first": [
+      "/*",
+      "!/_next/static/*",
+      "!/*/_next/static/*"
+    ]
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 0.1
+  },
+  "kv_namespaces": [
+    {
+      "binding": "VINEXT_KV_CACHE",
+      "id": "00000000000000000000000000000000"
+    }
+  ],
+  "images": {
+    "binding": "IMAGES"
+  },
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "00000000000000000000000000000000",
+      "localConnectionString": "postgres://postgres:postgres@127.0.0.1:5432/postgres"
+    }
+  ],
+  "vars": {
+    "APP_ENV": "local",
+    "NEXT_PUBLIC_APP_URL": "http://localhost:3000"
+  },
+  "env": {
+    "preview": {
+      "name": "ossium-preview",
+      "vars": {
+        "APP_ENV": "preview",
+        "NEXT_PUBLIC_APP_URL": "https://ossium-preview.manish-business-com.workers.dev"
+      },
+      "kv_namespaces": [
+        {
+          "binding": "VINEXT_KV_CACHE",
+          "id": "f58336f6e8cc44a7958163a4ec481788"
+        }
+      ],
+      "images": {
+        "binding": "IMAGES"
+      },
+      "hyperdrive": [
+        {
+          "binding": "HYPERDRIVE",
+          "id": "65acf36414894d4ab8aaf5d13503f93c"
+        }
+      ],
+      "triggers": {
+        "crons": []
+      },
+      "durable_objects": {
+        "bindings": [
+          {
+            "name": "STATE",
+            "class_name": "OssiumState"
+          }
+        ]
+      }
+    },
+    "production": {
+      "name": "ossium",
+      "vars": {
+        "APP_ENV": "production",
+        "NEXT_PUBLIC_APP_URL": "https://ossium.in"
+      },
+      "kv_namespaces": [
+        {
+          "binding": "VINEXT_KV_CACHE",
+          "id": "096a8e6b7b9a45189740cd9f0135547f"
+        }
+      ],
+      "images": {
+        "binding": "IMAGES"
+      },
+      "hyperdrive": [
+        {
+          "binding": "HYPERDRIVE",
+          "id": "5eb3df7b40404a749422539f5956f52a"
+        }
+      ],
+      "triggers": {
+        "crons": []
+      },
+      "durable_objects": {
+        "bindings": [
+          {
+            "name": "STATE",
+            "class_name": "OssiumState"
+          }
+        ]
+      },
+      "routes": [
+        {
+          "pattern": "ossium.in",
+          "custom_domain": true,
+          "zone_id": "3a3cdd0aa57ff3350460add62e2ab405"
+        }
+      ],
+      "preview_urls": false
+    }
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "STATE",
+        "class_name": "OssiumState"
+      }
+    ]
+  },
+  "exports": {
+    "OssiumState": {
+      "type": "durable-object",
+      "storage": "sqlite"
+    }
+  }
+}

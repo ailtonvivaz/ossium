@@ -1,0 +1,3 @@
+{
+  "note": "Historical dependency upgrade inventory retired for the free-only release. Current dependencies are in package.json and pnpm-lock.yaml."
+}

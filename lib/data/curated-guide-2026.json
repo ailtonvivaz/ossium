@@ -1,0 +1,2514 @@
+{
+  "title": "The Developer's Curated Guide [2026]",
+  "subtitle": "Curated by Category",
+  "description": "The ultimate curated collection of high-impact open-source repositories for AI/LLM, Web Dev, DevOps, Cloud Native, Security, and more. Updated for 2026.",
+  "year": 2026,
+  "source": "https://github.com/md8-habibullah/top-github-repos-list",
+  "totalRepos": 249,
+  "categories": [
+    {
+      "id": "roadmaps-learning-paths",
+      "title": "Roadmaps & Learning Paths",
+      "emoji": "🚀",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "project-based-learning",
+          "owner": "practical-tutorials",
+          "repo": "project-based-learning",
+          "fullName": "practical-tutorials/project-based-learning",
+          "url": "https://github.com/practical-tutorials/project-based-learning",
+          "description": "Learn programming by building projects.",
+          "logo": "https://github.com/practical-tutorials.png"
+        },
+        {
+          "name": "coding-interview-university",
+          "owner": "jwasham",
+          "repo": "coding-interview-university",
+          "fullName": "jwasham/coding-interview-university",
+          "url": "https://github.com/jwasham/coding-interview-university",
+          "description": "Mega study plan for coding interviews.",
+          "logo": "https://github.com/jwasham.png"
+        },
+        {
+          "name": "system-design-primer",
+          "owner": "donnemartin",
+          "repo": "system-design-primer",
+          "fullName": "donnemartin/system-design-primer",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "description": "Learn how to design large-scale systems.",
+          "logo": "https://github.com/donnemartin.png"
+        },
+        {
+          "name": "tech-interview-handbook",
+          "owner": "yangshun",
+          "repo": "tech-interview-handbook",
+          "fullName": "yangshun/tech-interview-handbook",
+          "url": "https://github.com/yangshun/tech-interview-handbook",
+          "description": "Essential tech interview preparation.",
+          "logo": "https://github.com/yangshun.png"
+        },
+        {
+          "name": "interview-prep",
+          "owner": "sudheerj",
+          "repo": "interview-prep",
+          "fullName": "sudheerj/interview-prep",
+          "url": "https://github.com/sudheerj/interview-prep",
+          "description": "Everything you need to nail your tech interviews.",
+          "logo": "https://github.com/sudheerj.png"
+        },
+        {
+          "name": "public-apis",
+          "owner": "public-apis",
+          "repo": "public-apis",
+          "fullName": "public-apis/public-apis",
+          "url": "https://github.com/public-apis/public-apis",
+          "description": "List of free public APIs for development.",
+          "logo": "https://github.com/public-apis.png"
+        },
+        {
+          "name": "Machine-Learning-Roadmap",
+          "owner": "dair-ai",
+          "repo": "Machine-Learning-Roadmap",
+          "fullName": "dair-ai/Machine-Learning-Roadmap",
+          "url": "https://github.com/dair-ai/Machine-Learning-Roadmap",
+          "description": "Roadmap to becoming a machine learning expert.",
+          "logo": "https://github.com/dair-ai.png"
+        },
+        {
+          "name": "frontend-dev-bookmarks",
+          "owner": "dypsilon",
+          "repo": "frontend-dev-bookmarks",
+          "fullName": "dypsilon/frontend-dev-bookmarks",
+          "url": "https://github.com/dypsilon/frontend-dev-bookmarks",
+          "description": "Frontend development resources and best practices.",
+          "logo": "https://github.com/dypsilon.png"
+        },
+        {
+          "name": "web-developer-resources",
+          "owner": "markodenic",
+          "repo": "web-development-resources",
+          "fullName": "markodenic/web-development-resources",
+          "url": "https://github.com/markodenic/web-development-resources",
+          "description": "Comprehensive web development resources.",
+          "logo": "https://github.com/markodenic.png"
+        },
+        {
+          "name": "data-science-resources",
+          "owner": "krzjoa",
+          "repo": "data-science-resources",
+          "fullName": "krzjoa/data-science-resources",
+          "url": "https://github.com/krzjoa/data-science-resources",
+          "description": "Data science learning path and resources.",
+          "logo": "https://github.com/krzjoa.png"
+        },
+        {
+          "name": "free-programming-books",
+          "owner": "EbookFoundation",
+          "repo": "free-programming-books",
+          "fullName": "EbookFoundation/free-programming-books",
+          "url": "https://github.com/EbookFoundation/free-programming-books",
+          "description": "Free programming books for all languages and platforms.",
+          "logo": "https://github.com/EbookFoundation.png"
+        }
+      ]
+    },
+    {
+      "id": "ai-llm-engineering-the-new-essential",
+      "title": "AI & LLM Engineering",
+      "emoji": "🤖",
+      "description": "This is currently the most starred category on GitHub.",
+      "subs": [
+        {
+          "id": "llm-runtimes-local-inference",
+          "title": "LLM Runtimes & Local Inference",
+          "emoji": "🎯",
+          "repos": [
+            {
+              "name": "Ollama",
+              "owner": "ollama",
+              "repo": "ollama",
+              "fullName": "ollama/ollama",
+              "url": "https://github.com/ollama/ollama",
+              "description": "Run large language models (Llama 3.2, Mistral) locally.",
+              "logo": "https://github.com/ollama.png"
+            },
+            {
+              "name": "Hugging Face Transformers",
+              "owner": "huggingface",
+              "repo": "transformers",
+              "fullName": "huggingface/transformers",
+              "url": "https://github.com/huggingface/transformers",
+              "description": "State-of-the-art machine learning for Pytorch, TensorFlow, and JAX.",
+              "logo": "https://github.com/huggingface.png"
+            },
+            {
+              "name": "LM Studio",
+              "owner": "lmstudio-ai",
+              "repo": "lms",
+              "fullName": "lmstudio-ai/lms",
+              "url": "https://github.com/lmstudio-ai/lms",
+              "description": "Desktop app to discover, download, and run local LLMs with a beautiful UI.",
+              "logo": "https://github.com/lmstudio-ai.png"
+            },
+            {
+              "name": "GPT4All",
+              "owner": "nomic-ai",
+              "repo": "gpt4all",
+              "fullName": "nomic-ai/gpt4all",
+              "url": "https://github.com/nomic-ai/gpt4all",
+              "description": "Run open-source LLMs offline on your machine (no internet, privacy-first).",
+              "logo": "https://github.com/nomic-ai.png"
+            },
+            {
+              "name": "vLLM",
+              "owner": "vllm-project",
+              "repo": "vllm",
+              "fullName": "vllm-project/vllm",
+              "url": "https://github.com/vllm-project/vllm",
+              "description": "High-throughput LLM inference and serving engine.",
+              "logo": "https://github.com/vllm-project.png"
+            },
+            {
+              "name": "text-generation-webui",
+              "owner": "oobabooga",
+              "repo": "text-generation-webui",
+              "fullName": "oobabooga/text-generation-webui",
+              "url": "https://github.com/oobabooga/text-generation-webui",
+              "description": "A Gradio web UI for running LLMs with advanced sampling and tuning options.",
+              "logo": "https://github.com/oobabooga.png"
+            },
+            {
+              "name": "LocalAI",
+              "owner": "mudler",
+              "repo": "LocalAI",
+              "fullName": "mudler/LocalAI",
+              "url": "https://github.com/mudler/LocalAI",
+              "description": "OpenAI API-compatible local inference engine supporting multiple models.",
+              "logo": "https://github.com/mudler.png"
+            }
+          ]
+        },
+        {
+          "id": "llm-application-frameworks-build-products",
+          "title": "LLM Application Frameworks (Build Products)",
+          "emoji": "🛠️",
+          "repos": [
+            {
+              "name": "LangChain",
+              "owner": "langchain-ai",
+              "repo": "langchain",
+              "fullName": "langchain-ai/langchain",
+              "url": "https://github.com/langchain-ai/langchain",
+              "description": "The standard framework for building LLM-powered applications.",
+              "logo": "https://github.com/langchain-ai.png"
+            },
+            {
+              "name": "LlamaIndex",
+              "owner": "run-llama",
+              "repo": "llama_index",
+              "fullName": "run-llama/llama_index",
+              "url": "https://github.com/run-llama/llama_index",
+              "description": "Data indexing and retrieval framework for LLMs; query your documents with AI.",
+              "logo": "https://github.com/run-llama.png"
+            },
+            {
+              "name": "LangGraph",
+              "owner": "langchain-ai",
+              "repo": "langgraph",
+              "fullName": "langchain-ai/langgraph",
+              "url": "https://github.com/langchain-ai/langgraph",
+              "description": "Build resilient, multi-step AI applications with state management and human-in-the-loop.",
+              "logo": "https://github.com/langchain-ai.png"
+            },
+            {
+              "name": "CrewAI",
+              "owner": "crewAIInc",
+              "repo": "crewAI",
+              "fullName": "crewAIInc/crewAI",
+              "url": "https://github.com/crewAIInc/crewAI",
+              "description": "AI agent orchestration framework for building collaborative AI teams.",
+              "logo": "https://github.com/crewAIInc.png"
+            },
+            {
+              "name": "AutoGen",
+              "owner": "microsoft",
+              "repo": "autogen",
+              "fullName": "microsoft/autogen",
+              "url": "https://github.com/microsoft/autogen",
+              "description": "Multi-agent conversation framework for building complex AI workflows.",
+              "logo": "https://github.com/microsoft.png"
+            },
+            {
+              "name": "Dify",
+              "owner": "langgenius",
+              "repo": "dify",
+              "fullName": "langgenius/dify",
+              "url": "https://github.com/langgenius/dify",
+              "description": "Open-source platform for building and deploying LLM apps visually.",
+              "logo": "https://github.com/langgenius.png"
+            },
+            {
+              "name": "Vercel AI SDK",
+              "owner": "vercel",
+              "repo": "ai",
+              "fullName": "vercel/ai",
+              "url": "https://github.com/vercel/ai",
+              "description": "Build AI applications with JavaScript/TypeScript, supporting multiple AI providers.",
+              "logo": "https://github.com/vercel.png"
+            },
+            {
+              "name": "Semantic Kernel",
+              "owner": "microsoft",
+              "repo": "semantic-kernel",
+              "fullName": "microsoft/semantic-kernel",
+              "url": "https://github.com/microsoft/semantic-kernel",
+              "description": "Microsoft's SDK for combining LLMs with conventional code and plugins.",
+              "logo": "https://github.com/microsoft.png"
+            }
+          ]
+        },
+        {
+          "id": "model-fine-tuning-training",
+          "title": "Model Fine-Tuning & Training",
+          "emoji": "🧠",
+          "repos": [
+            {
+              "name": "Hugging Face PEFT",
+              "owner": "huggingface",
+              "repo": "peft",
+              "fullName": "huggingface/peft",
+              "url": "https://github.com/huggingface/peft",
+              "description": "Parameter-efficient fine-tuning (LoRA, QLoRA, etc.) for LLMs.",
+              "logo": "https://github.com/huggingface.png"
+            },
+            {
+              "name": "Unsloth",
+              "owner": "unslothai",
+              "repo": "unsloth",
+              "fullName": "unslothai/unsloth",
+              "url": "https://github.com/unslothai/unsloth",
+              "description": "2-5x faster LLM fine-tuning with dramatically lower memory use.",
+              "logo": "https://github.com/unslothai.png"
+            },
+            {
+              "name": "Axolotl",
+              "owner": "axolotl-ai-cloud",
+              "repo": "axolotl",
+              "fullName": "axolotl-ai-cloud/axolotl",
+              "url": "https://github.com/axolotl-ai-cloud/axolotl",
+              "description": "Simplified, config-driven fine-tuning framework for open-source LLMs.",
+              "logo": "https://github.com/axolotl-ai-cloud.png"
+            },
+            {
+              "name": "TRL (Transformer Reinforcement Learning)",
+              "owner": "huggingface",
+              "repo": "trl",
+              "fullName": "huggingface/trl",
+              "url": "https://github.com/huggingface/trl",
+              "description": "Tools for RLHF-style post-training of language models.",
+              "logo": "https://github.com/huggingface.png"
+            },
+            {
+              "name": "LitGPT",
+              "owner": "Lightning-AI",
+              "repo": "litgpt",
+              "fullName": "Lightning-AI/litgpt",
+              "url": "https://github.com/Lightning-AI/litgpt",
+              "description": "Hackable implementation of open-source LLMs with training and inference.",
+              "logo": "https://github.com/Lightning-AI.png"
+            }
+          ]
+        },
+        {
+          "id": "ai-agents-automation",
+          "title": "AI Agents & Automation",
+          "emoji": "🤖",
+          "repos": [
+            {
+              "name": "Claude Code",
+              "owner": "anthropics",
+              "repo": "claude-code",
+              "fullName": "anthropics/claude-code",
+              "url": "https://github.com/anthropics/claude-code",
+              "description": "Agentic coding tool that lives in your terminal and understands your entire codebase.",
+              "logo": "https://github.com/anthropics.png"
+            },
+            {
+              "name": "OpenClaw",
+              "owner": "openclaw",
+              "repo": "openclaw",
+              "fullName": "openclaw/openclaw",
+              "url": "https://github.com/openclaw/openclaw",
+              "description": "Self-hosted personal AI agent that runs across WhatsApp, Telegram, Slack, Discord and more.",
+              "logo": "https://github.com/openclaw.png"
+            },
+            {
+              "name": "Hermes Agent",
+              "owner": "NousResearch",
+              "repo": "hermes-agent",
+              "fullName": "NousResearch/hermes-agent",
+              "url": "https://github.com/NousResearch/hermes-agent",
+              "description": "Self-improving AI agent by Nous Research with persistent memory and self-distilled skills.",
+              "logo": "https://github.com/NousResearch.png"
+            },
+            {
+              "name": "Browser-use",
+              "owner": "browser-use",
+              "repo": "browser-use",
+              "fullName": "browser-use/browser-use",
+              "url": "https://github.com/browser-use/browser-use",
+              "description": "Open-source AI for web automation (letting AI \"use\" the browser).",
+              "logo": "https://github.com/browser-use.png"
+            },
+            {
+              "name": "Aider",
+              "owner": "Aider-AI",
+              "repo": "aider",
+              "fullName": "Aider-AI/aider",
+              "url": "https://github.com/Aider-AI/aider",
+              "description": "AI pair programming in your terminal.",
+              "logo": "https://github.com/Aider-AI.png"
+            },
+            {
+              "name": "Dorothy",
+              "owner": "Charlie85270",
+              "repo": "Dorothy",
+              "fullName": "Charlie85270/Dorothy",
+              "url": "https://github.com/Charlie85270/Dorothy",
+              "description": "Open-source desktop app to orchestrate multiple AI CLI agents simultaneously with automations and Kanban management.",
+              "logo": "https://github.com/Charlie85270.png"
+            },
+            {
+              "name": "GPT Researcher",
+              "owner": "assafelovic",
+              "repo": "gpt-researcher",
+              "fullName": "assafelovic/gpt-researcher",
+              "url": "https://github.com/assafelovic/gpt-researcher",
+              "description": "Autonomous research agent that conducts online research and compiles reports.",
+              "logo": "https://github.com/assafelovic.png"
+            },
+            {
+              "name": "Open Interpreter",
+              "owner": "OpenInterpreter",
+              "repo": "open-interpreter",
+              "fullName": "OpenInterpreter/open-interpreter",
+              "url": "https://github.com/OpenInterpreter/open-interpreter",
+              "description": "Natural language interface for letting an LLM run code on your computer.",
+              "logo": "https://github.com/OpenInterpreter.png"
+            }
+          ]
+        },
+        {
+          "id": "ai-chat-rag-vector-databases",
+          "title": "AI Chat, RAG & Vector Databases",
+          "emoji": "💬",
+          "repos": [
+            {
+              "name": "Open WebUI",
+              "owner": "open-webui",
+              "repo": "open-webui",
+              "fullName": "open-webui/open-webui",
+              "url": "https://github.com/open-webui/open-webui",
+              "description": "ChatGPT-like self-hosted web UI for Ollama and OpenAI-compatible APIs.",
+              "logo": "https://github.com/open-webui.png"
+            },
+            {
+              "name": "AnythingLLM",
+              "owner": "Mintplex-Labs",
+              "repo": "anything-llm",
+              "fullName": "Mintplex-Labs/anything-llm",
+              "url": "https://github.com/Mintplex-Labs/anything-llm",
+              "description": "Private, self-hosted ChatGPT alternative with full document support (RAG).",
+              "logo": "https://github.com/Mintplex-Labs.png"
+            },
+            {
+              "name": "Quivr",
+              "owner": "QuivrHQ",
+              "repo": "quivr",
+              "fullName": "QuivrHQ/quivr",
+              "url": "https://github.com/QuivrHQ/quivr",
+              "description": "Personal productivity assistant that lets you chat with your files and knowledge base.",
+              "logo": "https://github.com/QuivrHQ.png"
+            },
+            {
+              "name": "Flowise",
+              "owner": "FlowiseAI",
+              "repo": "Flowise",
+              "fullName": "FlowiseAI/Flowise",
+              "url": "https://github.com/FlowiseAI/Flowise",
+              "description": "Drag-and-drop visual builder for LLM applications and agent workflows.",
+              "logo": "https://github.com/FlowiseAI.png"
+            },
+            {
+              "name": "Chroma",
+              "owner": "chroma-core",
+              "repo": "chroma",
+              "fullName": "chroma-core/chroma",
+              "url": "https://github.com/chroma-core/chroma",
+              "description": "AI-native embedding/vector database for building RAG and semantic search.",
+              "logo": "https://github.com/chroma-core.png"
+            },
+            {
+              "name": "Weaviate",
+              "owner": "weaviate",
+              "repo": "weaviate",
+              "fullName": "weaviate/weaviate",
+              "url": "https://github.com/weaviate/weaviate",
+              "description": "Open-source vector database for ML-powered search and similarity.",
+              "logo": "https://github.com/weaviate.png"
+            },
+            {
+              "name": "Milvus",
+              "owner": "milvus-io",
+              "repo": "milvus",
+              "fullName": "milvus-io/milvus",
+              "url": "https://github.com/milvus-io/milvus",
+              "description": "High-performance vector database built for large-scale AI applications.",
+              "logo": "https://github.com/milvus-io.png"
+            }
+          ]
+        },
+        {
+          "id": "open-source-llms-models",
+          "title": "Open-Source LLMs & Models",
+          "emoji": "🎨",
+          "repos": [
+            {
+              "name": "Llama",
+              "owner": "meta-llama",
+              "repo": "llama-models",
+              "fullName": "meta-llama/llama-models",
+              "url": "https://github.com/meta-llama/llama-models",
+              "description": "Meta's open-weight LLM family (Llama 3.x and beyond).",
+              "logo": "https://github.com/meta-llama.png"
+            },
+            {
+              "name": "Mistral Common",
+              "owner": "mistralai",
+              "repo": "mistral-common",
+              "fullName": "mistralai/mistral-common",
+              "url": "https://github.com/mistralai/mistral-common",
+              "description": "Official tokenization/formatting library for Mistral AI's open models.",
+              "logo": "https://github.com/mistralai.png"
+            },
+            {
+              "name": "Stable Diffusion",
+              "owner": "CompVis",
+              "repo": "stable-diffusion",
+              "fullName": "CompVis/stable-diffusion",
+              "url": "https://github.com/CompVis/stable-diffusion",
+              "description": "Open-source text-to-image generation model.",
+              "logo": "https://github.com/CompVis.png"
+            },
+            {
+              "name": "Whisper",
+              "owner": "openai",
+              "repo": "whisper",
+              "fullName": "openai/whisper",
+              "url": "https://github.com/openai/whisper",
+              "description": "Open-source speech recognition (speech-to-text) model by OpenAI.",
+              "logo": "https://github.com/openai.png"
+            }
+          ]
+        }
+      ],
+      "repos": []
+    },
+    {
+      "id": "ai-development-frameworks-tools",
+      "title": "AI Development Frameworks & Tools",
+      "emoji": "🔧",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "OpenAI Cookbook",
+          "owner": "openai",
+          "repo": "openai-cookbook",
+          "fullName": "openai/openai-cookbook",
+          "url": "https://github.com/openai/openai-cookbook",
+          "description": "Examples and guides for using the OpenAI API.",
+          "logo": "https://github.com/openai.png"
+        },
+        {
+          "name": "Anthropic Cookbook",
+          "owner": "anthropics",
+          "repo": "anthropic-cookbook",
+          "fullName": "anthropics/anthropic-cookbook",
+          "url": "https://github.com/anthropics/anthropic-cookbook",
+          "description": "Examples and best practices for building with Claude.",
+          "logo": "https://github.com/anthropics.png"
+        },
+        {
+          "name": "Guidance",
+          "owner": "guidance-ai",
+          "repo": "guidance",
+          "fullName": "guidance-ai/guidance",
+          "url": "https://github.com/guidance-ai/guidance",
+          "description": "Control language model generation with an intuitive, constrained syntax.",
+          "logo": "https://github.com/guidance-ai.png"
+        },
+        {
+          "name": "Instructor",
+          "owner": "567-labs",
+          "repo": "instructor",
+          "fullName": "567-labs/instructor",
+          "url": "https://github.com/567-labs/instructor",
+          "description": "Structured, typed output from LLMs with automatic validation.",
+          "logo": "https://github.com/567-labs.png"
+        },
+        {
+          "name": "Pydantic AI",
+          "owner": "pydantic",
+          "repo": "pydantic-ai",
+          "fullName": "pydantic/pydantic-ai",
+          "url": "https://github.com/pydantic/pydantic-ai",
+          "description": "Type-safe agent framework built on Pydantic.",
+          "logo": "https://github.com/pydantic.png"
+        }
+      ]
+    },
+    {
+      "id": "web-development",
+      "title": "Web Development",
+      "emoji": "🌐",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "shadcn/ui",
+          "owner": "shadcn-ui",
+          "repo": "ui",
+          "fullName": "shadcn-ui/ui",
+          "url": "https://github.com/shadcn-ui/ui",
+          "description": "Beautifully designed components built with Radix UI and Tailwind CSS.",
+          "logo": "https://github.com/shadcn-ui.png"
+        },
+        {
+          "name": "Lucide",
+          "owner": "lucide-icons",
+          "repo": "lucide",
+          "fullName": "lucide-icons/lucide",
+          "url": "https://github.com/lucide-icons/lucide",
+          "description": "Beautiful & consistent icons, a community fork of Feather Icons.",
+          "logo": "https://github.com/lucide-icons.png"
+        },
+        {
+          "name": "T3 Stack",
+          "owner": "t3-oss",
+          "repo": "create-t3-app",
+          "fullName": "t3-oss/create-t3-app",
+          "url": "https://github.com/t3-oss/create-t3-app",
+          "description": "The best way to start a full-stack, typesafe Next.js app.",
+          "logo": "https://github.com/t3-oss.png"
+        },
+        {
+          "name": "Directus",
+          "owner": "directus",
+          "repo": "directus",
+          "fullName": "directus/directus",
+          "url": "https://github.com/directus/directus",
+          "description": "The modern data platform that turns any SQL database into an API and Admin UI.",
+          "logo": "https://github.com/directus.png"
+        },
+        {
+          "name": "freeCodeCamp",
+          "owner": "freeCodeCamp",
+          "repo": "freeCodeCamp",
+          "fullName": "freeCodeCamp/freeCodeCamp",
+          "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+          "description": "Learn to code for free.",
+          "logo": "https://github.com/freeCodeCamp.png"
+        },
+        {
+          "name": "30-seconds-of-code",
+          "owner": "30-seconds",
+          "repo": "30-seconds-of-code",
+          "fullName": "30-seconds/30-seconds-of-code",
+          "url": "https://github.com/30-seconds/30-seconds-of-code",
+          "description": "Short JavaScript code snippets.",
+          "logo": "https://github.com/30-seconds.png"
+        },
+        {
+          "name": "javascript-algorithms",
+          "owner": "trekhleb",
+          "repo": "javascript-algorithms",
+          "fullName": "trekhleb/javascript-algorithms",
+          "url": "https://github.com/trekhleb/javascript-algorithms",
+          "description": "Algorithms and data structures in JS.",
+          "logo": "https://github.com/trekhleb.png"
+        },
+        {
+          "name": "react",
+          "owner": "facebook",
+          "repo": "react",
+          "fullName": "facebook/react",
+          "url": "https://github.com/facebook/react",
+          "description": "The library for web and native user interfaces.",
+          "logo": "https://github.com/facebook.png"
+        },
+        {
+          "name": "vue",
+          "owner": "vuejs",
+          "repo": "vue",
+          "fullName": "vuejs/vue",
+          "url": "https://github.com/vuejs/vue",
+          "description": "The progressive JavaScript framework.",
+          "logo": "https://github.com/vuejs.png"
+        },
+        {
+          "name": "angular",
+          "owner": "angular",
+          "repo": "angular",
+          "fullName": "angular/angular",
+          "url": "https://github.com/angular/angular",
+          "description": "One framework, mobile & desktop.",
+          "logo": "https://github.com/angular.png"
+        },
+        {
+          "name": "next.js",
+          "owner": "vercel",
+          "repo": "next.js",
+          "fullName": "vercel/next.js",
+          "url": "https://github.com/vercel/next.js",
+          "description": "The React framework for production.",
+          "logo": "https://github.com/vercel.png"
+        },
+        {
+          "name": "nuxt",
+          "owner": "nuxt",
+          "repo": "nuxt",
+          "fullName": "nuxt/nuxt",
+          "url": "https://github.com/nuxt/nuxt",
+          "description": "The Intuitive Vue Framework.",
+          "logo": "https://github.com/nuxt.png"
+        },
+        {
+          "name": "awesome-react",
+          "owner": "enaqx",
+          "repo": "awesome-react",
+          "fullName": "enaqx/awesome-react",
+          "url": "https://github.com/enaqx/awesome-react",
+          "description": "Curated list of React resources.",
+          "logo": "https://github.com/enaqx.png"
+        },
+        {
+          "name": "awesome-vue",
+          "owner": "vuejs",
+          "repo": "awesome-vue",
+          "fullName": "vuejs/awesome-vue",
+          "url": "https://github.com/vuejs/awesome-vue",
+          "description": "Curated resources for Vue.js devs.",
+          "logo": "https://github.com/vuejs.png"
+        },
+        {
+          "name": "nodebestpractices",
+          "owner": "goldbergyoni",
+          "repo": "nodebestpractices",
+          "fullName": "goldbergyoni/nodebestpractices",
+          "url": "https://github.com/goldbergyoni/nodebestpractices",
+          "description": "Node.js best practices.",
+          "logo": "https://github.com/goldbergyoni.png"
+        },
+        {
+          "name": "storybook",
+          "owner": "storybookjs",
+          "repo": "storybook",
+          "fullName": "storybookjs/storybook",
+          "url": "https://github.com/storybookjs/storybook",
+          "description": "UI component explorer for frontend devs.",
+          "logo": "https://github.com/storybookjs.png"
+        },
+        {
+          "name": "css-protips",
+          "owner": "AllThingsSmitty",
+          "repo": "css-protips",
+          "fullName": "AllThingsSmitty/css-protips",
+          "url": "https://github.com/AllThingsSmitty/css-protips",
+          "description": "Tips to improve your CSS skills.",
+          "logo": "https://github.com/AllThingsSmitty.png"
+        },
+        {
+          "name": "awesome-tailwindcss",
+          "owner": "aniftyco",
+          "repo": "awesome-tailwindcss",
+          "fullName": "aniftyco/awesome-tailwindcss",
+          "url": "https://github.com/aniftyco/awesome-tailwindcss",
+          "description": "Resources for Tailwind CSS.",
+          "logo": "https://github.com/aniftyco.png"
+        },
+        {
+          "name": "md8-habibullah/jsdelivr",
+          "owner": "md8-habibullah",
+          "repo": "jsdelivr",
+          "fullName": "md8-habibullah/jsdelivr",
+          "url": "https://github.com/md8-habibullah/jsdelivr",
+          "description": "A free CDN for open source, npm, GitHub, and more.",
+          "logo": "https://github.com/md8-habibullah.png"
+        }
+      ]
+    },
+    {
+      "id": "mobile-development",
+      "title": "Mobile Development",
+      "emoji": "📱",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "React-Native",
+          "owner": "facebook",
+          "repo": "react-native",
+          "fullName": "facebook/react-native",
+          "url": "https://github.com/facebook/react-native",
+          "description": "Build native apps using React.",
+          "logo": "https://github.com/facebook.png"
+        },
+        {
+          "name": "Flutter",
+          "owner": "flutter",
+          "repo": "flutter",
+          "fullName": "flutter/flutter",
+          "url": "https://github.com/flutter/flutter",
+          "description": "Beautiful native apps in record time.",
+          "logo": "https://github.com/flutter.png"
+        },
+        {
+          "name": "React-Native-Apps",
+          "owner": "ReactNativeNews",
+          "repo": "React-Native-Apps",
+          "fullName": "ReactNativeNews/React-Native-Apps",
+          "url": "https://github.com/ReactNativeNews/React-Native-Apps",
+          "description": "Curated list of open source React Native apps.",
+          "logo": "https://github.com/ReactNativeNews.png"
+        },
+        {
+          "name": "android-architecture",
+          "owner": "googlesamples",
+          "repo": "android-architecture",
+          "fullName": "googlesamples/android-architecture",
+          "url": "https://github.com/googlesamples/android-architecture",
+          "description": "Android app architecture samples.",
+          "logo": "https://github.com/googlesamples.png"
+        },
+        {
+          "name": "awesome-flutter",
+          "owner": "Solido",
+          "repo": "awesome-flutter",
+          "fullName": "Solido/awesome-flutter",
+          "url": "https://github.com/Solido/awesome-flutter",
+          "description": "Curated Flutter libraries, tools, tutorials.",
+          "logo": "https://github.com/Solido.png"
+        },
+        {
+          "name": "awesome-android-ui",
+          "owner": "wasabeef",
+          "repo": "awesome-android-ui",
+          "fullName": "wasabeef/awesome-android-ui",
+          "url": "https://github.com/wasabeef/awesome-android-ui",
+          "description": "Android UI libraries.",
+          "logo": "https://github.com/wasabeef.png"
+        }
+      ]
+    },
+    {
+      "id": "programming-languages-algorithms",
+      "title": "Programming Languages & Algorithms",
+      "emoji": "👨‍💻",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "TheAlgorithms/Python",
+          "owner": "TheAlgorithms",
+          "repo": "Python",
+          "fullName": "TheAlgorithms/Python",
+          "url": "https://github.com/TheAlgorithms/Python",
+          "description": "All Algorithms implemented in Python.",
+          "logo": "https://github.com/TheAlgorithms.png"
+        },
+        {
+          "name": "TheAlgorithms/Java",
+          "owner": "TheAlgorithms",
+          "repo": "Java",
+          "fullName": "TheAlgorithms/Java",
+          "url": "https://github.com/TheAlgorithms/Java",
+          "description": "All Algorithms implemented in Java.",
+          "logo": "https://github.com/TheAlgorithms.png"
+        },
+        {
+          "name": "TheAlgorithms/C-Plus-Plus",
+          "owner": "TheAlgorithms",
+          "repo": "C-Plus-Plus",
+          "fullName": "TheAlgorithms/C-Plus-Plus",
+          "url": "https://github.com/TheAlgorithms/C-Plus-Plus",
+          "description": "All Algorithms implemented in C++.",
+          "logo": "https://github.com/TheAlgorithms.png"
+        },
+        {
+          "name": "awesome-python",
+          "owner": "vinta",
+          "repo": "awesome-python",
+          "fullName": "vinta/awesome-python",
+          "url": "https://github.com/vinta/awesome-python",
+          "description": "Curated list of awesome Python frameworks, libraries, and software.",
+          "logo": "https://github.com/vinta.png"
+        },
+        {
+          "name": "awesome-go",
+          "owner": "avelino",
+          "repo": "awesome-go",
+          "fullName": "avelino/awesome-go",
+          "url": "https://github.com/avelino/awesome-go",
+          "description": "Curated list of Go frameworks, libraries, and software.",
+          "logo": "https://github.com/avelino.png"
+        },
+        {
+          "name": "You-Dont-Know-JS",
+          "owner": "getify",
+          "repo": "You-Dont-Know-JS",
+          "fullName": "getify/You-Dont-Know-JS",
+          "url": "https://github.com/getify/You-Dont-Know-JS",
+          "description": "Book series diving deep into JS core mechanisms.",
+          "logo": "https://github.com/getify.png"
+        },
+        {
+          "name": "rust",
+          "owner": "rust-lang",
+          "repo": "rust",
+          "fullName": "rust-lang/rust",
+          "url": "https://github.com/rust-lang/rust",
+          "description": "Empowering everyone to build reliable and efficient software.",
+          "logo": "https://github.com/rust-lang.png"
+        },
+        {
+          "name": "awesome-rust",
+          "owner": "rust-unofficial",
+          "repo": "awesome-rust",
+          "fullName": "rust-unofficial/awesome-rust",
+          "url": "https://github.com/rust-unofficial/awesome-rust",
+          "description": "Curated Rust libraries and resources.",
+          "logo": "https://github.com/rust-unofficial.png"
+        },
+        {
+          "name": "python-patterns",
+          "owner": "faif",
+          "repo": "python-patterns",
+          "fullName": "faif/python-patterns",
+          "url": "https://github.com/faif/python-patterns",
+          "description": "Patterns in Python.",
+          "logo": "https://github.com/faif.png"
+        },
+        {
+          "name": "awesome-cpp",
+          "owner": "fffaraz",
+          "repo": "awesome-cpp",
+          "fullName": "fffaraz/awesome-cpp",
+          "url": "https://github.com/fffaraz/awesome-cpp",
+          "description": "C++ resources and libraries.",
+          "logo": "https://github.com/fffaraz.png"
+        },
+        {
+          "name": "awesome-java",
+          "owner": "akullpp",
+          "repo": "awesome-java",
+          "fullName": "akullpp/awesome-java",
+          "url": "https://github.com/akullpp/awesome-java",
+          "description": "Curated list of Java frameworks/libraries.",
+          "logo": "https://github.com/akullpp.png"
+        },
+        {
+          "name": "awesome-typescript",
+          "owner": "dzharii",
+          "repo": "awesome-typescript",
+          "fullName": "dzharii/awesome-typescript",
+          "url": "https://github.com/dzharii/awesome-typescript",
+          "description": "TypeScript resources and tools.",
+          "logo": "https://github.com/dzharii.png"
+        }
+      ]
+    },
+    {
+      "id": "data-science-machine-learning",
+      "title": "Data Science & Machine Learning",
+      "emoji": "🧪",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "tensorflow",
+          "owner": "tensorflow",
+          "repo": "tensorflow",
+          "fullName": "tensorflow/tensorflow",
+          "url": "https://github.com/tensorflow/tensorflow",
+          "description": "Open Source Machine Learning Framework.",
+          "logo": "https://github.com/tensorflow.png"
+        },
+        {
+          "name": "pytorch",
+          "owner": "pytorch",
+          "repo": "pytorch",
+          "fullName": "pytorch/pytorch",
+          "url": "https://github.com/pytorch/pytorch",
+          "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration.",
+          "logo": "https://github.com/pytorch.png"
+        },
+        {
+          "name": "scikit-learn",
+          "owner": "scikit-learn",
+          "repo": "scikit-learn",
+          "fullName": "scikit-learn/scikit-learn",
+          "url": "https://github.com/scikit-learn/scikit-learn",
+          "description": "Machine Learning in Python.",
+          "logo": "https://github.com/scikit-learn.png"
+        },
+        {
+          "name": "fastai",
+          "owner": "fastai",
+          "repo": "fastai",
+          "fullName": "fastai/fastai",
+          "url": "https://github.com/fastai/fastai",
+          "description": "High-level framework for fast, accurate deep learning.",
+          "logo": "https://github.com/fastai.png"
+        },
+        {
+          "name": "pandas",
+          "owner": "pandas-dev",
+          "repo": "pandas",
+          "fullName": "pandas-dev/pandas",
+          "url": "https://github.com/pandas-dev/pandas",
+          "description": "Data analysis library for Python.",
+          "logo": "https://github.com/pandas-dev.png"
+        },
+        {
+          "name": "awesome-machine-learning",
+          "owner": "josephmisiti",
+          "repo": "awesome-machine-learning",
+          "fullName": "josephmisiti/awesome-machine-learning",
+          "url": "https://github.com/josephmisiti/awesome-machine-learning",
+          "description": "Curated machine learning resources.",
+          "logo": "https://github.com/josephmisiti.png"
+        },
+        {
+          "name": "Data-Science-For-Beginners",
+          "owner": "microsoft",
+          "repo": "Data-Science-For-Beginners",
+          "fullName": "microsoft/Data-Science-For-Beginners",
+          "url": "https://github.com/microsoft/Data-Science-For-Beginners",
+          "description": "10 weeks, 20 lessons, Data Science for all!",
+          "logo": "https://github.com/microsoft.png"
+        },
+        {
+          "name": "data-science-interviews",
+          "owner": "alexeygrigorev",
+          "repo": "data-science-interviews",
+          "fullName": "alexeygrigorev/data-science-interviews",
+          "url": "https://github.com/alexeygrigorev/data-science-interviews",
+          "description": "Data science interview questions and answers.",
+          "logo": "https://github.com/alexeygrigorev.png"
+        },
+        {
+          "name": "awesome-deep-learning",
+          "owner": "ChristosChristofidis",
+          "repo": "awesome-deep-learning",
+          "fullName": "ChristosChristofidis/awesome-deep-learning",
+          "url": "https://github.com/ChristosChristofidis/awesome-deep-learning",
+          "description": "Deep learning resources.",
+          "logo": "https://github.com/ChristosChristofidis.png"
+        },
+        {
+          "name": "awesome-data-science",
+          "owner": "academic",
+          "repo": "awesome-datascience",
+          "fullName": "academic/awesome-datascience",
+          "url": "https://github.com/academic/awesome-datascience",
+          "description": "Data science resources.",
+          "logo": "https://github.com/academic.png"
+        },
+        {
+          "name": "awesome-nlp",
+          "owner": "keon",
+          "repo": "awesome-nlp",
+          "fullName": "keon/awesome-nlp",
+          "url": "https://github.com/keon/awesome-nlp",
+          "description": "Natural Language Processing resources.",
+          "logo": "https://github.com/keon.png"
+        },
+        {
+          "name": "awesome-ai",
+          "owner": "huaweinoah",
+          "repo": "awesome-ai",
+          "fullName": "huaweinoah/awesome-ai",
+          "url": "https://github.com/huaweinoah/awesome-ai",
+          "description": "Artificial Intelligence resources.",
+          "logo": "https://github.com/huaweinoah.png"
+        }
+      ]
+    },
+    {
+      "id": "advanced-devops-cloud-native-infrastructure",
+      "title": "Advanced DevOps & Cloud Native Infrastructure",
+      "emoji": "⚙️",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "free-for-dev",
+          "owner": "ripienaar",
+          "repo": "free-for-dev",
+          "fullName": "ripienaar/free-for-dev",
+          "url": "https://github.com/ripienaar/free-for-dev",
+          "description": "List of free services for developers.",
+          "logo": "https://github.com/ripienaar.png"
+        },
+        {
+          "name": "devops-exercises",
+          "owner": "bregman-arie",
+          "repo": "devops-exercises",
+          "fullName": "bregman-arie/devops-exercises",
+          "url": "https://github.com/bregman-arie/devops-exercises",
+          "description": "DevOps and SRE interview questions and exercises.",
+          "logo": "https://github.com/bregman-arie.png"
+        },
+        {
+          "name": "kubernetes",
+          "owner": "kubernetes",
+          "repo": "kubernetes",
+          "fullName": "kubernetes/kubernetes",
+          "url": "https://github.com/kubernetes/kubernetes",
+          "description": "Production-Grade Container Scheduling and Management.",
+          "logo": "https://github.com/kubernetes.png"
+        },
+        {
+          "name": "docker",
+          "owner": "docker",
+          "repo": "docker-ce",
+          "fullName": "docker/docker-ce",
+          "url": "https://github.com/docker/docker-ce",
+          "description": "Docker Community Edition.",
+          "logo": "https://github.com/docker.png"
+        },
+        {
+          "name": "awesome-devops",
+          "owner": "iamdevop",
+          "repo": "awesome-devops",
+          "fullName": "iamdevop/awesome-devops",
+          "url": "https://github.com/iamdevop/awesome-devops",
+          "description": "Curated DevOps resources.",
+          "logo": "https://github.com/iamdevop.png"
+        },
+        {
+          "name": "ansible",
+          "owner": "ansible",
+          "repo": "ansible",
+          "fullName": "ansible/ansible",
+          "url": "https://github.com/ansible/ansible",
+          "description": "Ansible is a radically simple IT automation platform.",
+          "logo": "https://github.com/ansible.png"
+        },
+        {
+          "name": "terraform",
+          "owner": "hashicorp",
+          "repo": "terraform",
+          "fullName": "hashicorp/terraform",
+          "url": "https://github.com/hashicorp/terraform",
+          "description": "Infrastructure as Code.",
+          "logo": "https://github.com/hashicorp.png"
+        },
+        {
+          "name": "awesome-docker",
+          "owner": "veggiemonk",
+          "repo": "awesome-docker",
+          "fullName": "veggiemonk/awesome-docker",
+          "url": "https://github.com/veggiemonk/awesome-docker",
+          "description": "A curated list of Docker resources.",
+          "logo": "https://github.com/veggiemonk.png"
+        },
+        {
+          "name": "prometheus",
+          "owner": "prometheus",
+          "repo": "prometheus",
+          "fullName": "prometheus/prometheus",
+          "url": "https://github.com/prometheus/prometheus",
+          "description": "Monitoring system & time series database.",
+          "logo": "https://github.com/prometheus.png"
+        },
+        {
+          "name": "awesome-kubernetes",
+          "owner": "ramitsurana",
+          "repo": "awesome-kubernetes",
+          "fullName": "ramitsurana/awesome-kubernetes",
+          "url": "https://github.com/ramitsurana/awesome-kubernetes",
+          "description": "Kubernetes curated resources.",
+          "logo": "https://github.com/ramitsurana.png"
+        },
+        {
+          "name": "awesome-ciandcd",
+          "owner": "cicdops",
+          "repo": "awesome-ciandcd",
+          "fullName": "cicdops/awesome-ciandcd",
+          "url": "https://github.com/cicdops/awesome-ciandcd",
+          "description": "CI/CD resources and tools.",
+          "logo": "https://github.com/cicdops.png"
+        },
+        {
+          "name": "awesome-terraform",
+          "owner": "shuaibiyy",
+          "repo": "awesome-terraform",
+          "fullName": "shuaibiyy/awesome-terraform",
+          "url": "https://github.com/shuaibiyy/awesome-terraform",
+          "description": "Curated list for Terraform.",
+          "logo": "https://github.com/shuaibiyy.png"
+        },
+        {
+          "name": "md8-habibullah/ansible",
+          "owner": "md8-habibullah",
+          "repo": "ansible",
+          "fullName": "md8-habibullah/ansible",
+          "url": "https://github.com/md8-habibullah/ansible",
+          "description": "Ansible playbooks, guides, and resources.",
+          "logo": "https://github.com/md8-habibullah.png"
+        },
+        {
+          "name": "Coolify",
+          "owner": "coollabsio",
+          "repo": "coolify",
+          "fullName": "coollabsio/coolify",
+          "url": "https://github.com/coollabsio/coolify",
+          "description": "An open-source, self-hosted alternative to Heroku/Netlify/Vercel.",
+          "logo": "https://github.com/coollabsio.png"
+        },
+        {
+          "name": "Argo CD",
+          "owner": "argoproj",
+          "repo": "argo-cd",
+          "fullName": "argoproj/argo-cd",
+          "url": "https://github.com/argoproj/argo-cd",
+          "description": "Declarative, GitOps continuous delivery tool for Kubernetes.",
+          "logo": "https://github.com/argoproj.png"
+        },
+        {
+          "name": "LocalStack",
+          "owner": "localstack",
+          "repo": "localstack",
+          "fullName": "localstack/localstack",
+          "url": "https://github.com/localstack/localstack",
+          "description": "A fully functional local AWS cloud stack.",
+          "logo": "https://github.com/localstack.png"
+        },
+        {
+          "name": "Grafana",
+          "owner": "grafana",
+          "repo": "grafana",
+          "fullName": "grafana/grafana",
+          "url": "https://github.com/grafana/grafana",
+          "description": "The open observability platform for analytics and monitoring.",
+          "logo": "https://github.com/grafana.png"
+        },
+        {
+          "name": "Pulumi",
+          "owner": "pulumi",
+          "repo": "pulumi",
+          "fullName": "pulumi/pulumi",
+          "url": "https://github.com/pulumi/pulumi",
+          "description": "Infrastructure as Code using real programming languages (TS, Python, Go).",
+          "logo": "https://github.com/pulumi.png"
+        }
+      ]
+    },
+    {
+      "id": "modern-deployment-container-orchestration",
+      "title": "Modern Deployment & Container Orchestration",
+      "emoji": "🚀",
+      "description": "Next-gen self-hosted PaaS alternatives to Heroku, Vercel, and Netlify, plus modern container tooling.",
+      "subs": [],
+      "repos": [
+        {
+          "name": "Dokploy",
+          "owner": "Dokploy",
+          "repo": "dokploy",
+          "fullName": "Dokploy/dokploy",
+          "url": "https://github.com/Dokploy/dokploy",
+          "description": "Simple, modern, self-hosted PaaS. Deploy Node, Python, Docker apps with zero configuration.",
+          "logo": "https://github.com/Dokploy.png"
+        },
+        {
+          "name": "CapRover",
+          "owner": "caprover",
+          "repo": "caprover",
+          "fullName": "caprover/caprover",
+          "url": "https://github.com/caprover/caprover",
+          "description": "Self-hosted PaaS with a one-click app installer and easy Docker deployment.",
+          "logo": "https://github.com/caprover.png"
+        },
+        {
+          "name": "Hoppscotch",
+          "owner": "hoppscotch",
+          "repo": "hoppscotch",
+          "fullName": "hoppscotch/hoppscotch",
+          "url": "https://github.com/hoppscotch/hoppscotch",
+          "description": "Open-source API development ecosystem, an alternative to Postman/Insomnia.",
+          "logo": "https://github.com/hoppscotch.png"
+        },
+        {
+          "name": "Nomad",
+          "owner": "hashicorp",
+          "repo": "nomad",
+          "fullName": "hashicorp/nomad",
+          "url": "https://github.com/hashicorp/nomad",
+          "description": "Flexible, simple workload orchestrator (an alternative to Kubernetes).",
+          "logo": "https://github.com/hashicorp.png"
+        },
+        {
+          "name": "Docker Compose",
+          "owner": "docker",
+          "repo": "compose",
+          "fullName": "docker/compose",
+          "url": "https://github.com/docker/compose",
+          "description": "Define and run multi-container Docker applications.",
+          "logo": "https://github.com/docker.png"
+        },
+        {
+          "name": "Podman",
+          "owner": "containers",
+          "repo": "podman",
+          "fullName": "containers/podman",
+          "url": "https://github.com/containers/podman",
+          "description": "Daemonless OCI container engine, a drop-in Docker alternative.",
+          "logo": "https://github.com/containers.png"
+        },
+        {
+          "name": "Buildah",
+          "owner": "containers",
+          "repo": "buildah",
+          "fullName": "containers/buildah",
+          "url": "https://github.com/containers/buildah",
+          "description": "Build OCI container images without needing a running daemon.",
+          "logo": "https://github.com/containers.png"
+        },
+        {
+          "name": "Dive",
+          "owner": "wagoodman",
+          "repo": "dive",
+          "fullName": "wagoodman/dive",
+          "url": "https://github.com/wagoodman/dive",
+          "description": "Explore Docker image layers and discover ways to shrink image size.",
+          "logo": "https://github.com/wagoodman.png"
+        },
+        {
+          "name": "Flux CD",
+          "owner": "fluxcd",
+          "repo": "flux2",
+          "fullName": "fluxcd/flux2",
+          "url": "https://github.com/fluxcd/flux2",
+          "description": "GitOps toolkit for declarative, continuous delivery on Kubernetes.",
+          "logo": "https://github.com/fluxcd.png"
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity-pentesting-your-specialty",
+      "title": "Cybersecurity & Pentesting",
+      "emoji": "🛡️",
+      "description": "As a Security Engineer, these tools are for authorized penetration testing, research, and infrastructure hardening only.",
+      "subs": [
+        {
+          "id": "command-control-c2-remote-access",
+          "title": "Command & Control (C2) & Remote Access",
+          "emoji": "🎮",
+          "repos": [
+            {
+              "name": "Sliver",
+              "owner": "BishopFox",
+              "repo": "sliver",
+              "fullName": "BishopFox/sliver",
+              "url": "https://github.com/BishopFox/sliver",
+              "description": "A powerful, cross-platform, open-source C2 framework (the best open-source alternative to Cobalt Strike).",
+              "logo": "https://github.com/BishopFox.png"
+            },
+            {
+              "name": "Evil-WinRM",
+              "owner": "Hackplayers",
+              "repo": "evil-winrm",
+              "fullName": "Hackplayers/evil-winrm",
+              "url": "https://github.com/Hackplayers/evil-winrm",
+              "description": "The ultimate shell for hacking Windows; features lateral movement, file transfer, and memory execution.",
+              "logo": "https://github.com/Hackplayers.png"
+            },
+            {
+              "name": "NetExec",
+              "owner": "Pennyw0rth",
+              "repo": "NetExec",
+              "fullName": "Pennyw0rth/NetExec",
+              "url": "https://github.com/Pennyw0rth/NetExec",
+              "description": "The successor to CrackMapExec; a multi-tool for automated network assessment and credential harvesting.",
+              "logo": "https://github.com/Pennyw0rth.png"
+            },
+            {
+              "name": "Havoc",
+              "owner": "HavocFramework",
+              "repo": "Havoc",
+              "fullName": "HavocFramework/Havoc",
+              "url": "https://github.com/HavocFramework/Havoc",
+              "description": "A modern, malleable post-exploitation command and control framework.",
+              "logo": "https://github.com/HavocFramework.png"
+            }
+          ]
+        },
+        {
+          "id": "botnets-agents-ai-red-teaming",
+          "title": "Botnets, Agents & AI Red Teaming",
+          "emoji": "🤖",
+          "repos": [
+            {
+              "name": "DeepTeam",
+              "owner": "confident-ai",
+              "repo": "deepteam",
+              "fullName": "confident-ai/deepteam",
+              "url": "https://github.com/confident-ai/deepteam",
+              "description": "LLM Red Teaming framework to simulate jailbreaks and prompt injections on AI agents.",
+              "logo": "https://github.com/confident-ai.png"
+            },
+            {
+              "name": "Mirai (Research)",
+              "owner": "jgamblin",
+              "repo": "Mirai-Source-Code",
+              "fullName": "jgamblin/Mirai-Source-Code",
+              "url": "https://github.com/jgamblin/Mirai-Source-Code",
+              "description": "The infamous IoT botnet source code (for research and defense signature building).",
+              "logo": "https://github.com/jgamblin.png"
+            },
+            {
+              "name": "Cai-Framework",
+              "owner": "aliasrobotics",
+              "repo": "cai",
+              "fullName": "aliasrobotics/cai",
+              "url": "https://github.com/aliasrobotics/cai",
+              "description": "Cybersecurity AI framework for building autonomous agents that discover and exploit vulnerabilities.",
+              "logo": "https://github.com/aliasrobotics.png"
+            }
+          ]
+        },
+        {
+          "id": "network-monitoring-hidden-recon",
+          "title": "Network Monitoring & Hidden Recon",
+          "emoji": "📡",
+          "repos": [
+            {
+              "name": "Bettercap",
+              "owner": "bettercap",
+              "repo": "bettercap",
+              "fullName": "bettercap/bettercap",
+              "url": "https://github.com/bettercap/bettercap",
+              "description": "The \"Swiss Army Knife\" for 802.11, BLE, and Ethernet reconnaissance and MITM attacks.",
+              "logo": "https://github.com/bettercap.png"
+            },
+            {
+              "name": "RustScan",
+              "owner": "RustScan",
+              "repo": "RustScan",
+              "fullName": "RustScan/RustScan",
+              "url": "https://github.com/RustScan/RustScan",
+              "description": "A modern port scanner that can scan 65k ports in 3 seconds; designed for speed and scriptability.",
+              "logo": "https://github.com/RustScan.png"
+            },
+            {
+              "name": "Zabbix",
+              "owner": "zabbix",
+              "repo": "zabbix",
+              "fullName": "zabbix/zabbix",
+              "url": "https://github.com/zabbix/zabbix",
+              "description": "Enterprise-grade monitoring that can track thousands of devices as a distributed \"monitoring net.\"",
+              "logo": "https://github.com/zabbix.png"
+            },
+            {
+              "name": "Netdata",
+              "owner": "netdata",
+              "repo": "netdata",
+              "fullName": "netdata/netdata",
+              "url": "https://github.com/netdata/netdata",
+              "description": "Per-second, real-time health and performance monitoring for entire distributed clusters.",
+              "logo": "https://github.com/netdata.png"
+            }
+          ]
+        },
+        {
+          "id": "advanced-osint-data-leaks",
+          "title": "Advanced OSINT & Data Leaks",
+          "emoji": "🕵️",
+          "repos": [
+            {
+              "name": "SpiderFoot",
+              "owner": "smicallef",
+              "repo": "spiderfoot",
+              "fullName": "smicallef/spiderfoot",
+              "url": "https://github.com/smicallef/spiderfoot",
+              "description": "Automates OSINT collection from over 100 public data sources for threat intelligence.",
+              "logo": "https://github.com/smicallef.png"
+            },
+            {
+              "name": "Ciphey",
+              "owner": "Ciphey",
+              "repo": "Ciphey",
+              "fullName": "Ciphey/Ciphey",
+              "url": "https://github.com/Ciphey/Ciphey",
+              "description": "Fully automated decryption tool that uses AI and Natural Language Processing to crack unknown encryptions.",
+              "logo": "https://github.com/Ciphey.png"
+            }
+          ]
+        },
+        {
+          "id": "exploitation-payload-heavies",
+          "title": "Exploitation & Payload Heavies",
+          "emoji": "💣",
+          "repos": [
+            {
+              "name": "Metasploit Framework",
+              "owner": "rapid7",
+              "repo": "metasploit-framework",
+              "fullName": "rapid7/metasploit-framework",
+              "url": "https://github.com/rapid7/metasploit-framework",
+              "description": "The world's most used penetration testing software.",
+              "logo": "https://github.com/rapid7.png"
+            },
+            {
+              "name": "Impacket",
+              "owner": "fortra",
+              "repo": "impacket",
+              "fullName": "fortra/impacket",
+              "url": "https://github.com/fortra/impacket",
+              "description": "A collection of Python classes for working with network protocols (SMB, MSRPC) - essential for Windows network hacking.",
+              "logo": "https://github.com/fortra.png"
+            },
+            {
+              "name": "Aircrack-ng",
+              "owner": "aircrack-ng",
+              "repo": "aircrack-ng",
+              "fullName": "aircrack-ng/aircrack-ng",
+              "url": "https://github.com/aircrack-ng/aircrack-ng",
+              "description": "The standard for auditing wireless networks and cracking WPA/WPA2.",
+              "logo": "https://github.com/aircrack-ng.png"
+            }
+          ]
+        }
+      ],
+      "repos": [
+        {
+          "name": "OWASP Top 10",
+          "owner": "OWASP",
+          "repo": "Top10",
+          "fullName": "OWASP/Top10",
+          "url": "https://github.com/OWASP/Top10",
+          "description": "The standard awareness document for developers and web application security.",
+          "logo": "https://github.com/OWASP.png"
+        },
+        {
+          "name": "Gitleaks",
+          "owner": "gitleaks",
+          "repo": "gitleaks",
+          "fullName": "gitleaks/gitleaks",
+          "url": "https://github.com/gitleaks/gitleaks",
+          "description": "Scan git repos for secrets like passwords, API keys, and tokens.",
+          "logo": "https://github.com/gitleaks.png"
+        },
+        {
+          "name": "SQLMap",
+          "owner": "sqlmapproject",
+          "repo": "sqlmap",
+          "fullName": "sqlmapproject/sqlmap",
+          "url": "https://github.com/sqlmapproject/sqlmap",
+          "description": "Automatic SQL injection and database takeover tool.",
+          "logo": "https://github.com/sqlmapproject.png"
+        },
+        {
+          "name": "Sherlock",
+          "owner": "sherlock-project",
+          "repo": "sherlock",
+          "fullName": "sherlock-project/sherlock",
+          "url": "https://github.com/sherlock-project/sherlock",
+          "description": "Hunt down social media accounts by username across social networks.",
+          "logo": "https://github.com/sherlock-project.png"
+        },
+        {
+          "name": "PayloadsAllTheThings",
+          "owner": "swisskyrepo",
+          "repo": "PayloadsAllTheThings",
+          "fullName": "swisskyrepo/PayloadsAllTheThings",
+          "url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+          "description": "A list of useful payloads and bypasses for Web Application Security.",
+          "logo": "https://github.com/swisskyrepo.png"
+        }
+      ]
+    },
+    {
+      "id": "system-design-architecture",
+      "title": "System Design & Architecture",
+      "emoji": "🏗️",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "system-design-primer",
+          "owner": "donnemartin",
+          "repo": "system-design-primer",
+          "fullName": "donnemartin/system-design-primer",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "description": "Learn how to design large-scale systems.",
+          "logo": "https://github.com/donnemartin.png"
+        },
+        {
+          "name": "system-design-resources",
+          "owner": "InterviewReady",
+          "repo": "system-design-resources",
+          "fullName": "InterviewReady/system-design-resources",
+          "url": "https://github.com/InterviewReady/system-design-resources",
+          "description": "Extensive collection of system design resources.",
+          "logo": "https://github.com/InterviewReady.png"
+        },
+        {
+          "name": "awesome-system-design",
+          "owner": "madd86",
+          "repo": "awesome-system-design",
+          "fullName": "madd86/awesome-system-design",
+          "url": "https://github.com/madd86/awesome-system-design",
+          "description": "Curated list of system design materials.",
+          "logo": "https://github.com/madd86.png"
+        },
+        {
+          "name": "design-patterns-for-humans",
+          "owner": "kamranahmedse",
+          "repo": "design-patterns-for-humans",
+          "fullName": "kamranahmedse/design-patterns-for-humans",
+          "url": "https://github.com/kamranahmedse/design-patterns-for-humans",
+          "description": "Design patterns explained simply.",
+          "logo": "https://github.com/kamranahmedse.png"
+        },
+        {
+          "name": "awesome-microservices",
+          "owner": "mfornos",
+          "repo": "awesome-microservices",
+          "fullName": "mfornos/awesome-microservices",
+          "url": "https://github.com/mfornos/awesome-microservices",
+          "description": "Curated list on Microservices.",
+          "logo": "https://github.com/mfornos.png"
+        },
+        {
+          "name": "awesome-architecture",
+          "owner": "pavel-shirshov",
+          "repo": "awesome-architecture",
+          "fullName": "pavel-shirshov/awesome-architecture",
+          "url": "https://github.com/pavel-shirshov/awesome-architecture",
+          "description": "Software architecture resources.",
+          "logo": "https://github.com/pavel-shirshov.png"
+        },
+        {
+          "name": "awesome-scalability",
+          "owner": "binhnguyennus",
+          "repo": "awesome-scalability",
+          "fullName": "binhnguyennus/awesome-scalability",
+          "url": "https://github.com/binhnguyennus/awesome-scalability",
+          "description": "High scalability, availability, and stability patterns.",
+          "logo": "https://github.com/binhnguyennus.png"
+        }
+      ]
+    },
+    {
+      "id": "awesome-lists-resources",
+      "title": "Awesome Lists & Resources",
+      "emoji": "📚",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "awesome",
+          "owner": "sindresorhus",
+          "repo": "awesome",
+          "fullName": "sindresorhus/awesome",
+          "url": "https://github.com/sindresorhus/awesome",
+          "description": "The most awesome curated lists on GitHub.",
+          "logo": "https://github.com/sindresorhus.png"
+        },
+        {
+          "name": "awesome-awesomeness",
+          "owner": "bayandin",
+          "repo": "awesome-awesomeness",
+          "fullName": "bayandin/awesome-awesomeness",
+          "url": "https://github.com/bayandin/awesome-awesomeness",
+          "description": "A curated list of awesome awesomeness.",
+          "logo": "https://github.com/bayandin.png"
+        },
+        {
+          "name": "best-of-lists",
+          "owner": "best-of-lists",
+          "repo": "best-of",
+          "fullName": "best-of-lists/best-of",
+          "url": "https://github.com/best-of-lists/best-of",
+          "description": "Discover awesome open-source projects, ranked by quality and updated weekly.",
+          "logo": "https://github.com/best-of-lists.png"
+        },
+        {
+          "name": "awesome-lists",
+          "owner": "t3chnoboy",
+          "repo": "awesome-lists",
+          "fullName": "t3chnoboy/awesome-lists",
+          "url": "https://github.com/t3chnoboy/awesome-lists",
+          "description": "List of awesome lists.",
+          "logo": "https://github.com/t3chnoboy.png"
+        },
+        {
+          "name": "awesome-cheatsheets",
+          "owner": "LeCoupa",
+          "repo": "awesome-cheatsheets",
+          "fullName": "LeCoupa/awesome-cheatsheets",
+          "url": "https://github.com/LeCoupa/awesome-cheatsheets",
+          "description": "Useful programming cheatsheets.",
+          "logo": "https://github.com/LeCoupa.png"
+        },
+        {
+          "name": "awesome-design",
+          "owner": "gztchan",
+          "repo": "awesome-design",
+          "fullName": "gztchan/awesome-design",
+          "url": "https://github.com/gztchan/awesome-design",
+          "description": "Curated list of design resources.",
+          "logo": "https://github.com/gztchan.png"
+        },
+        {
+          "name": "awesome-interview-questions",
+          "owner": "DopplerHQ",
+          "repo": "awesome-interview-questions",
+          "fullName": "DopplerHQ/awesome-interview-questions",
+          "url": "https://github.com/DopplerHQ/awesome-interview-questions",
+          "description": "Lists of interview questions by technology.",
+          "logo": "https://github.com/DopplerHQ.png"
+        },
+        {
+          "name": "top-github-repositories-which-everyone-should-look",
+          "owner": "md8-habibullah",
+          "repo": "top-github-repositories-which-everyone-should-look",
+          "fullName": "md8-habibullah/top-github-repositories-which-everyone-should-look",
+          "url": "https://github.com/md8-habibullah/top-github-repositories-which-everyone-should-look",
+          "description": "A handpicked list of top GitHub repositories everyone should look at.",
+          "logo": "https://github.com/md8-habibullah.png"
+        }
+      ]
+    },
+    {
+      "id": "developer-tools-utilities",
+      "title": "Developer Tools & Utilities",
+      "emoji": "🛠️",
+      "description": null,
+      "subs": [
+        {
+          "id": "github-profile-achievement-showcases",
+          "title": "GitHub Profile & Achievement Showcases",
+          "emoji": "🏆",
+          "repos": [
+            {
+              "name": "github-profile-trophy",
+              "owner": "ryo-ma",
+              "repo": "github-profile-trophy",
+              "fullName": "ryo-ma/github-profile-trophy",
+              "url": "https://github.com/ryo-ma/github-profile-trophy",
+              "description": "Show off your GitHub trophies on your profile.",
+              "logo": "https://github.com/ryo-ma.png"
+            },
+            {
+              "name": "profile-readme-stats",
+              "owner": "anuraghazra",
+              "repo": "github-readme-stats",
+              "fullName": "anuraghazra/github-readme-stats",
+              "url": "https://github.com/anuraghazra/github-readme-stats",
+              "description": "Dynamic stats for your GitHub profile README.",
+              "logo": "https://github.com/anuraghazra.png"
+            }
+          ]
+        },
+        {
+          "id": "themes-customizations",
+          "title": "Themes & Customizations",
+          "emoji": "🎨",
+          "repos": [
+            {
+              "name": "plymouth-themes",
+              "owner": "adi1090x",
+              "repo": "plymouth-themes",
+              "fullName": "adi1090x/plymouth-themes",
+              "url": "https://github.com/adi1090x/plymouth-themes",
+              "description": "Collection of beautiful Linux boot splash themes.",
+              "logo": "https://github.com/adi1090x.png"
+            },
+            {
+              "name": "awesome-terminal-fonts",
+              "owner": "ryanoasis",
+              "repo": "nerd-fonts",
+              "fullName": "ryanoasis/nerd-fonts",
+              "url": "https://github.com/ryanoasis/nerd-fonts",
+              "description": "Fonts patched with a high number of glyphs/icons.",
+              "logo": "https://github.com/ryanoasis.png"
+            }
+          ]
+        }
+      ],
+      "repos": [
+        {
+          "name": "gitignore",
+          "owner": "github",
+          "repo": "gitignore",
+          "fullName": "github/gitignore",
+          "url": "https://github.com/github/gitignore",
+          "description": "Useful .gitignore templates.",
+          "logo": "https://github.com/github.png"
+        },
+        {
+          "name": "ohmyzsh",
+          "owner": "ohmyzsh",
+          "repo": "ohmyzsh",
+          "fullName": "ohmyzsh/ohmyzsh",
+          "url": "https://github.com/ohmyzsh/ohmyzsh",
+          "description": "A delightful community-driven framework for managing your zsh configuration.",
+          "logo": "https://github.com/ohmyzsh.png"
+        },
+        {
+          "name": "powerlevel10k",
+          "owner": "romkatv",
+          "repo": "powerlevel10k",
+          "fullName": "romkatv/powerlevel10k",
+          "url": "https://github.com/romkatv/powerlevel10k",
+          "description": "Super flexible and fast zsh theme.",
+          "logo": "https://github.com/romkatv.png"
+        },
+        {
+          "name": "prettier",
+          "owner": "prettier",
+          "repo": "prettier",
+          "fullName": "prettier/prettier",
+          "url": "https://github.com/prettier/prettier",
+          "description": "Code formatter.",
+          "logo": "https://github.com/prettier.png"
+        },
+        {
+          "name": "eslint",
+          "owner": "eslint",
+          "repo": "eslint",
+          "fullName": "eslint/eslint",
+          "url": "https://github.com/eslint/eslint",
+          "description": "Pluggable JavaScript linter.",
+          "logo": "https://github.com/eslint.png"
+        },
+        {
+          "name": "homebrew",
+          "owner": "Homebrew",
+          "repo": "brew",
+          "fullName": "Homebrew/brew",
+          "url": "https://github.com/Homebrew/brew",
+          "description": "The missing package manager for macOS (or Linux).",
+          "logo": "https://github.com/Homebrew.png"
+        },
+        {
+          "name": "nvm",
+          "owner": "nvm-sh",
+          "repo": "nvm",
+          "fullName": "nvm-sh/nvm",
+          "url": "https://github.com/nvm-sh/nvm",
+          "description": "Node version manager.",
+          "logo": "https://github.com/nvm-sh.png"
+        },
+        {
+          "name": "fzf",
+          "owner": "junegunn",
+          "repo": "fzf",
+          "fullName": "junegunn/fzf",
+          "url": "https://github.com/junegunn/fzf",
+          "description": "A command-line fuzzy finder.",
+          "logo": "https://github.com/junegunn.png"
+        },
+        {
+          "name": "tmux",
+          "owner": "tmux",
+          "repo": "tmux",
+          "fullName": "tmux/tmux",
+          "url": "https://github.com/tmux/tmux",
+          "description": "Terminal multiplexer.",
+          "logo": "https://github.com/tmux.png"
+        },
+        {
+          "name": "ripgrep",
+          "owner": "BurntSushi",
+          "repo": "ripgrep",
+          "fullName": "BurntSushi/ripgrep",
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "description": "Fast command-line search tool.",
+          "logo": "https://github.com/BurntSushi.png"
+        },
+        {
+          "name": "shields",
+          "owner": "badges",
+          "repo": "shields",
+          "fullName": "badges/shields",
+          "url": "https://github.com/badges/shields",
+          "description": "Quality metadata badges for open source projects.",
+          "logo": "https://github.com/badges.png"
+        },
+        {
+          "name": "IT Tools",
+          "owner": "CorentinTh",
+          "repo": "it-tools",
+          "fullName": "CorentinTh/it-tools",
+          "url": "https://github.com/CorentinTh/it-tools.git",
+          "description": "Collection of handy online tools for developers, with great UX.",
+          "logo": "https://github.com/CorentinTh.png"
+        }
+      ]
+    },
+    {
+      "id": "design-frontend-ux",
+      "title": "Design, Frontend & UX",
+      "emoji": "🎨",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "design-resources-for-developers",
+          "owner": "bradtraversy",
+          "repo": "design-resources-for-developers",
+          "fullName": "bradtraversy/design-resources-for-developers",
+          "url": "https://github.com/bradtraversy/design-resources-for-developers",
+          "description": "Curated list of design resources.",
+          "logo": "https://github.com/bradtraversy.png"
+        },
+        {
+          "name": "awesome-design-systems",
+          "owner": "alexpate",
+          "repo": "awesome-design-systems",
+          "fullName": "alexpate/awesome-design-systems",
+          "url": "https://github.com/alexpate/awesome-design-systems",
+          "description": "Design systems, pattern libraries, and more.",
+          "logo": "https://github.com/alexpate.png"
+        },
+        {
+          "name": "tailwindcss",
+          "owner": "tailwindlabs",
+          "repo": "tailwindcss",
+          "fullName": "tailwindlabs/tailwindcss",
+          "url": "https://github.com/tailwindlabs/tailwindcss",
+          "description": "Utility-first CSS framework.",
+          "logo": "https://github.com/tailwindlabs.png"
+        },
+        {
+          "name": "bootstrap",
+          "owner": "twbs",
+          "repo": "bootstrap",
+          "fullName": "twbs/bootstrap",
+          "url": "https://github.com/twbs/bootstrap",
+          "description": "The most popular HTML, CSS, and JS library.",
+          "logo": "https://github.com/twbs.png"
+        },
+        {
+          "name": "fontawesome",
+          "owner": "FortAwesome",
+          "repo": "Font-Awesome",
+          "fullName": "FortAwesome/Font-Awesome",
+          "url": "https://github.com/FortAwesome/Font-Awesome",
+          "description": "The iconic font and CSS toolkit.",
+          "logo": "https://github.com/FortAwesome.png"
+        },
+        {
+          "name": "awesome-css",
+          "owner": "awesome-css-group",
+          "repo": "awesome-css",
+          "fullName": "awesome-css-group/awesome-css",
+          "url": "https://github.com/awesome-css-group/awesome-css",
+          "description": "CSS frameworks, tools, and resources.",
+          "logo": "https://github.com/awesome-css-group.png"
+        }
+      ]
+    },
+    {
+      "id": "visualization-data-charts",
+      "title": "Visualization, Data & Charts",
+      "emoji": "📊",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "awesome-visualization",
+          "owner": "sorrycc",
+          "repo": "awesome-visualization",
+          "fullName": "sorrycc/awesome-visualization",
+          "url": "https://github.com/sorrycc/awesome-visualization",
+          "description": "Curated list of visualization libraries.",
+          "logo": "https://github.com/sorrycc.png"
+        },
+        {
+          "name": "d3",
+          "owner": "d3",
+          "repo": "d3",
+          "fullName": "d3/d3",
+          "url": "https://github.com/d3/d3",
+          "description": "Bring data to life with SVG, Canvas and HTML.",
+          "logo": "https://github.com/d3.png"
+        },
+        {
+          "name": "chart.js",
+          "owner": "chartjs",
+          "repo": "Chart.js",
+          "fullName": "chartjs/Chart.js",
+          "url": "https://github.com/chartjs/Chart.js",
+          "description": "Simple yet flexible JavaScript charting.",
+          "logo": "https://github.com/chartjs.png"
+        },
+        {
+          "name": "awesome-dataviz",
+          "owner": "fasouto",
+          "repo": "awesome-dataviz",
+          "fullName": "fasouto/awesome-dataviz",
+          "url": "https://github.com/fasouto/awesome-dataviz",
+          "description": "Curated list of data visualization libraries.",
+          "logo": "https://github.com/fasouto.png"
+        },
+        {
+          "name": "echarts",
+          "owner": "apache",
+          "repo": "echarts",
+          "fullName": "apache/echarts",
+          "url": "https://github.com/apache/echarts",
+          "description": "Powerful visualization library for browser.",
+          "logo": "https://github.com/apache.png"
+        }
+      ]
+    },
+    {
+      "id": "job-search-career",
+      "title": "Job Search & Career",
+      "emoji": "💼",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "tech-jobs-with-relocation",
+          "owner": "AndrewStetsenko",
+          "repo": "tech-jobs-with-relocation",
+          "fullName": "AndrewStetsenko/tech-jobs-with-relocation",
+          "url": "https://github.com/AndrewStetsenko/tech-jobs-with-relocation",
+          "description": "Tech jobs with relocation.",
+          "logo": "https://github.com/AndrewStetsenko.png"
+        },
+        {
+          "name": "engineering-blogs",
+          "owner": "kilimchoi",
+          "repo": "engineering-blogs",
+          "fullName": "kilimchoi/engineering-blogs",
+          "url": "https://github.com/kilimchoi/engineering-blogs",
+          "description": "A curated list of engineering blogs.",
+          "logo": "https://github.com/kilimchoi.png"
+        },
+        {
+          "name": "awesome-remote-job",
+          "owner": "lukasz-madon",
+          "repo": "awesome-remote-job",
+          "fullName": "lukasz-madon/awesome-remote-job",
+          "url": "https://github.com/lukasz-madon/awesome-remote-job",
+          "description": "Curated list of remote jobs.",
+          "logo": "https://github.com/lukasz-madon.png"
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous-general",
+      "title": "Miscellaneous / General",
+      "emoji": "🗃️",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "best-websites-a-programmer-should-visit",
+          "owner": "sdmg15",
+          "repo": "Best-websites-a-programmer-should-visit",
+          "fullName": "sdmg15/Best-websites-a-programmer-should-visit",
+          "url": "https://github.com/sdmg15/Best-websites-a-programmer-should-visit",
+          "description": "Useful sites for programmers.",
+          "logo": "https://github.com/sdmg15.png"
+        },
+        {
+          "name": "what-happens-when",
+          "owner": "alex",
+          "repo": "what-happens-when",
+          "fullName": "alex/what-happens-when",
+          "url": "https://github.com/alex/what-happens-when",
+          "description": "What happens when you type a URL into your browser.",
+          "logo": "https://github.com/alex.png"
+        },
+        {
+          "name": "build-your-own-x",
+          "owner": "codecrafters-io",
+          "repo": "build-your-own-x",
+          "fullName": "codecrafters-io/build-your-own-x",
+          "url": "https://github.com/codecrafters-io/build-your-own-x",
+          "description": "Tutorials on building your own DB, Shell, etc.",
+          "logo": "https://github.com/codecrafters-io.png"
+        },
+        {
+          "name": "awesome-hacker-news",
+          "owner": "HackerNews",
+          "repo": "API",
+          "fullName": "HackerNews/API",
+          "url": "https://github.com/HackerNews/API",
+          "description": "Everything about Hacker News.",
+          "logo": "https://github.com/HackerNews.png"
+        },
+        {
+          "name": "movies-for-hackers",
+          "owner": "k4m4",
+          "repo": "movies-for-hackers",
+          "fullName": "k4m4/movies-for-hackers",
+          "url": "https://github.com/k4m4/movies-for-hackers",
+          "description": "Movies every hacker should watch.",
+          "logo": "https://github.com/k4m4.png"
+        }
+      ]
+    },
+    {
+      "id": "top-open-source-chat-workspace-messaging-platforms",
+      "title": "Chat & Messaging Platforms",
+      "emoji": "💬",
+      "description": null,
+      "subs": [],
+      "repos": [
+        {
+          "name": "Rocket.Chat",
+          "owner": "RocketChat",
+          "repo": "Rocket.Chat",
+          "fullName": "RocketChat/Rocket.Chat",
+          "url": "https://github.com/RocketChat/Rocket.Chat",
+          "description": "The leading open source team chat platform, Slack alternative, with rich integrations and self-hosting.",
+          "logo": "https://github.com/RocketChat.png"
+        },
+        {
+          "name": "Mattermost",
+          "owner": "mattermost",
+          "repo": "mattermost",
+          "fullName": "mattermost/mattermost",
+          "url": "https://github.com/mattermost/mattermost",
+          "description": "Secure, self-hosted Slack alternative for teams and enterprises.",
+          "logo": "https://github.com/mattermost.png"
+        },
+        {
+          "name": "Matrix (Synapse)",
+          "owner": "matrix-org",
+          "repo": "synapse",
+          "fullName": "matrix-org/synapse",
+          "url": "https://github.com/matrix-org/synapse",
+          "description": "Matrix protocol reference server, a decentralized, federated, end-to-end encrypted messaging network.",
+          "logo": "https://github.com/matrix-org.png"
+        },
+        {
+          "name": "Element",
+          "owner": "vector-im",
+          "repo": "element-web",
+          "fullName": "vector-im/element-web",
+          "url": "https://github.com/vector-im/element-web",
+          "description": "The flagship Matrix client, formerly Riot, web and desktop app.",
+          "logo": "https://github.com/vector-im.png"
+        },
+        {
+          "name": "Telegram (Unofficial, open clients)",
+          "owner": "telegramdesktop",
+          "repo": "tdesktop",
+          "fullName": "telegramdesktop/tdesktop",
+          "url": "https://github.com/telegramdesktop/tdesktop",
+          "description": "Unofficial open source desktop client for Telegram.",
+          "logo": "https://github.com/telegramdesktop.png"
+        },
+        {
+          "name": "Wire",
+          "owner": "wireapp",
+          "repo": "wire",
+          "fullName": "wireapp/wire",
+          "url": "https://github.com/wireapp/wire",
+          "description": "Secure, cross-platform team collaboration platform.",
+          "logo": "https://github.com/wireapp.png"
+        },
+        {
+          "name": "Zulip",
+          "owner": "zulip",
+          "repo": "zulip",
+          "fullName": "zulip/zulip",
+          "url": "https://github.com/zulip/zulip",
+          "description": "Powerful threaded open source group chat, great for remote teams.",
+          "logo": "https://github.com/zulip.png"
+        },
+        {
+          "name": "Rocket.Chat.ReactNative",
+          "owner": "RocketChat",
+          "repo": "Rocket.Chat.ReactNative",
+          "fullName": "RocketChat/Rocket.Chat.ReactNative",
+          "url": "https://github.com/RocketChat/Rocket.Chat.ReactNative",
+          "description": "Mobile client for Rocket.Chat.",
+          "logo": "https://github.com/RocketChat.png"
+        },
+        {
+          "name": "Jitsi Meet",
+          "owner": "jitsi",
+          "repo": "jitsi-meet",
+          "fullName": "jitsi/jitsi-meet",
+          "url": "https://github.com/jitsi/jitsi-meet",
+          "description": "Secure, scalable open source video chat and conferencing platform.",
+          "logo": "https://github.com/jitsi.png"
+        },
+        {
+          "name": "SimpleX Chat",
+          "owner": "simplex-chat",
+          "repo": "simplex-chat",
+          "fullName": "simplex-chat/simplex-chat",
+          "url": "https://github.com/simplex-chat/simplex-chat",
+          "description": "Private, decentralized, and serverless messenger.",
+          "logo": "https://github.com/simplex-chat.png"
+        },
+        {
+          "name": "Openfire",
+          "owner": "igniterealtime",
+          "repo": "Openfire",
+          "fullName": "igniterealtime/Openfire",
+          "url": "https://github.com/igniterealtime/Openfire",
+          "description": "Real-time collaboration server based on XMPP protocol.",
+          "logo": "https://github.com/igniterealtime.png"
+        },
+        {
+          "name": "SOGo",
+          "owner": "Alinto",
+          "repo": "sogo",
+          "fullName": "Alinto/sogo",
+          "url": "https://github.com/Alinto/sogo",
+          "description": "Groupware server with calendar, contacts, and chat.",
+          "logo": "https://github.com/Alinto.png"
+        },
+        {
+          "name": "Open Source WhatsApp Clients",
+          "owner": "adiwajshing",
+          "repo": "Baileys",
+          "fullName": "adiwajshing/Baileys",
+          "url": "https://github.com/adiwajshing/Baileys",
+          "description": "Unofficial WhatsApp Web API for Node.js.",
+          "logo": "https://github.com/adiwajshing.png"
+        }
+      ]
+    },
+    {
+      "id": "linux-command-line-tools",
+      "title": "Linux & Command Line Tools",
+      "emoji": "🐧",
+      "description": "A curated list of repositories to master the Linux ecosystem, from core fundamentals to high-performance modern replacements.",
+      "subs": [
+        {
+          "id": "shell-customization-terminal-experience",
+          "title": "Shell Customization & Terminal Experience",
+          "emoji": "🐚",
+          "repos": [
+            {
+              "name": "alacritty/alacritty",
+              "owner": "alacritty",
+              "repo": "alacritty",
+              "fullName": "alacritty/alacritty",
+              "url": "https://github.com/alacritty/alacritty",
+              "description": "A cross-platform, GPU-accelerated terminal emulator focused on speed.",
+              "logo": "https://github.com/alacritty.png"
+            },
+            {
+              "name": "kovidgoyal/kitty",
+              "owner": "kovidgoyal",
+              "repo": "kitty",
+              "fullName": "kovidgoyal/kitty",
+              "url": "https://github.com/kovidgoyal/kitty",
+              "description": "A modern, feature-rich, GPU-based terminal supporting images and ligatures.",
+              "logo": "https://github.com/kovidgoyal.png"
+            },
+            {
+              "name": "wez/wezterm",
+              "owner": "wez",
+              "repo": "wezterm",
+              "fullName": "wez/wezterm",
+              "url": "https://github.com/wez/wezterm",
+              "description": "A powerful GPU-accelerated terminal emulator and multiplexer written in Rust.",
+              "logo": "https://github.com/wez.png"
+            },
+            {
+              "name": "ohmyzsh/ohmyzsh",
+              "owner": "ohmyzsh",
+              "repo": "ohmyzsh",
+              "fullName": "ohmyzsh/ohmyzsh",
+              "url": "https://github.com/ohmyzsh/ohmyzsh",
+              "description": "The gold standard framework for managing Zsh with 300+ plugins.",
+              "logo": "https://github.com/ohmyzsh.png"
+            },
+            {
+              "name": "starship/starship",
+              "owner": "starship",
+              "repo": "starship",
+              "fullName": "starship/starship",
+              "url": "https://github.com/starship/starship",
+              "description": "The minimal, blazing-fast, and customizable prompt for *any* shell.",
+              "logo": "https://github.com/starship.png"
+            },
+            {
+              "name": "romkatv/powerlevel10k",
+              "owner": "romkatv",
+              "repo": "powerlevel10k",
+              "fullName": "romkatv/powerlevel10k",
+              "url": "https://github.com/romkatv/powerlevel10k",
+              "description": "The fastest Zsh theme with an easy configuration wizard.",
+              "logo": "https://github.com/romkatv.png"
+            },
+            {
+              "name": "zsh-users/zsh-autosuggestions",
+              "owner": "zsh-users",
+              "repo": "zsh-autosuggestions",
+              "fullName": "zsh-users/zsh-autosuggestions",
+              "url": "https://github.com/zsh-users/zsh-autosuggestions",
+              "description": "Fish-like completion suggestions for Zsh.",
+              "logo": "https://github.com/zsh-users.png"
+            },
+            {
+              "name": "Bash-it",
+              "owner": "Bash-it",
+              "repo": "bash-it",
+              "fullName": "Bash-it/bash-it",
+              "url": "https://github.com/Bash-it/bash-it",
+              "description": "A collection of community Bash commands and scripts.",
+              "logo": "https://github.com/Bash-it.png"
+            },
+            {
+              "name": "Prezto",
+              "owner": "sorin-ionescu",
+              "repo": "prezto",
+              "fullName": "sorin-ionescu/prezto",
+              "url": "https://github.com/sorin-ionescu/prezto",
+              "description": "A speedy Zsh configuration framework.",
+              "logo": "https://github.com/sorin-ionescu.png"
+            },
+            {
+              "name": "md8-habibullah/awesome-shell",
+              "owner": "md8-habibullah",
+              "repo": "awesome-shell",
+              "fullName": "md8-habibullah/awesome-shell",
+              "url": "https://github.com/md8-habibullah/awesome-shell",
+              "description": "A curated list focusing on shell style and customization.",
+              "logo": "https://github.com/md8-habibullah.png"
+            },
+            {
+              "name": "Neofetch",
+              "owner": "dylanaraps",
+              "repo": "neofetch",
+              "fullName": "dylanaraps/neofetch",
+              "url": "https://github.com/dylanaraps/neofetch",
+              "description": "A command-line system information tool.",
+              "logo": "https://github.com/dylanaraps.png"
+            },
+            {
+              "name": "fastfetch-cli/fastfetch",
+              "owner": "fastfetch-cli",
+              "repo": "fastfetch",
+              "fullName": "fastfetch-cli/fastfetch",
+              "url": "https://github.com/fastfetch-cli/fastfetch",
+              "description": "A much faster and more feature-rich alternative to the original `neofetch`.",
+              "logo": "https://github.com/fastfetch-cli.png"
+            },
+            {
+              "name": "junegunn/fzf",
+              "owner": "junegunn",
+              "repo": "fzf",
+              "fullName": "junegunn/fzf",
+              "url": "https://github.com/junegunn/fzf",
+              "description": "The essential command-line fuzzy finder for files, history, and git.",
+              "logo": "https://github.com/junegunn.png"
+            },
+            {
+              "name": "zsh-syntax-highlighting",
+              "owner": "zsh-users",
+              "repo": "zsh-syntax-highlighting",
+              "fullName": "zsh-users/zsh-syntax-highlighting",
+              "url": "https://github.com/zsh-users/zsh-syntax-highlighting",
+              "description": "Syntax highlighting for the Zsh shell.",
+              "logo": "https://github.com/zsh-users.png"
+            },
+            {
+              "name": "jesseduffield/lazygit",
+              "owner": "jesseduffield",
+              "repo": "lazygit",
+              "fullName": "jesseduffield/lazygit",
+              "url": "https://github.com/jesseduffield/lazygit",
+              "description": "A beautiful terminal UI for git commands.",
+              "logo": "https://github.com/jesseduffield.png"
+            },
+            {
+              "name": "charmbracelet/glow",
+              "owner": "charmbracelet",
+              "repo": "glow",
+              "fullName": "charmbracelet/glow",
+              "url": "https://github.com/charmbracelet/glow",
+              "description": "Render markdown on the CLI with high-quality styling.",
+              "logo": "https://github.com/charmbracelet.png"
+            }
+          ]
+        }
+      ],
+      "repos": [
+        {
+          "name": "jlevy/the-art-of-command-line",
+          "owner": "jlevy",
+          "repo": "the-art-of-command-line",
+          "fullName": "jlevy/the-art-of-command-line",
+          "url": "https://github.com/jlevy/the-art-of-command-line",
+          "description": "A comprehensive collection of tips and best practices for using the command line effectively.",
+          "logo": "https://github.com/jlevy.png"
+        },
+        {
+          "name": "bobbyiliev/101-linux-commands-ebook",
+          "owner": "bobbyiliev",
+          "repo": "101-linux-commands-ebook",
+          "fullName": "bobbyiliev/101-linux-commands-ebook",
+          "url": "https://github.com/bobbyiliev/101-linux-commands-ebook",
+          "description": "An open-source eBook featuring 101 essential Linux commands.",
+          "logo": "https://github.com/bobbyiliev.png"
+        },
+        {
+          "name": "kodekloudhub/linux-basics-course",
+          "owner": "kodekloudhub",
+          "repo": "linux-basics-course",
+          "fullName": "kodekloudhub/linux-basics-course",
+          "url": "https://github.com/kodekloudhub/linux-basics-course",
+          "description": "A structured course covering Linux basics, including working with the shell and shell scripting.",
+          "logo": "https://github.com/kodekloudhub.png"
+        },
+        {
+          "name": "danielmapar/LinuxCommandLine",
+          "owner": "danielmapar",
+          "repo": "LinuxCommandLine",
+          "fullName": "danielmapar/LinuxCommandLine",
+          "url": "https://github.com/danielmapar/LinuxCommandLine",
+          "description": "Provides a collection of basic Linux commands and insights into the Linux file system hierarchy.",
+          "logo": "https://github.com/danielmapar.png"
+        },
+        {
+          "name": "NaiveNeuron/TermAdventure",
+          "owner": "NaiveNeuron",
+          "repo": "TermAdventure",
+          "fullName": "NaiveNeuron/TermAdventure",
+          "url": "https://github.com/NaiveNeuron/TermAdventure",
+          "description": "An interactive learning tool that teaches UNIX command-line skills through a text adventure game format.",
+          "logo": "https://github.com/NaiveNeuron.png"
+        },
+        {
+          "name": "tldr-pages/tldr",
+          "owner": "tldr-pages",
+          "repo": "tldr",
+          "fullName": "tldr-pages/tldr",
+          "url": "https://github.com/tldr-pages/tldr",
+          "description": "Simplified and community-driven man pages that provide concise examples for command-line tools.",
+          "logo": "https://github.com/tldr-pages.png"
+        },
+        {
+          "name": "krother/bash_tutorial",
+          "owner": "krother",
+          "repo": "bash_tutorial",
+          "fullName": "krother/bash_tutorial",
+          "url": "https://github.com/krother/bash_tutorial",
+          "description": "This tutorial helps you become familiar with bash, the Linux command line, through hands-on exercises.",
+          "logo": "https://github.com/krother.png"
+        },
+        {
+          "name": "nuitrcs/commandlineworkshop",
+          "owner": "nuitrcs",
+          "repo": "commandlineworkshop",
+          "fullName": "nuitrcs/commandlineworkshop",
+          "url": "https://github.com/nuitrcs/commandlineworkshop",
+          "description": "A workshop that introduces the basics of the bash shell, covering essential commands and navigation techniques.",
+          "logo": "https://github.com/nuitrcs.png"
+        },
+        {
+          "name": "labex-labs/linux-free-tutorials",
+          "owner": "labex-labs",
+          "repo": "linux-free-tutorials",
+          "fullName": "labex-labs/linux-free-tutorials",
+          "url": "https://github.com/labex-labs/linux-free-tutorials",
+          "description": "A collection of 80 free tutorials for Linux, offering a comprehensive learning path.",
+          "logo": "https://github.com/labex-labs.png"
+        },
+        {
+          "name": "get543/linux-beginner-guide",
+          "owner": "get543",
+          "repo": "linux-beginner-guide",
+          "fullName": "get543/linux-beginner-guide",
+          "url": "https://github.com/get543/linux-beginner-guide",
+          "description": "An ultimate guide for beginner Linux users, covering keyboard shortcuts and basic commands.",
+          "logo": "https://github.com/get543.png"
+        },
+        {
+          "name": "eza-community/eza",
+          "owner": "eza-community",
+          "repo": "eza",
+          "fullName": "eza-community/eza",
+          "url": "https://github.com/eza-community/eza",
+          "description": "A modern, maintained replacement for `ls` with colors and git integration.",
+          "logo": "https://github.com/eza-community.png"
+        },
+        {
+          "name": "sharkdp/bat",
+          "owner": "sharkdp",
+          "repo": "bat",
+          "fullName": "sharkdp/bat",
+          "url": "https://github.com/sharkdp/bat",
+          "description": "A `cat` clone with syntax highlighting, line numbers, and git integration.",
+          "logo": "https://github.com/sharkdp.png"
+        },
+        {
+          "name": "ajeetdsouza/zoxide",
+          "owner": "ajeetdsouza",
+          "repo": "zoxide",
+          "fullName": "ajeetdsouza/zoxide",
+          "url": "https://github.com/ajeetdsouza/zoxide",
+          "description": "A smarter `cd` command that learns your habits to help you navigate instantly.",
+          "logo": "https://github.com/ajeetdsouza.png"
+        },
+        {
+          "name": "BurntSushi/ripgrep",
+          "owner": "BurntSushi",
+          "repo": "ripgrep",
+          "fullName": "BurntSushi/ripgrep",
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "description": "The fastest text search tool (`grep` alternative) that respects your `.gitignore`.",
+          "logo": "https://github.com/BurntSushi.png"
+        },
+        {
+          "name": "sharkdp/fd",
+          "owner": "sharkdp",
+          "repo": "fd",
+          "fullName": "sharkdp/fd",
+          "url": "https://github.com/sharkdp/fd",
+          "description": "A simple, fast, and user-friendly alternative to the `find` command.",
+          "logo": "https://github.com/sharkdp.png"
+        },
+        {
+          "name": "aristocratos/btop",
+          "owner": "aristocratos",
+          "repo": "btop",
+          "fullName": "aristocratos/btop",
+          "url": "https://github.com/aristocratos/btop",
+          "description": "An immersive, high-performance system monitor (the successor to `htop`).",
+          "logo": "https://github.com/aristocratos.png"
+        },
+        {
+          "name": "dalance/procs",
+          "owner": "dalance",
+          "repo": "procs",
+          "fullName": "dalance/procs",
+          "url": "https://github.com/dalance/procs",
+          "description": "A modern replacement for `ps` written in Rust with colored output.",
+          "logo": "https://github.com/dalance.png"
+        }
+      ]
+    }
+  ]
+}

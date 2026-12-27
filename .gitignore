@@ -1,0 +1,81 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+package-lock.json
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env
+.env.local
+.env.development
+.env.production
+
+# sql
+.sql
+
+#package locks
+package-lock.json
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# docker
+docker-compose.yml
+
+# GitHub copilot instructions (change to .github/copilot-instructions.md if you want to exclude it)
+.github/copilot-instructions.md
+
+# extra 
+extra
+/dist/
+.vinext/
+.cloudflare/
+
+# Cloudflare local state and generated content
+/.open-next/
+/.wrangler/
+/.cloudflare/
+/dist/
+/lib/generated/
+.dev.vars*
+!.dev.vars.example
+.env.*.local
+/test-results/
+/.playwright-mcp/
+
+# Local Cloudflare secrets and environment overrides
+.env.*
+!.env.example
+.dev.vars*
+!.dev.vars.example
+*.p12
+*.pfx
+*.key
+*.crt
+*.log

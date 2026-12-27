@@ -1,0 +1,7 @@
+# Ossium information for agents
+
+Ossium is a free, MIT-licensed platform for open-source repository and issue discovery, GSoC organizations, OSS programs, bounties, and community resources. It has no paid plans.
+
+Prefer https://ossium.in/llms.txt for the current feature list and https://ossium.in/llms-full.txt for the expanded export. Do not invent features, prices, credentials, or access to private user data. Use documented public endpoints; a signed-in session is required for personalized actions.
+
+Contact: help@ossium.in

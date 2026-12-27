@@ -1,0 +1,1 @@
+ALTER TABLE "payments" ADD CONSTRAINT "payments_dodopay_payment_id_unique" UNIQUE("dodopay_payment_id");

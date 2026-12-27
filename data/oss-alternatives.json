@@ -1,0 +1,4876 @@
+[
+  {
+    "proprietaryName": "Auth0",
+    "proprietaryUrl": "https://auth0.com/",
+    "category": "Auth & SSO",
+    "alternatives": [
+      {
+        "name": "BoxyHQ",
+        "description": "Enterprise Readiness made simple",
+        "githubRepo": "boxyhq/jackson",
+        "websiteUrl": "https://boxyhq.com",
+        "stars": "boxyhq/jackson",
+        "iconPath": "/icons/oss-alt/boxyhq.png"
+      },
+      {
+        "name": "Cerbos",
+        "description": "Granular access control",
+        "githubRepo": "cerbos/cerbos",
+        "websiteUrl": "https://cerbos.dev/",
+        "stars": "cerbos/cerbos",
+        "iconPath": "/icons/oss-alt/cerbos.png"
+      },
+      {
+        "name": "FusionAuth",
+        "description": "User authentication and session management framework",
+        "githubRepo": "FusionAuth/fusionauth-containers",
+        "websiteUrl": "https://fusionauth.io/",
+        "stars": "FusionAuth/fusionauth-containers",
+        "iconPath": "/icons/oss-alt/fusionauth.png"
+      },
+      {
+        "name": "Hanko",
+        "description": "Passkey-first authentication framework",
+        "githubRepo": "teamhanko/hanko",
+        "websiteUrl": "https://www.hanko.io",
+        "stars": "teamhanko/hanko",
+        "iconPath": "/icons/oss-alt/hanko.png"
+      },
+      {
+        "name": "Keycloak",
+        "description": "User authentication and session management framework",
+        "githubRepo": "keycloak/keycloak",
+        "websiteUrl": "https://www.cloud-iam.com/",
+        "stars": "keycloak/keycloak",
+        "iconPath": "/icons/oss-alt/keycloak.png"
+      },
+      {
+        "name": "OPAL (Permit.io)",
+        "description": "Authorization administration framework (Open Policy)",
+        "githubRepo": "permitio/opal",
+        "websiteUrl": "https://www.opal.ac/",
+        "stars": "permitio/opal",
+        "iconPath": "/icons/oss-alt/opal-permit-io.png"
+      },
+      {
+        "name": "Ory",
+        "description": "Identity platform",
+        "githubRepo": "ory/kratos",
+        "websiteUrl": "https://www.ory.sh/",
+        "stars": "ory/kratos",
+        "iconPath": "/icons/oss-alt/ory.png"
+      },
+      {
+        "name": "Oso",
+        "description": "Authorization building framework",
+        "githubRepo": "osohq/oso",
+        "websiteUrl": "https://www.osohq.com/",
+        "stars": "osohq/oso",
+        "iconPath": "/icons/oss-alt/oso.png"
+      },
+      {
+        "name": "Supertokens",
+        "description": "User authentication and session management framework",
+        "githubRepo": "supertokens/supertokens-core",
+        "websiteUrl": "https://supertokens.io/",
+        "stars": "supertokens/supertokens-core",
+        "iconPath": "/icons/oss-alt/supertokens.png"
+      },
+      {
+        "name": "Warrant",
+        "description": "Authorization and access control as a service",
+        "githubRepo": "warrant-dev/warrant",
+        "websiteUrl": "https://warrant.dev/",
+        "stars": "warrant-dev/warrant",
+        "iconPath": "/icons/oss-alt/warrant.png"
+      },
+      {
+        "name": "Zitadel",
+        "description": "User authentication and session management framework",
+        "githubRepo": "zitadel/zitadel",
+        "websiteUrl": "https://zitadel.com/",
+        "stars": "zitadel/zitadel",
+        "iconPath": "/icons/oss-alt/zitadel.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Google Analytics",
+    "proprietaryUrl": "https://analytics.google.com/analytics/web/",
+    "category": "Product Analytics",
+    "alternatives": [
+      {
+        "name": "Objectiv",
+        "description": "Product analytics infrastructure",
+        "githubRepo": "objectiv/objectiv-analytics",
+        "websiteUrl": "https://objectiv.io/",
+        "stars": "objectiv/objectiv-analytics",
+        "iconPath": "/icons/oss-alt/objectiv.png"
+      },
+      {
+        "name": "Trench",
+        "description": "Open source analytics infrastructure",
+        "githubRepo": "FrigadeHQ/trench",
+        "websiteUrl": "https://trench.dev",
+        "stars": "FrigadeHQ/trench",
+        "iconPath": "/icons/oss-alt/trench.png"
+      },
+      {
+        "name": "GoatCounter",
+        "description": "Google Analytics alternative",
+        "githubRepo": "arp242/goatcounter",
+        "websiteUrl": "https://www.goatcounter.com/",
+        "stars": "arp242/goatcounter",
+        "iconPath": "/icons/oss-alt/goatcounter.png"
+      },
+      {
+        "name": "Matomo",
+        "description": "Google Analytics alternative",
+        "githubRepo": "matomo-org/matomo",
+        "websiteUrl": "https://matomo.org/",
+        "stars": "matomo-org/matomo",
+        "iconPath": "/icons/oss-alt/matomo.png"
+      },
+      {
+        "name": "Plausible",
+        "description": "Google Analytics alternative",
+        "githubRepo": "plausible/analytics",
+        "websiteUrl": "https://plausible.io/",
+        "stars": "plausible/analytics",
+        "iconPath": "/icons/oss-alt/plausible.png"
+      },
+      {
+        "name": "Swetrix",
+        "description": "Google Analytics alternative",
+        "githubRepo": "swetrix/swetrix-js",
+        "websiteUrl": "https://swetrix.com",
+        "stars": "swetrix/swetrix-js",
+        "iconPath": "/icons/oss-alt/swetrix.png"
+      },
+      {
+        "name": "Umami",
+        "description": "Google Analytics alternative",
+        "githubRepo": "mikecao/umami",
+        "websiteUrl": "https://umami.is",
+        "stars": "mikecao/umami",
+        "iconPath": "/icons/oss-alt/umami.png"
+      },
+      {
+        "name": "HitKeep",
+        "description": "Privacy-first web analytics with goals, funnels, ecommerce tracking, and team management in a single binary with embedded DuckDB (alternative to Google Analytics, Plausible, Umami)",
+        "githubRepo": "pascalebeier/hitkeep",
+        "websiteUrl": "https://hitkeep.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/hitkeep.png"
+      },
+      {
+        "name": "Rybbit",
+        "description": "Web and products analytics that is easy to setup and more intuitive (alternative to Google Analytics)",
+        "githubRepo": "rybbit-io/rybbit",
+        "websiteUrl": "https://rybbit.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/rybbit.png"
+      },
+      {
+        "name": "Vince",
+        "description": "Web analytics and dashboard (alternative to Google Analytics)",
+        "githubRepo": "vinceanalytics/vince",
+        "websiteUrl": "https://www.vinceanalytics.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/vince.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Notion",
+    "proprietaryUrl": "https://www.notion.so/",
+    "category": "Notetaking",
+    "alternatives": [
+      {
+        "name": "AppFlowy",
+        "description": "Open-source alternative to Notion",
+        "githubRepo": "AppFlowy-IO/appflowy",
+        "websiteUrl": "https://www.appflowy.io/",
+        "stars": "AppFlowy-IO/appflowy",
+        "iconPath": "/icons/oss-alt/appflowy.png"
+      },
+      {
+        "name": "Bangle.io",
+        "description": "A rich note note taking web app that works on top of your locally saved Markdown files",
+        "githubRepo": "bangle-io/bangle-io",
+        "websiteUrl": "https://bangle.io/",
+        "stars": "bangle-io/bangle-io",
+        "iconPath": "/icons/oss-alt/bangle-io.png"
+      },
+      {
+        "name": "Boost Note",
+        "description": "Collaborative workspace for developer teams",
+        "githubRepo": "BoostIO/BoostNote-App",
+        "websiteUrl": "https://boostnote.io/",
+        "stars": "BoostIO/BoostNote-App",
+        "iconPath": "/icons/oss-alt/boost-note.png"
+      },
+      {
+        "name": "Notabase",
+        "description": "Powerful and easy-to-use note-taking app for networked thinking",
+        "githubRepo": "churichard/notabase",
+        "websiteUrl": "https://notabase.io",
+        "stars": "churichard/notabase",
+        "iconPath": "/icons/oss-alt/notabase.png"
+      },
+      {
+        "name": "Outline",
+        "description": "Wiki and knowledge base",
+        "githubRepo": "outline/outline",
+        "websiteUrl": "https://www.getoutline.com/",
+        "stars": "outline/outline",
+        "iconPath": "/icons/oss-alt/outline.png"
+      },
+      {
+        "name": "Focalboard",
+        "description": "Alternative to Trello, Notion, and Asana",
+        "githubRepo": "mattermost/focalboard",
+        "websiteUrl": "https://www.focalboard.com/",
+        "stars": "mattermost/focalboard",
+        "iconPath": "/icons/oss-alt/focalboard.png"
+      },
+      {
+        "name": "Colanode",
+        "description": "Collaboration suite with real-time messaging, rich text pages, file management, and dynamic databases - built for offline work (alternative to Slack, Notion)",
+        "githubRepo": "colanode/colanode",
+        "websiteUrl": "https://colanode.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/colanode.png"
+      },
+      {
+        "name": "AFFiNE Community Edition",
+        "description": "Next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, customizable and ready to use (alternative to Notion and Miro)",
+        "githubRepo": "toeverything/AFFiNE",
+        "websiteUrl": "https://affine.pro/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/affine-community-edition.png"
+      },
+      {
+        "name": "Huly",
+        "description": "All-in-one project management platform (alternative to Linear, Jira, Slack, Notion, Motion)",
+        "githubRepo": "hcengineering/platform",
+        "websiteUrl": "https://huly.io",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/huly.png"
+      },
+      {
+        "name": "docmost Community Edition",
+        "description": "Collaborative wiki and documentation software (alternative to Confluence, Notion)",
+        "githubRepo": "docmost/docmost",
+        "websiteUrl": "https://docmost.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/docmost-community-edition.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Okta",
+    "proprietaryUrl": "https://okta.com/",
+    "category": "Auth & SSO",
+    "alternatives": [
+      {
+        "name": "Cerbos",
+        "description": "Granular access control",
+        "githubRepo": "cerbos/cerbos",
+        "websiteUrl": "https://cerbos.dev/",
+        "stars": "cerbos/cerbos",
+        "iconPath": "/icons/oss-alt/cerbos.png"
+      },
+      {
+        "name": "FusionAuth",
+        "description": "User authentication and session management framework",
+        "githubRepo": "FusionAuth/fusionauth-containers",
+        "websiteUrl": "https://fusionauth.io/",
+        "stars": "FusionAuth/fusionauth-containers",
+        "iconPath": "/icons/oss-alt/fusionauth.png"
+      },
+      {
+        "name": "Hanko",
+        "description": "Passkey-first authentication framework",
+        "githubRepo": "teamhanko/hanko",
+        "websiteUrl": "https://www.hanko.io",
+        "stars": "teamhanko/hanko",
+        "iconPath": "/icons/oss-alt/hanko.png"
+      },
+      {
+        "name": "Keycloak",
+        "description": "User authentication and session management framework",
+        "githubRepo": "keycloak/keycloak",
+        "websiteUrl": "https://www.cloud-iam.com/",
+        "stars": "keycloak/keycloak",
+        "iconPath": "/icons/oss-alt/keycloak.png"
+      },
+      {
+        "name": "OPAL (Permit.io)",
+        "description": "Authorization administration framework (Open Policy)",
+        "githubRepo": "permitio/opal",
+        "websiteUrl": "https://www.opal.ac/",
+        "stars": "permitio/opal",
+        "iconPath": "/icons/oss-alt/opal-permit-io.png"
+      },
+      {
+        "name": "Ory",
+        "description": "Identity platform",
+        "githubRepo": "ory/kratos",
+        "websiteUrl": "https://www.ory.sh/",
+        "stars": "ory/kratos",
+        "iconPath": "/icons/oss-alt/ory.png"
+      },
+      {
+        "name": "Oso",
+        "description": "Authorization building framework",
+        "githubRepo": "osohq/oso",
+        "websiteUrl": "https://www.osohq.com/",
+        "stars": "osohq/oso",
+        "iconPath": "/icons/oss-alt/oso.png"
+      },
+      {
+        "name": "Supertokens",
+        "description": "User authentication and session management framework",
+        "githubRepo": "supertokens/supertokens-core",
+        "websiteUrl": "https://supertokens.io/",
+        "stars": "supertokens/supertokens-core",
+        "iconPath": "/icons/oss-alt/supertokens.png"
+      },
+      {
+        "name": "Warrant",
+        "description": "Authorization and access control as a service",
+        "githubRepo": "warrant-dev/warrant",
+        "websiteUrl": "https://warrant.dev/",
+        "stars": "warrant-dev/warrant",
+        "iconPath": "/icons/oss-alt/warrant.png"
+      },
+      {
+        "name": "Zitadel",
+        "description": "User authentication and session management framework",
+        "githubRepo": "zitadel/zitadel",
+        "websiteUrl": "https://zitadel.com/",
+        "stars": "zitadel/zitadel",
+        "iconPath": "/icons/oss-alt/zitadel.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Contentful",
+    "proprietaryUrl": "https://www.contentful.com/",
+    "category": "CMS",
+    "alternatives": [
+      {
+        "name": "Builder",
+        "description": "Drag and drop page builder and CMS",
+        "githubRepo": "builderio/builder",
+        "websiteUrl": "https://builder.io/",
+        "stars": "builderio/builder",
+        "iconPath": "/icons/oss-alt/builder.png"
+      },
+      {
+        "name": "Concrete",
+        "description": "CMS for teams",
+        "githubRepo": "concrete5/concrete5",
+        "websiteUrl": "https://www.concretecms.com/",
+        "stars": "concrete5/concrete5",
+        "iconPath": "/icons/oss-alt/concrete.png"
+      },
+      {
+        "name": "Decap CMS",
+        "description": "Git-based CMS for static site generators",
+        "githubRepo": "decaporg/decap-cms",
+        "websiteUrl": "https://www.decapcms.org/",
+        "stars": "decaporg/decap-cms",
+        "iconPath": "/icons/oss-alt/decap-cms.png"
+      },
+      {
+        "name": "Directus",
+        "description": "Data platform which wraps any database with an intuitive app",
+        "githubRepo": "directus/directus",
+        "websiteUrl": "https://directus.io/",
+        "stars": "directus/directus",
+        "iconPath": "/icons/oss-alt/directus.png"
+      },
+      {
+        "name": "Plasmic",
+        "description": "The headless page builder for singe-page frameworks",
+        "githubRepo": "plasmicapp/plasmic",
+        "websiteUrl": "https://plasmic.app/",
+        "stars": "plasmicapp/plasmic",
+        "iconPath": "/icons/oss-alt/plasmic.png"
+      },
+      {
+        "name": "Strapi",
+        "description": "Node.js Headless CMS to build customisable APIs",
+        "githubRepo": "strapi/strapi",
+        "websiteUrl": "https://strapi.io/",
+        "stars": "strapi/strapi",
+        "iconPath": "/icons/oss-alt/strapi.png"
+      },
+      {
+        "name": "Sulu",
+        "description": "Modern Symfony based CMS",
+        "githubRepo": "sulu/sulu",
+        "websiteUrl": "https://sulu.io/",
+        "stars": "sulu/sulu",
+        "iconPath": "/icons/oss-alt/sulu.png"
+      },
+      {
+        "name": "Tina",
+        "description": "Visual editor for React websites",
+        "githubRepo": "tinacms/tinacms",
+        "websiteUrl": "https://tina.io/",
+        "stars": "tinacms/tinacms",
+        "iconPath": "/icons/oss-alt/tina.png"
+      },
+      {
+        "name": "Webiny",
+        "description": "Enterprise serverless CMS",
+        "githubRepo": "webiny/webiny-js",
+        "websiteUrl": "https://www.webiny.com/",
+        "stars": "webiny/webiny-js",
+        "iconPath": "/icons/oss-alt/webiny.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Firebase",
+    "proprietaryUrl": "https://firebase.google.com/",
+    "category": "Backend as a service",
+    "alternatives": [
+      {
+        "name": "AceBase",
+        "description": "Backend server with REST APIs to manage core backend needs",
+        "githubRepo": "appy-one/acebase",
+        "websiteUrl": "https://acebase.io/",
+        "stars": "appy-one/acebase",
+        "iconPath": "/icons/oss-alt/acebase.png"
+      },
+      {
+        "name": "Amplication",
+        "description": "Backend server with REST and GraphQL APIs to manage core backend needs",
+        "githubRepo": "amplication/amplication",
+        "websiteUrl": "https://amplication.com/",
+        "stars": "amplication/amplication",
+        "iconPath": "/icons/oss-alt/amplication.png"
+      },
+      {
+        "name": "Appwrite",
+        "description": "Backend server with REST APIs to manage core backend needs",
+        "githubRepo": "appwrite/appwrite",
+        "websiteUrl": "https://appwrite.io/",
+        "stars": "appwrite/appwrite",
+        "iconPath": "/icons/oss-alt/appwrite.png"
+      },
+      {
+        "name": "CASE",
+        "description": "Lightweight Backend-as-a-Service with essential features",
+        "githubRepo": "casejs/case",
+        "websiteUrl": "https://case.app",
+        "stars": "casejs/case",
+        "iconPath": "/icons/oss-alt/case.png"
+      },
+      {
+        "name": "Encore",
+        "description": "Backend Development Engine for cloud-based apps, APIs, and distributed systems",
+        "githubRepo": "encoredev/encore",
+        "websiteUrl": "https://encore.dev/",
+        "stars": "encoredev/encore",
+        "iconPath": "/icons/oss-alt/encore.png"
+      },
+      {
+        "name": "Kuzzle",
+        "description": "Backend server with REST APIs to manage core backend needs",
+        "githubRepo": "kuzzleio/kuzzle",
+        "websiteUrl": "https://kuzzle.io/kuzzle-backend/",
+        "stars": "kuzzleio/kuzzle",
+        "iconPath": "/icons/oss-alt/kuzzle.png"
+      },
+      {
+        "name": "Nhost",
+        "description": "Backend server with GraphQL",
+        "githubRepo": "nhost/nhost",
+        "websiteUrl": "https://nhost.io/",
+        "stars": "nhost/nhost",
+        "iconPath": "/icons/oss-alt/nhost.png"
+      },
+      {
+        "name": "PocketBase",
+        "description": "Backend server with REST APIs to manage core backend needs",
+        "githubRepo": "pocketbase/pocketbase",
+        "websiteUrl": "https://pocketbase.io/",
+        "stars": "pocketbase/pocketbase",
+        "iconPath": "/icons/oss-alt/pocketbase.png"
+      },
+      {
+        "name": "Supabase",
+        "description": "Backend server with REST APIs to manage core backend needs",
+        "githubRepo": "supabase/supabase",
+        "websiteUrl": "https://supabase.io/",
+        "stars": "supabase/supabase",
+        "iconPath": "/icons/oss-alt/supabase.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Heroku",
+    "proprietaryUrl": "https://www.heroku.com/",
+    "category": "Platform as a service",
+    "alternatives": [
+      {
+        "name": "Coolify",
+        "description": "Self-hostable Heroku alternative",
+        "githubRepo": "coollabsio/coolify",
+        "websiteUrl": "https://coolify.io/",
+        "stars": "coollabsio/coolify",
+        "iconPath": "/icons/oss-alt/coolify.png"
+      },
+      {
+        "name": "Dokku",
+        "description": "An open source PAAS alternative to Heroku",
+        "githubRepo": "dokku/dokku",
+        "websiteUrl": "https://dokku.com/",
+        "stars": "dokku/dokku",
+        "iconPath": "/icons/oss-alt/dokku.png"
+      },
+      {
+        "name": "Otomi",
+        "description": "Self-hosted PaaS for Kubernetes",
+        "githubRepo": "redkubes/otomi-core",
+        "websiteUrl": "https://otomi.io",
+        "stars": "redkubes/otomi-core",
+        "iconPath": "/icons/oss-alt/otomi.png"
+      },
+      {
+        "name": "Porter",
+        "description": "Kubernetes powered PaaS that runs in your own cloud",
+        "githubRepo": "porter-dev/porter",
+        "websiteUrl": "https://porter.run/",
+        "stars": "porter-dev/porter",
+        "iconPath": "/icons/oss-alt/porter.png"
+      },
+      {
+        "name": "Pulumi",
+        "description": "Universal Infrastructure as Code",
+        "githubRepo": "pulumi/pulumi",
+        "websiteUrl": "https://www.pulumi.com/",
+        "stars": "pulumi/pulumi",
+        "iconPath": "/icons/oss-alt/pulumi.png"
+      },
+      {
+        "name": "Qovery",
+        "description": "Kubernetes powered PaaS that runs in your own cloud",
+        "githubRepo": "Qovery/engine",
+        "websiteUrl": "https://www.qovery.com/",
+        "stars": "Qovery/engine",
+        "iconPath": "/icons/oss-alt/qovery.png"
+      },
+      {
+        "name": "Space Cloud",
+        "description": "Serverless cloud deployment platform",
+        "githubRepo": "spacecloud-io/space-cloud",
+        "websiteUrl": "https://space-cloud.io/",
+        "stars": "spacecloud-io/space-cloud",
+        "iconPath": "/icons/oss-alt/space-cloud.png"
+      },
+      {
+        "name": "dyrector.io",
+        "description": "Simplify container delivery without vendor lock",
+        "githubRepo": "dyrector-io/dyrectorio",
+        "websiteUrl": "https://dyrector.io",
+        "stars": "dyrector-io/dyrectorio",
+        "iconPath": "/icons/oss-alt/dyrector-io.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "NewRelic",
+    "proprietaryUrl": "https://newrelic.com/",
+    "category": "Observability and monitoring",
+    "alternatives": [
+      {
+        "name": "Grafana",
+        "description": "Observability and data visualization platform",
+        "githubRepo": "grafana/grafana",
+        "websiteUrl": "https://grafana.com/",
+        "stars": "grafana/grafana",
+        "iconPath": "/icons/oss-alt/grafana.png"
+      },
+      {
+        "name": "Netdata",
+        "description": "Application monitoring and observability platform",
+        "githubRepo": "netdata/netdata",
+        "websiteUrl": "https://www.netdata.cloud",
+        "stars": "netdata/netdata",
+        "iconPath": "/icons/oss-alt/netdata.png"
+      },
+      {
+        "name": "OpenStatus",
+        "description": "Synthetic monitoring platform",
+        "githubRepo": "openstatusHQ/openstatus",
+        "websiteUrl": "https://openstatus.dev/",
+        "stars": "openstatusHQ/openstatus",
+        "iconPath": "/icons/oss-alt/openstatus.png"
+      },
+      {
+        "name": "Sentry",
+        "description": "Application monitoring with a focus on error reporting",
+        "githubRepo": "getsentry/sentry",
+        "websiteUrl": "https://sentry.io/",
+        "stars": "getsentry/sentry",
+        "iconPath": "/icons/oss-alt/sentry.png"
+      },
+      {
+        "name": "Signoz",
+        "description": "Application monitoring and observability platform",
+        "githubRepo": "signoz/signoz",
+        "websiteUrl": "https://signoz.io/",
+        "stars": "signoz/signoz",
+        "iconPath": "/icons/oss-alt/signoz.png"
+      },
+      {
+        "name": "Uptrace",
+        "description": "Application monitoring and observability platform",
+        "githubRepo": "uptrace/uptrace",
+        "websiteUrl": "https://uptrace.dev/",
+        "stars": "uptrace/uptrace",
+        "iconPath": "/icons/oss-alt/uptrace.png"
+      },
+      {
+        "name": "VictoriaMetrics",
+        "description": "Application monitoring and observability platform",
+        "githubRepo": "VictoriaMetrics/VictoriaMetrics",
+        "websiteUrl": "https://victoriametrics.com/",
+        "stars": "victoriametrics/victoriametrics",
+        "iconPath": "/icons/oss-alt/victoriametrics.png"
+      },
+      {
+        "name": "Castled",
+        "description": "Data synchronization framework focused on external apps",
+        "githubRepo": "castledio/castled",
+        "websiteUrl": "https://castled.io/",
+        "stars": "castledio/castled",
+        "iconPath": "/icons/oss-alt/castled.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "DataDog",
+    "proprietaryUrl": "https://www.datadoghq.com/",
+    "category": "Observability and monitoring",
+    "alternatives": [
+      {
+        "name": "Grafana",
+        "description": "Observability and data visualization platform",
+        "githubRepo": "grafana/grafana",
+        "websiteUrl": "https://grafana.com/",
+        "stars": "grafana/grafana",
+        "iconPath": "/icons/oss-alt/grafana.png"
+      },
+      {
+        "name": "Netdata",
+        "description": "Application monitoring and observability platform",
+        "githubRepo": "netdata/netdata",
+        "websiteUrl": "https://www.netdata.cloud",
+        "stars": "netdata/netdata",
+        "iconPath": "/icons/oss-alt/netdata.png"
+      },
+      {
+        "name": "OpenStatus",
+        "description": "Synthetic monitoring platform",
+        "githubRepo": "openstatusHQ/openstatus",
+        "websiteUrl": "https://openstatus.dev/",
+        "stars": "openstatusHQ/openstatus",
+        "iconPath": "/icons/oss-alt/openstatus.png"
+      },
+      {
+        "name": "Sentry",
+        "description": "Application monitoring with a focus on error reporting",
+        "githubRepo": "getsentry/sentry",
+        "websiteUrl": "https://sentry.io/",
+        "stars": "getsentry/sentry",
+        "iconPath": "/icons/oss-alt/sentry.png"
+      },
+      {
+        "name": "Signoz",
+        "description": "Application monitoring and observability platform",
+        "githubRepo": "signoz/signoz",
+        "websiteUrl": "https://signoz.io/",
+        "stars": "signoz/signoz",
+        "iconPath": "/icons/oss-alt/signoz.png"
+      },
+      {
+        "name": "Uptrace",
+        "description": "Application monitoring and observability platform",
+        "githubRepo": "uptrace/uptrace",
+        "websiteUrl": "https://uptrace.dev/",
+        "stars": "uptrace/uptrace",
+        "iconPath": "/icons/oss-alt/uptrace.png"
+      },
+      {
+        "name": "VictoriaMetrics",
+        "description": "Application monitoring and observability platform",
+        "githubRepo": "VictoriaMetrics/VictoriaMetrics",
+        "websiteUrl": "https://victoriametrics.com/",
+        "stars": "victoriametrics/victoriametrics",
+        "iconPath": "/icons/oss-alt/victoriametrics.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Fivetran",
+    "proprietaryUrl": "https://fivetran.com/",
+    "category": "ELT / ETL",
+    "alternatives": [
+      {
+        "name": "Airbyte",
+        "description": "Data integration platform",
+        "githubRepo": "airbytehq/airbyte",
+        "websiteUrl": "https://airbyte.io/",
+        "stars": "airbytehq/airbyte",
+        "iconPath": "/icons/oss-alt/airbyte.png"
+      },
+      {
+        "name": "Benthos",
+        "description": "Data streaming processor with yaml-driven pipeline configuration",
+        "githubRepo": "benthosdev/benthos",
+        "websiteUrl": "https://benthos.dev/",
+        "stars": "benthosdev/benthos",
+        "iconPath": "/icons/oss-alt/benthos.png"
+      },
+      {
+        "name": "Dagster",
+        "description": "Orchestration platform for data assets",
+        "githubRepo": "dagster-io/dagster",
+        "websiteUrl": "https://dagster.io/",
+        "stars": "dagster-io/dagster",
+        "iconPath": "/icons/oss-alt/dagster.png"
+      },
+      {
+        "name": "Kestra",
+        "description": "orchestration and scheduling platform",
+        "githubRepo": "kestra-io/kestra",
+        "websiteUrl": "https://kestra.io/",
+        "stars": "kestra-io/kestra",
+        "iconPath": "/icons/oss-alt/kestra.png"
+      },
+      {
+        "name": "Orchest",
+        "description": "No-code data pipelines builder",
+        "githubRepo": "orchest/orchest",
+        "websiteUrl": "https://www.orchest.io/",
+        "stars": "orchest/orchest",
+        "iconPath": "/icons/oss-alt/orchest.png"
+      },
+      {
+        "name": "Prefect",
+        "description": "Data orchestration platform for a modern data stack",
+        "githubRepo": "prefecthq/prefect",
+        "websiteUrl": "https://www.prefect.io/",
+        "stars": "prefecthq/prefect",
+        "iconPath": "/icons/oss-alt/prefect.png"
+      },
+      {
+        "name": "Selefra",
+        "description": "An open-source policy-as-code software that provides analytics for multi-cloud and SaaS.",
+        "githubRepo": "selefra/selefra",
+        "websiteUrl": "https://www.selefra.io/",
+        "stars": "selefra/selefra",
+        "iconPath": "/icons/oss-alt/selefra.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Retool",
+    "proprietaryUrl": "https://retool.com/",
+    "category": "Internal Tools",
+    "alternatives": [
+      {
+        "name": "AppSmith",
+        "description": "Low-code platform for internal tools",
+        "githubRepo": "appsmithorg/appsmith",
+        "websiteUrl": "https://www.appsmith.com/",
+        "stars": "appsmithorg/appsmith",
+        "iconPath": "/icons/oss-alt/appsmith.png"
+      },
+      {
+        "name": "Budibase",
+        "description": "Low-code platform for internal tools",
+        "githubRepo": "Budibase/budibase",
+        "websiteUrl": "https://budibase.com/",
+        "stars": "Budibase/budibase",
+        "iconPath": "/icons/oss-alt/budibase.png"
+      },
+      {
+        "name": "ILLA Cloud",
+        "description": "Low-code platform for developers to build internal tools in minutes.",
+        "githubRepo": "illacloud/illa-builder",
+        "websiteUrl": "https://www.illacloud.com/",
+        "stars": "illacloud/illa-builder",
+        "iconPath": "/icons/oss-alt/illa-cloud.png"
+      },
+      {
+        "name": "Lowdefy",
+        "description": "YAML-based low-code platform for internal tools",
+        "githubRepo": "lowdefy/lowdefy",
+        "websiteUrl": "https://lowdefy.com/",
+        "stars": "lowdefy/lowdefy",
+        "iconPath": "/icons/oss-alt/lowdefy.png"
+      },
+      {
+        "name": "Tooljet",
+        "description": "Low-code framework for internal tools",
+        "githubRepo": "tooljet/tooljet",
+        "websiteUrl": "https://tooljet.io/",
+        "stars": "tooljet/tooljet",
+        "iconPath": "/icons/oss-alt/tooljet.png"
+      },
+      {
+        "name": "Windmill",
+        "description": "Company-wide apps and automations from minimal python or typescript scripts",
+        "githubRepo": "windmill-labs/windmill",
+        "websiteUrl": "https://windmill.dev/",
+        "stars": "windmill-labs/windmill",
+        "iconPath": "/icons/oss-alt/windmill.png"
+      },
+      {
+        "name": "ToolJet",
+        "description": "Low-code framework to build & deploy internal tools with minimal engineering effort (alternative to Retool and Mendix)",
+        "githubRepo": "ToolJet/ToolJet",
+        "websiteUrl": "https://tooljet.io/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/tooljet.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Zendesk",
+    "proprietaryUrl": "https://www.zendesk.com/",
+    "category": "Customer Engagement",
+    "alternatives": [
+      {
+        "name": "Chaskiq",
+        "description": "Live chat widget",
+        "githubRepo": "chaskiq/chaskiq",
+        "websiteUrl": "https://chaskiq.io/",
+        "stars": "chaskiq/chaskiq",
+        "iconPath": "/icons/oss-alt/chaskiq.png"
+      },
+      {
+        "name": "Chatwoot",
+        "description": "Live chat widget",
+        "githubRepo": "chatwoot/chatwoot",
+        "websiteUrl": "https://www.chatwoot.com/",
+        "stars": "chatwoot/chatwoot",
+        "iconPath": "/icons/oss-alt/chatwoot.png"
+      },
+      {
+        "name": "Papercups",
+        "description": "Live chat widget",
+        "githubRepo": "papercups-io/papercups",
+        "websiteUrl": "https://papercups.io/",
+        "stars": "papercups-io/papercups",
+        "iconPath": "/icons/oss-alt/papercups.png"
+      },
+      {
+        "name": "Peppermint",
+        "description": "Ticket Management & Helpdesk system",
+        "githubRepo": "Peppermint-Lab/peppermint",
+        "websiteUrl": "https://peppermint.sh",
+        "stars": "Peppermint-Lab/peppermint",
+        "iconPath": "/icons/oss-alt/peppermint.png"
+      },
+      {
+        "name": "UVDesk",
+        "description": "Ticket Management & Helpdesk system",
+        "githubRepo": "uvdesk/community-skeleton",
+        "websiteUrl": "https://www.uvdesk.com/en/",
+        "stars": "uvdesk/community-skeleton",
+        "iconPath": "/icons/oss-alt/uvdesk.png"
+      },
+      {
+        "name": "Tiledesk",
+        "description": "All-in-one customer engagement platform from lead-gen to post-sales, from WhatsApp to your website. With omni-channel live agents and AI-powered chatbots (alternative to Intercom, Zendesk, Tawk.to and Tidio)",
+        "githubRepo": "Tiledesk/tiledesk",
+        "websiteUrl": "https://tiledesk.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/tiledesk.png"
+      },
+      {
+        "name": "FreeScout",
+        "description": "Email-based customer support application, help desk and shared mailbox (alternative to Zendesk and Help Scout)",
+        "githubRepo": "freescout-help-desk/freescout",
+        "websiteUrl": "https://freescout.net/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/freescout.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Algolia",
+    "proprietaryUrl": "https://www.algolia.com/",
+    "category": "Enterprise Search",
+    "alternatives": [
+      {
+        "name": "AppBase",
+        "description": "Search UI components for React and Vue",
+        "githubRepo": "appbaseio/reactivesearch",
+        "websiteUrl": "https://www.appbase.io/",
+        "stars": "appbaseio/reactivesearch",
+        "iconPath": "/icons/oss-alt/appbase.png"
+      },
+      {
+        "name": "Jina.ai",
+        "description": "Neural search framework for 𝙖𝙣𝙮 kind of data (including images)",
+        "githubRepo": "jina-ai/jina",
+        "websiteUrl": "https://jina.ai/",
+        "stars": "jina-ai/jina",
+        "iconPath": "/icons/oss-alt/jina-ai.png"
+      },
+      {
+        "name": "Meilisearch",
+        "description": "Typo tolerant search engine",
+        "githubRepo": "meilisearch/meilisearch",
+        "websiteUrl": "https://www.meilisearch.com/",
+        "stars": "meilisearch/MeiliSearch",
+        "iconPath": "/icons/oss-alt/meilisearch.png"
+      },
+      {
+        "name": "Qdrant",
+        "description": "Vector similarity search engine with extended filtering support",
+        "githubRepo": "qdrant/qdrant",
+        "websiteUrl": "https://qdrant.tech/",
+        "stars": "qdrant/qdrant",
+        "iconPath": "/icons/oss-alt/qdrant.png"
+      },
+      {
+        "name": "SeMI",
+        "description": "Real-time vector search engine",
+        "githubRepo": "semi-technologies/weaviate",
+        "websiteUrl": "https://www.semi.technology/",
+        "stars": "semi-technologies/weaviate",
+        "iconPath": "/icons/oss-alt/semi.png"
+      },
+      {
+        "name": "TypeSense",
+        "description": "Typo tolerant fuzzy search engine",
+        "githubRepo": "typesense/typesense",
+        "websiteUrl": "https://typesense.org/",
+        "stars": "typesense/typesense",
+        "iconPath": "/icons/oss-alt/typesense.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Ecwid",
+    "proprietaryUrl": "https://www.ecwid.com/",
+    "category": "E-commerce",
+    "alternatives": [
+      {
+        "name": "Bagisto",
+        "description": "Headless e-commerce platform",
+        "githubRepo": "bagisto/bagisto",
+        "websiteUrl": "https://bagisto.com/en/",
+        "stars": "bagisto/bagisto",
+        "iconPath": "/icons/oss-alt/bagisto.png"
+      },
+      {
+        "name": "Medusa",
+        "description": "Headless e-commerce platform",
+        "githubRepo": "medusajs/medusa",
+        "websiteUrl": "https://www.medusajs.com/",
+        "stars": "medusajs/medusa",
+        "iconPath": "/icons/oss-alt/medusa.png"
+      },
+      {
+        "name": "Saleor",
+        "description": "Headless e-commerce platform",
+        "githubRepo": "saleor/saleor",
+        "websiteUrl": "https://saleor.io/",
+        "stars": "saleor/saleor",
+        "iconPath": "/icons/oss-alt/saleor.png"
+      },
+      {
+        "name": "Shuup",
+        "description": "Headless e-commerce platform",
+        "githubRepo": "shuup/shuup",
+        "websiteUrl": "https://shuup.com",
+        "stars": "shuup/shuup",
+        "iconPath": "/icons/oss-alt/shuup.png"
+      },
+      {
+        "name": "Sylius",
+        "description": "Headless e-commerce platform",
+        "githubRepo": "sylius/sylius",
+        "websiteUrl": "https://sylius.com/",
+        "stars": "sylius/sylius",
+        "iconPath": "/icons/oss-alt/sylius.png"
+      },
+      {
+        "name": "Vendure",
+        "description": "Headless e-commerce platform",
+        "githubRepo": "vendure-ecommerce/vendure",
+        "websiteUrl": "https://www.vendure.io/",
+        "stars": "vendure-ecommerce/vendure",
+        "iconPath": "/icons/oss-alt/vendure.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "LaunchDarkly",
+    "proprietaryUrl": "https://launchdarkly.com/",
+    "category": "Feature flag and toggle management",
+    "alternatives": [
+      {
+        "name": "FlagSmith",
+        "description": "Feature Flag & Remote Config Service",
+        "githubRepo": "Flagsmith/flagsmith",
+        "websiteUrl": "https://flagsmith.com/",
+        "stars": "Flagsmith/flagsmith",
+        "iconPath": "/icons/oss-alt/flagsmith.png"
+      },
+      {
+        "name": "GrowthBook",
+        "description": "Feature flags and A/B testing",
+        "githubRepo": "growthbook/growthbook",
+        "websiteUrl": "https://www.growthbook.io/",
+        "stars": "growthbook/growthbook",
+        "iconPath": "/icons/oss-alt/growthbook.png"
+      },
+      {
+        "name": "Unleash",
+        "description": "Feature flags platform",
+        "githubRepo": "Unleash/unleash",
+        "websiteUrl": "https://www.getunleash.io/",
+        "stars": "Unleash/unleash",
+        "iconPath": "/icons/oss-alt/unleash.png"
+      },
+      {
+        "name": "Flagsmith",
+        "description": "Dashboard, API and SDKs for adding Feature Flags to your applications (alternative to LaunchDarkly)",
+        "githubRepo": "flagsmith/flagsmith",
+        "websiteUrl": "https://flagsmith.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/flagsmith.png"
+      },
+      {
+        "name": "Flipt",
+        "description": "Feature flag solution with support for multiple data backends (alternative to LaunchDarkly)",
+        "githubRepo": "flipt-io/flipt",
+        "websiteUrl": "https://flipt.io",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/flipt.png"
+      },
+      {
+        "name": "GO Feature Flag",
+        "description": "Simple, complete, and lightweight feature flag solution (alternative to LaunchDarkly)",
+        "githubRepo": "thomaspoignant/go-feature-flag",
+        "websiteUrl": "https://gofeatureflag.org",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/go-feature-flag.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Shopify",
+    "proprietaryUrl": "https://www.shopify.com/",
+    "category": "E-commerce",
+    "alternatives": [
+      {
+        "name": "Bagisto",
+        "description": "Headless e-commerce platform",
+        "githubRepo": "bagisto/bagisto",
+        "websiteUrl": "https://bagisto.com/en/",
+        "stars": "bagisto/bagisto",
+        "iconPath": "/icons/oss-alt/bagisto.png"
+      },
+      {
+        "name": "Medusa",
+        "description": "Headless e-commerce platform",
+        "githubRepo": "medusajs/medusa",
+        "websiteUrl": "https://www.medusajs.com/",
+        "stars": "medusajs/medusa",
+        "iconPath": "/icons/oss-alt/medusa.png"
+      },
+      {
+        "name": "Saleor",
+        "description": "Headless e-commerce platform",
+        "githubRepo": "saleor/saleor",
+        "websiteUrl": "https://saleor.io/",
+        "stars": "saleor/saleor",
+        "iconPath": "/icons/oss-alt/saleor.png"
+      },
+      {
+        "name": "Shuup",
+        "description": "Headless e-commerce platform",
+        "githubRepo": "shuup/shuup",
+        "websiteUrl": "https://shuup.com",
+        "stars": "shuup/shuup",
+        "iconPath": "/icons/oss-alt/shuup.png"
+      },
+      {
+        "name": "Sylius",
+        "description": "Headless e-commerce platform",
+        "githubRepo": "sylius/sylius",
+        "websiteUrl": "https://sylius.com/",
+        "stars": "sylius/sylius",
+        "iconPath": "/icons/oss-alt/sylius.png"
+      },
+      {
+        "name": "Vendure",
+        "description": "Headless e-commerce platform",
+        "githubRepo": "vendure-ecommerce/vendure",
+        "websiteUrl": "https://www.vendure.io/",
+        "stars": "vendure-ecommerce/vendure",
+        "iconPath": "/icons/oss-alt/vendure.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Slack",
+    "proprietaryUrl": "https://slack.com/",
+    "category": "Messaging",
+    "alternatives": [
+      {
+        "name": "Element",
+        "description": "Enterprise communication platform",
+        "githubRepo": "vector-im/element-web",
+        "websiteUrl": "https://element.io/",
+        "stars": "vector-im/element-web",
+        "iconPath": "/icons/oss-alt/element.png"
+      },
+      {
+        "name": "Mattermost",
+        "description": "Enterprise communication platform for developers",
+        "githubRepo": "mattermost/mattermost-server",
+        "websiteUrl": "https://mattermost.com/",
+        "stars": "mattermost/mattermost-server",
+        "iconPath": "/icons/oss-alt/mattermost.png"
+      },
+      {
+        "name": "Rocket.chat",
+        "description": "Enterprise communication platform",
+        "githubRepo": "RocketChat/Rocket.Chat",
+        "websiteUrl": "https://rocket.chat/",
+        "stars": "RocketChat/Rocket.Chat",
+        "iconPath": "/icons/oss-alt/rocket-chat.png"
+      },
+      {
+        "name": "Zulip",
+        "description": "Team chat",
+        "githubRepo": "zulip/zulip",
+        "websiteUrl": "https://zulip.com/",
+        "stars": "zulip/zulip",
+        "iconPath": "/icons/oss-alt/zulip.png"
+      },
+      {
+        "name": "Colanode",
+        "description": "Collaboration suite with real-time messaging, rich text pages, file management, and dynamic databases - built for offline work (alternative to Slack, Notion)",
+        "githubRepo": "colanode/colanode",
+        "websiteUrl": "https://colanode.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/colanode.png"
+      },
+      {
+        "name": "Huly",
+        "description": "All-in-one project management platform (alternative to Linear, Jira, Slack, Notion, Motion)",
+        "githubRepo": "hcengineering/platform",
+        "websiteUrl": "https://huly.io",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/huly.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Trello",
+    "proprietaryUrl": "https://trello.com/",
+    "category": "Project Management",
+    "alternatives": [
+      {
+        "name": "Focalboard",
+        "description": "Alternative to Trello, Notion, and Asana",
+        "githubRepo": "mattermost/focalboard",
+        "websiteUrl": "https://www.focalboard.com/",
+        "stars": "mattermost/focalboard",
+        "iconPath": "/icons/oss-alt/focalboard.png"
+      },
+      {
+        "name": "OpenProject",
+        "description": "Project management software",
+        "githubRepo": "opf/openproject",
+        "websiteUrl": "https://www.openproject.org/",
+        "stars": "opf/openproject",
+        "iconPath": "/icons/oss-alt/openproject.png"
+      },
+      {
+        "name": "Plane",
+        "description": "Alternative to Linear, JIRA, Trello and Height",
+        "githubRepo": "makeplane/plane",
+        "websiteUrl": "https://plane.so/",
+        "stars": "makeplane/plane",
+        "iconPath": "/icons/oss-alt/plane.png"
+      },
+      {
+        "name": "Taiga",
+        "description": "Project management software",
+        "githubRepo": "kaleidos-ventures/taiga-docker",
+        "websiteUrl": "https://www.taiga.io/",
+        "stars": "kaleidos-ventures/taiga-docker",
+        "iconPath": "/icons/oss-alt/taiga.png"
+      },
+      {
+        "name": "Vikunja",
+        "description": "The to-do app to organize your next project.",
+        "githubRepo": "go-vikunja/api",
+        "websiteUrl": "https://vikunja.io/",
+        "stars": "go-vikunja/api",
+        "iconPath": "/icons/oss-alt/vikunja.png"
+      },
+      {
+        "name": "Kan",
+        "description": "Flexible kanban app that helps you organise work, track progress, and deliver results (alternative to Trello)",
+        "githubRepo": "kanbn/kan",
+        "websiteUrl": "https://kan.bn/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/kan.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Zapier",
+    "proprietaryUrl": "https://zapier.com/",
+    "category": "Customer Data Platform",
+    "alternatives": [
+      {
+        "name": "Tracardi",
+        "description": "Customer Data Platform with Consumer Journey automation engine",
+        "githubRepo": "tracardi/tracardi",
+        "websiteUrl": "http://www.tracardi.com/",
+        "stars": "tracardi/tracardi",
+        "iconPath": "/icons/oss-alt/tracardi.png"
+      },
+      {
+        "name": "Activepieces",
+        "description": "No-code business automation tool",
+        "githubRepo": "activepieces/activepieces",
+        "websiteUrl": "https://www.activepieces.com",
+        "stars": "activepieces/activepieces",
+        "iconPath": "/icons/oss-alt/activepieces.png"
+      },
+      {
+        "name": "N8N",
+        "description": "Node-based workflow automation tool for developers",
+        "githubRepo": "n8n-io/n8n",
+        "websiteUrl": "https://n8n.io/",
+        "stars": "n8n-io/n8n",
+        "iconPath": "/icons/oss-alt/n8n.png"
+      },
+      {
+        "name": "Pipedream",
+        "description": "Workflow automation and API integration platform",
+        "githubRepo": "PipedreamHQ/pipedream",
+        "websiteUrl": "https://pipedream.com/",
+        "stars": "PipedreamHQ/pipedream",
+        "iconPath": "/icons/oss-alt/pipedream.png"
+      },
+      {
+        "name": "Temporal",
+        "description": "Workflows as code platform",
+        "githubRepo": "temporalio/temporal",
+        "websiteUrl": "https://temporal.io/",
+        "stars": "temporalio/temporal",
+        "iconPath": "/icons/oss-alt/temporal.png"
+      },
+      {
+        "name": "Automatisch",
+        "description": "Business automation tool that lets you connect different services like Twitter, Slack, and more to automate your business processes (alternative to Zapier)",
+        "githubRepo": "automatisch/automatisch",
+        "websiteUrl": "https://automatisch.io",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/automatisch.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "AirTable",
+    "proprietaryUrl": "https://www.airtable.com/",
+    "category": "No-code database",
+    "alternatives": [
+      {
+        "name": "Baserow",
+        "description": "No-code database and Airtable alternative",
+        "githubRepo": null,
+        "websiteUrl": "https://baserow.io/",
+        "stars": null,
+        "iconPath": null
+      },
+      {
+        "name": "NocoDB",
+        "description": "No-code database and Airtable alternative",
+        "githubRepo": "nocodb/nocodb",
+        "websiteUrl": "https://www.nocodb.com/",
+        "stars": "nocodb/nocodb",
+        "iconPath": "/icons/oss-alt/nocodb.png"
+      },
+      {
+        "name": "Rowy",
+        "description": "Extendable Airtable-like spreadsheet UI for databases",
+        "githubRepo": "rowyio/rowy",
+        "websiteUrl": "https://www.rowy.io/",
+        "stars": "rowyio/rowy",
+        "iconPath": "/icons/oss-alt/rowy.png"
+      },
+      {
+        "name": "Totum",
+        "description": "Business database for non-programmers",
+        "githubRepo": "totumonline/totum-mit",
+        "websiteUrl": "https://totum.online/",
+        "stars": "totumonline/totum-mit",
+        "iconPath": "/icons/oss-alt/totum.png"
+      },
+      {
+        "name": "Grist",
+        "description": "Next-generation spreadsheet with relational structure, formula-based access control, and a portable, self-contained format (alternative to Airtable)",
+        "githubRepo": "gristlabs/grist-core",
+        "websiteUrl": "https://getgrist.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/grist.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Kdb+",
+    "proprietaryUrl": "https://kx.com/developers/",
+    "category": "Timeseries database",
+    "alternatives": [
+      {
+        "name": "CrateDB",
+        "description": "Distributed SQL database for real-time analytics of time series data",
+        "githubRepo": null,
+        "websiteUrl": "https://crate.io/",
+        "stars": "crate/crate",
+        "iconPath": null
+      },
+      {
+        "name": "InfluxDB",
+        "description": "Database designed to process time series data",
+        "githubRepo": "influxdata/influxdb",
+        "websiteUrl": "https://www.influxdata.com/",
+        "stars": "influxdata/influxdb",
+        "iconPath": "/icons/oss-alt/influxdb.png"
+      },
+      {
+        "name": "QuestDB",
+        "description": "Database designed to process time series data",
+        "githubRepo": "questdb/questdb",
+        "websiteUrl": "https://questdb.io/",
+        "stars": "questdb/questdb",
+        "iconPath": "/icons/oss-alt/questdb.png"
+      },
+      {
+        "name": "TDengine",
+        "description": "Database designed to process time series data",
+        "githubRepo": "taosdata/TDengine",
+        "websiteUrl": "https://tdengine.com/?en",
+        "stars": "taosdata/TDengine",
+        "iconPath": "/icons/oss-alt/tdengine.png"
+      },
+      {
+        "name": "TimescaleDB",
+        "description": "Database designed to process time series data",
+        "githubRepo": "timescale/timescaledb",
+        "websiteUrl": "https://www.timescale.com/",
+        "stars": "timescale/timescaledb",
+        "iconPath": "/icons/oss-alt/timescaledb.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Looker",
+    "proprietaryUrl": "https://looker.com/",
+    "category": "Metrics store",
+    "alternatives": [
+      {
+        "name": "Cube.js",
+        "description": "Headless business intelligence suite",
+        "githubRepo": "cube-js/cube.js",
+        "websiteUrl": "https://cube.dev/",
+        "stars": "cube-js/cube.js",
+        "iconPath": "/icons/oss-alt/cube-js.png"
+      },
+      {
+        "name": "Evidence",
+        "description": "Lightweight BI using SQL and markdown",
+        "githubRepo": "evidence-dev/evidence",
+        "websiteUrl": "https://evidence.dev/",
+        "stars": "evidence-dev/evidence",
+        "iconPath": "/icons/oss-alt/evidence.png"
+      },
+      {
+        "name": "LightDash",
+        "description": "Low-code metrics layer, alternative to Looker",
+        "githubRepo": "lightdash/lightdash",
+        "websiteUrl": "https://www.lightdash.com/",
+        "stars": "lightdash/lightdash",
+        "iconPath": "/icons/oss-alt/lightdash.png"
+      },
+      {
+        "name": "MLCraft",
+        "description": "Low-code metrics layer, alternative to Looker",
+        "githubRepo": "mlcraft-io/mlcraft",
+        "websiteUrl": "http://mlcraft.io/",
+        "stars": "mlcraft-io/mlcraft",
+        "iconPath": "/icons/oss-alt/mlcraft.png"
+      },
+      {
+        "name": "MetriQL",
+        "description": "Headless business intelligence suite",
+        "githubRepo": "metriql/metriql",
+        "websiteUrl": "https://metriql.com/",
+        "stars": "metriql/metriql",
+        "iconPath": "/icons/oss-alt/metriql.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Roam Research",
+    "proprietaryUrl": "https://roamresearch.com/",
+    "category": "Notetaking",
+    "alternatives": [
+      {
+        "name": "Athens Research",
+        "description": "Knowledge graph for research and notetaking",
+        "githubRepo": "athensresearch/athens",
+        "websiteUrl": "https://www.athensresearch.org/",
+        "stars": "athensresearch/athens",
+        "iconPath": "/icons/oss-alt/athens-research.png"
+      },
+      {
+        "name": "Dendron",
+        "description": "Knowledge base plugin for VS Code",
+        "githubRepo": "dendronhq/dendron",
+        "websiteUrl": "https://www.dendron.so/",
+        "stars": "dendronhq/dendron",
+        "iconPath": "/icons/oss-alt/dendron.png"
+      },
+      {
+        "name": "Joplin",
+        "description": "Secure, Cross-platform, Open-Source  Markdown Note Taking App",
+        "githubRepo": "laurent22/joplin",
+        "websiteUrl": "https://joplinapp.org/",
+        "stars": "laurent22/joplin",
+        "iconPath": "/icons/oss-alt/joplin.png"
+      },
+      {
+        "name": "Logseq",
+        "description": "Knowledge base manager",
+        "githubRepo": "logseq/logseq",
+        "websiteUrl": "https://logseq.com/",
+        "stars": "logseq/logseq",
+        "iconPath": "/icons/oss-alt/logseq.png"
+      },
+      {
+        "name": "Notabase",
+        "description": "Powerful and easy-to-use note-taking app for networked thinking",
+        "githubRepo": "churichard/notabase",
+        "websiteUrl": "https://notabase.io",
+        "stars": "churichard/notabase",
+        "iconPath": "/icons/oss-alt/notabase.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Amazon Neptune",
+    "proprietaryUrl": "https://aws.amazon.com/neptune/",
+    "category": "Graph database",
+    "alternatives": [
+      {
+        "name": "ArangoDB",
+        "description": "Graph database and document store",
+        "githubRepo": "arangodb/arangodb",
+        "websiteUrl": "https://www.arangodb.com/",
+        "stars": "arangodb/arangodb",
+        "iconPath": "/icons/oss-alt/arangodb.png"
+      },
+      {
+        "name": "Memgraph",
+        "description": "In-memory graph database",
+        "githubRepo": "memgraph/memgraph",
+        "websiteUrl": "https://memgraph.com/",
+        "stars": "memgraph/memgraph",
+        "iconPath": "/icons/oss-alt/memgraph.png"
+      },
+      {
+        "name": "Neo4j",
+        "description": "Graph database platform",
+        "githubRepo": "neo4j/neo4j",
+        "websiteUrl": "http://neo4j.com/",
+        "stars": "neo4j/neo4j",
+        "iconPath": "/icons/oss-alt/neo4j.png"
+      },
+      {
+        "name": "TerminusDB",
+        "description": "Knowledge graph and document store",
+        "githubRepo": "terminusdb/terminusdb",
+        "websiteUrl": "https://terminusdb.com/",
+        "stars": "terminusdb/terminusdb",
+        "iconPath": "/icons/oss-alt/terminusdb.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Asana",
+    "proprietaryUrl": "https://asana.com/",
+    "category": "Project Management",
+    "alternatives": [
+      {
+        "name": "Focalboard",
+        "description": "Alternative to Trello, Notion, and Asana",
+        "githubRepo": "mattermost/focalboard",
+        "websiteUrl": "https://www.focalboard.com/",
+        "stars": "mattermost/focalboard",
+        "iconPath": "/icons/oss-alt/focalboard.png"
+      },
+      {
+        "name": "OpenProject",
+        "description": "Project management software",
+        "githubRepo": "opf/openproject",
+        "websiteUrl": "https://www.openproject.org/",
+        "stars": "opf/openproject",
+        "iconPath": "/icons/oss-alt/openproject.png"
+      },
+      {
+        "name": "Taiga",
+        "description": "Project management software",
+        "githubRepo": "kaleidos-ventures/taiga-docker",
+        "websiteUrl": "https://www.taiga.io/",
+        "stars": "kaleidos-ventures/taiga-docker",
+        "iconPath": "/icons/oss-alt/taiga.png"
+      },
+      {
+        "name": "Vikunja",
+        "description": "The to-do app to organize your next project.",
+        "githubRepo": "go-vikunja/api",
+        "websiteUrl": "https://vikunja.io/",
+        "stars": "go-vikunja/api",
+        "iconPath": "/icons/oss-alt/vikunja.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "AWS SageMaker",
+    "proprietaryUrl": "https://aws.amazon.com/sagemaker/",
+    "category": "ML Ops",
+    "alternatives": [
+      {
+        "name": "Cortex",
+        "description": "Production infrastructure for machine learning",
+        "githubRepo": "cortexlabs/cortex",
+        "websiteUrl": "https://www.cortex.dev/",
+        "stars": "cortexlabs/cortex",
+        "iconPath": "/icons/oss-alt/cortex.png"
+      },
+      {
+        "name": "Ploomber",
+        "description": "YAML-based pipeline builder for ML models",
+        "githubRepo": "ploomber/ploomber",
+        "websiteUrl": "https://ploomber.io/",
+        "stars": "ploomber/ploomber",
+        "iconPath": "/icons/oss-alt/ploomber.png"
+      },
+      {
+        "name": "Seldon",
+        "description": "Deployment & monitoring for machine learning at scale",
+        "githubRepo": "SeldonIO/seldon-core",
+        "websiteUrl": "https://seldon.io/",
+        "stars": "SeldonIO/seldon-core",
+        "iconPath": "/icons/oss-alt/seldon.png"
+      },
+      {
+        "name": "Zilliz",
+        "description": "Platform for generating embedding vectors",
+        "githubRepo": "towhee-io/towhee",
+        "websiteUrl": "https://zilliz.com",
+        "stars": "towhee-io/towhee",
+        "iconPath": "/icons/oss-alt/zilliz.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "DocuSign",
+    "proprietaryUrl": "https://www.docusign.com/",
+    "category": "Digital Signature",
+    "alternatives": [
+      {
+        "name": "DocuSeal",
+        "description": "Digital Signing Infrastructure",
+        "githubRepo": "docusealco/docuseal",
+        "websiteUrl": "https://docuseal.co",
+        "stars": "docusealco/docuseal",
+        "iconPath": "/icons/oss-alt/docuseal.png"
+      },
+      {
+        "name": "Documenso",
+        "description": "Digital Signing Infrastructure",
+        "githubRepo": "documenso/documenso",
+        "websiteUrl": "https://documenso.com",
+        "stars": "documenso/documenso",
+        "iconPath": "/icons/oss-alt/documenso.png"
+      },
+      {
+        "name": "LibreSign",
+        "description": "Digital document signer",
+        "githubRepo": "LibreSign/libresign",
+        "websiteUrl": "https://libresign.coop/",
+        "stars": "libresign/libresign",
+        "iconPath": "/icons/oss-alt/libresign.png"
+      },
+      {
+        "name": "Docuseal",
+        "description": "Create, fill, and sign digital documents (alternative to DocuSign)",
+        "githubRepo": "docusealco/docuseal",
+        "websiteUrl": "https://www.docuseal.co",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/docuseal.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Dropbox",
+    "proprietaryUrl": "https://www.dropbox.com/",
+    "category": "File Hosting",
+    "alternatives": [
+      {
+        "name": "Filestash",
+        "description": "A file manager that let you manage your data anywhere it is located",
+        "githubRepo": "mickael-kerjean/filestash",
+        "websiteUrl": "https://www.filestash.app/",
+        "stars": "mickael-kerjean/filestash",
+        "iconPath": "/icons/oss-alt/filestash.png"
+      },
+      {
+        "name": "Nextcloud",
+        "description": "A personal cloud which runs on your own server",
+        "githubRepo": "nextcloud/server",
+        "websiteUrl": "https://nextcloud.com/",
+        "stars": "nextcloud/server",
+        "iconPath": "/icons/oss-alt/nextcloud.png"
+      },
+      {
+        "name": "Owncloud",
+        "description": "A personal cloud which runs on your own server",
+        "githubRepo": "owncloud/core",
+        "websiteUrl": "https://owncloud.com/",
+        "stars": "owncloud/core",
+        "iconPath": "/icons/oss-alt/owncloud.png"
+      },
+      {
+        "name": "Spacedrive",
+        "description": "Cross-platform file manager, powered by a virtual distributed filesystem (VDFS) written in Rust",
+        "githubRepo": "spacedriveapp/spacedrive",
+        "websiteUrl": "https://spacedrive.com/",
+        "stars": "spacedriveapp/spacedrive",
+        "iconPath": "/icons/oss-alt/spacedrive.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Elastic Cloud",
+    "proprietaryUrl": "https://www.elastic.co/elastic-stack/",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "Matano",
+        "description": "Open source cloud-native security lake platform (SIEM alternative) for threat hunting, detection & response, and cybersecurity analytics at petabyte scale on AWS",
+        "githubRepo": "matanolabs/matano",
+        "websiteUrl": "https://www.matano.dev",
+        "stars": "matanolabs/matano",
+        "iconPath": "/icons/oss-alt/matano.png"
+      },
+      {
+        "name": "Manticore Search",
+        "description": "Easy to use open source fast database for search",
+        "githubRepo": "manticoresoftware/manticoresearch/",
+        "websiteUrl": "https://manticoresearch.com/",
+        "stars": "manticoresoftware/manticoresearch",
+        "iconPath": "/icons/oss-alt/manticore-search.png"
+      },
+      {
+        "name": "Zinc Labs",
+        "description": "Cloud native full text search",
+        "githubRepo": "prabhatsharma/zinc",
+        "websiteUrl": "https://www.zinclabs.io",
+        "stars": "prabhatsharma/zinc",
+        "iconPath": "/icons/oss-alt/zinc-labs.png"
+      },
+      {
+        "name": "Quickwit",
+        "description": "Cloud-native log management & analytics",
+        "githubRepo": "quickwit-oss/quickwit",
+        "websiteUrl": "https://quickwit.io/",
+        "stars": "quickwit-oss/quickwit",
+        "iconPath": "/icons/oss-alt/quickwit.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Google Drive",
+    "proprietaryUrl": "https://drive.google.com/",
+    "category": "File Hosting",
+    "alternatives": [
+      {
+        "name": "Filestash",
+        "description": "A file manager that let you manage your data anywhere it is located",
+        "githubRepo": "mickael-kerjean/filestash",
+        "websiteUrl": "https://www.filestash.app/",
+        "stars": "mickael-kerjean/filestash",
+        "iconPath": "/icons/oss-alt/filestash.png"
+      },
+      {
+        "name": "Nextcloud",
+        "description": "A personal cloud which runs on your own server",
+        "githubRepo": "nextcloud/server",
+        "websiteUrl": "https://nextcloud.com/",
+        "stars": "nextcloud/server",
+        "iconPath": "/icons/oss-alt/nextcloud.png"
+      },
+      {
+        "name": "Owncloud",
+        "description": "A personal cloud which runs on your own server",
+        "githubRepo": "owncloud/core",
+        "websiteUrl": "https://owncloud.com/",
+        "stars": "owncloud/core",
+        "iconPath": "/icons/oss-alt/owncloud.png"
+      },
+      {
+        "name": "Spacedrive",
+        "description": "Cross-platform file manager, powered by a virtual distributed filesystem (VDFS) written in Rust",
+        "githubRepo": "spacedriveapp/spacedrive",
+        "websiteUrl": "https://spacedrive.com/",
+        "stars": "spacedriveapp/spacedrive",
+        "iconPath": "/icons/oss-alt/spacedrive.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Google Vertex AI",
+    "proprietaryUrl": "https://cloud.google.com/vertex-ai",
+    "category": "Enterprise Search",
+    "alternatives": [
+      {
+        "name": "Qdrant",
+        "description": "Vector similarity search engine with extended filtering support",
+        "githubRepo": "qdrant/qdrant",
+        "websiteUrl": "https://qdrant.tech/",
+        "stars": "qdrant/qdrant",
+        "iconPath": "/icons/oss-alt/qdrant.png"
+      },
+      {
+        "name": "SeMI",
+        "description": "Real-time vector search engine",
+        "githubRepo": "semi-technologies/weaviate",
+        "websiteUrl": "https://www.semi.technology/",
+        "stars": "semi-technologies/weaviate",
+        "iconPath": "/icons/oss-alt/semi.png"
+      },
+      {
+        "name": "Zilliz",
+        "description": "Vector database for AI applications",
+        "githubRepo": "milvus-io/milvus",
+        "websiteUrl": "https://zilliz.com",
+        "stars": "milvus-io/milvus",
+        "iconPath": "/icons/oss-alt/zilliz.png"
+      },
+      {
+        "name": "Seldon",
+        "description": "Deployment & monitoring for machine learning at scale",
+        "githubRepo": "SeldonIO/seldon-core",
+        "websiteUrl": "https://seldon.io/",
+        "stars": "SeldonIO/seldon-core",
+        "iconPath": "/icons/oss-alt/seldon.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Intercom",
+    "proprietaryUrl": "https://www.intercom.com/",
+    "category": "Customer Engagement",
+    "alternatives": [
+      {
+        "name": "Chaskiq",
+        "description": "Live chat widget",
+        "githubRepo": "chaskiq/chaskiq",
+        "websiteUrl": "https://chaskiq.io/",
+        "stars": "chaskiq/chaskiq",
+        "iconPath": "/icons/oss-alt/chaskiq.png"
+      },
+      {
+        "name": "Chatwoot",
+        "description": "Live chat widget",
+        "githubRepo": "chatwoot/chatwoot",
+        "websiteUrl": "https://www.chatwoot.com/",
+        "stars": "chatwoot/chatwoot",
+        "iconPath": "/icons/oss-alt/chatwoot.png"
+      },
+      {
+        "name": "Papercups",
+        "description": "Live chat widget",
+        "githubRepo": "papercups-io/papercups",
+        "websiteUrl": "https://papercups.io/",
+        "stars": "papercups-io/papercups",
+        "iconPath": "/icons/oss-alt/papercups.png"
+      },
+      {
+        "name": "Tiledesk",
+        "description": "All-in-one customer engagement platform from lead-gen to post-sales, from WhatsApp to your website. With omni-channel live agents and AI-powered chatbots (alternative to Intercom, Zendesk, Tawk.to and Tidio)",
+        "githubRepo": "Tiledesk/tiledesk",
+        "websiteUrl": "https://tiledesk.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/tiledesk.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Postman",
+    "proprietaryUrl": "https://www.postman.com/",
+    "category": "API Platform",
+    "alternatives": [
+      {
+        "name": "Firecamp",
+        "description": "DX first open-source API devtool",
+        "githubRepo": "firecamp-dev/firecamp",
+        "websiteUrl": "https://firecamp.dev/",
+        "stars": "firecamp-dev/firecamp",
+        "iconPath": "/icons/oss-alt/firecamp.png"
+      },
+      {
+        "name": "Fusio",
+        "description": "API management platform",
+        "githubRepo": "apioo/fusio",
+        "websiteUrl": "https://github.com/apioo/fusio",
+        "stars": "apioo/fusio",
+        "iconPath": "/icons/oss-alt/fusio.png"
+      },
+      {
+        "name": "Hoppscotch",
+        "description": "API development ecosystem",
+        "githubRepo": "hoppscotch/hoppscotch",
+        "websiteUrl": "https://hoppscotch.io/",
+        "stars": "hoppscotch/hoppscotch",
+        "iconPath": "/icons/oss-alt/hoppscotch.png"
+      },
+      {
+        "name": "Step CI",
+        "description": "API Testing and Monitoring",
+        "githubRepo": "stepci/stepci",
+        "websiteUrl": "https://stepci.com/",
+        "stars": "stepci/stepci",
+        "iconPath": "/icons/oss-alt/step-ci.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Segment",
+    "proprietaryUrl": "https://segment.com/",
+    "category": "Customer Data Platform",
+    "alternatives": [
+      {
+        "name": "Jitsu",
+        "description": "Fully-scriptable data ingestion engine for modern data teams",
+        "githubRepo": "jitsucom/jitsu",
+        "websiteUrl": "https://jitsu.com/",
+        "stars": "jitsucom/jitsu",
+        "iconPath": "/icons/oss-alt/jitsu.png"
+      },
+      {
+        "name": "Rudderstack",
+        "description": "Customer data platform for developers",
+        "githubRepo": "rudderlabs/rudder-server",
+        "websiteUrl": "https://rudderstack.com/",
+        "stars": "rudderlabs/rudder-server",
+        "iconPath": "/icons/oss-alt/rudderstack.png"
+      },
+      {
+        "name": "Tracardi",
+        "description": "Customer Data Platform with Consumer Journey automation engine",
+        "githubRepo": "tracardi/tracardi",
+        "websiteUrl": "http://www.tracardi.com/",
+        "stars": "tracardi/tracardi",
+        "iconPath": "/icons/oss-alt/tracardi.png"
+      },
+      {
+        "name": "Trench",
+        "description": "Open source analytics infrastructure",
+        "githubRepo": "FrigadeHQ/trench",
+        "websiteUrl": "https://trench.dev",
+        "stars": "FrigadeHQ/trench",
+        "iconPath": "/icons/oss-alt/trench.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "TigerGraph",
+    "proprietaryUrl": "https://www.tigergraph.com/",
+    "category": "Graph database",
+    "alternatives": [
+      {
+        "name": "ArangoDB",
+        "description": "Graph database and document store",
+        "githubRepo": "arangodb/arangodb",
+        "websiteUrl": "https://www.arangodb.com/",
+        "stars": "arangodb/arangodb",
+        "iconPath": "/icons/oss-alt/arangodb.png"
+      },
+      {
+        "name": "Memgraph",
+        "description": "In-memory graph database",
+        "githubRepo": "memgraph/memgraph",
+        "websiteUrl": "https://memgraph.com/",
+        "stars": "memgraph/memgraph",
+        "iconPath": "/icons/oss-alt/memgraph.png"
+      },
+      {
+        "name": "Neo4j",
+        "description": "Graph database platform",
+        "githubRepo": "neo4j/neo4j",
+        "websiteUrl": "http://neo4j.com/",
+        "stars": "neo4j/neo4j",
+        "iconPath": "/icons/oss-alt/neo4j.png"
+      },
+      {
+        "name": "TerminusDB",
+        "description": "Knowledge graph and document store",
+        "githubRepo": "terminusdb/terminusdb",
+        "websiteUrl": "https://terminusdb.com/",
+        "stars": "terminusdb/terminusdb",
+        "iconPath": "/icons/oss-alt/terminusdb.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Typeform",
+    "proprietaryUrl": "https://www.typeform.com/",
+    "category": "Form Building",
+    "alternatives": [
+      {
+        "name": "FormKit",
+        "description": "A software to help build attractive forms",
+        "githubRepo": "formkit/formkit",
+        "websiteUrl": "https://formkit.com/",
+        "stars": "formkit/formkit",
+        "iconPath": "/icons/oss-alt/formkit.png"
+      },
+      {
+        "name": "Formbricks",
+        "description": "Build forms and receive & manage submission data in one platform",
+        "githubRepo": "formbricks/formbricks",
+        "websiteUrl": "https://formbricks.com/",
+        "stars": "formbricks/formbricks",
+        "iconPath": "/icons/oss-alt/formbricks.png"
+      },
+      {
+        "name": "Formio",
+        "description": "A Form and Data Management Platform for Progressive Web Applications",
+        "githubRepo": "formio/formio",
+        "websiteUrl": "https://form.io/",
+        "stars": "formio/formio",
+        "iconPath": "/icons/oss-alt/formio.png"
+      },
+      {
+        "name": "Typebot",
+        "description": "Conversational app builder (alternative to Typeform and Landbot)",
+        "githubRepo": "baptisteArno/typebot.io",
+        "websiteUrl": "https://typebot.io",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/typebot.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "1Password",
+    "proprietaryUrl": "https://1password.com/",
+    "category": "Password manager",
+    "alternatives": [
+      {
+        "name": "BitWarden",
+        "description": "Password manager for teams and individuals",
+        "githubRepo": "bitwarden/server",
+        "websiteUrl": "https://bitwarden.com/",
+        "stars": "bitwarden/server",
+        "iconPath": "/icons/oss-alt/bitwarden.png"
+      },
+      {
+        "name": "Padloc",
+        "description": "Password manager for teams and individuals",
+        "githubRepo": "padloc/padloc",
+        "websiteUrl": "https://padloc.app/",
+        "stars": "padloc/padloc",
+        "iconPath": "/icons/oss-alt/padloc.png"
+      },
+      {
+        "name": "Passbolt",
+        "description": "Password manager for teams and individuals",
+        "githubRepo": "passbolt/passbolt_api",
+        "websiteUrl": "https://www.passbolt.com/",
+        "stars": "passbolt/passbolt_api",
+        "iconPath": "/icons/oss-alt/passbolt.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Amplitude",
+    "proprietaryUrl": "https://amplitude.com/",
+    "category": "Product Analytics",
+    "alternatives": [
+      {
+        "name": "Objectiv",
+        "description": "Product analytics infrastructure",
+        "githubRepo": "objectiv/objectiv-analytics",
+        "websiteUrl": "https://objectiv.io/",
+        "stars": "objectiv/objectiv-analytics",
+        "iconPath": "/icons/oss-alt/objectiv.png"
+      },
+      {
+        "name": "PostHog",
+        "description": "Product analytics platform",
+        "githubRepo": "PostHog/posthog",
+        "websiteUrl": "https://posthog.com/",
+        "stars": "PostHog/posthog",
+        "iconPath": "/icons/oss-alt/posthog.png"
+      },
+      {
+        "name": "Trench",
+        "description": "Open source analytics infrastructure",
+        "githubRepo": "FrigadeHQ/trench",
+        "websiteUrl": "https://trench.dev",
+        "stars": "FrigadeHQ/trench",
+        "iconPath": "/icons/oss-alt/trench.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Evernote",
+    "proprietaryUrl": "https://evernote.com/",
+    "category": "Notetaking",
+    "alternatives": [
+      {
+        "name": "Joplin",
+        "description": "Secure, Cross-platform, Open-Source  Markdown Note Taking App",
+        "githubRepo": "laurent22/joplin",
+        "websiteUrl": "https://joplinapp.org/",
+        "stars": "laurent22/joplin",
+        "iconPath": "/icons/oss-alt/joplin.png"
+      },
+      {
+        "name": "Notesnook",
+        "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
+        "githubRepo": "streetwriters/notesnook",
+        "websiteUrl": "https://notesnook.com/",
+        "stars": "streetwriters/notesnook",
+        "iconPath": "/icons/oss-alt/notesnook.png"
+      },
+      {
+        "name": "Trilium.cc",
+        "description": "Personal knowledge base",
+        "githubRepo": "zadam/trilium",
+        "websiteUrl": "https://trilium.cc/",
+        "stars": "zadam/trilium",
+        "iconPath": "/icons/oss-alt/trilium-cc.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Google Photos",
+    "proprietaryUrl": null,
+    "category": "Photo Galleries",
+    "alternatives": [
+      {
+        "name": "Ente",
+        "description": "An end-to-end encrypted photo-sharing platform (alternative to Google Photos, Apple Photos)",
+        "githubRepo": "ente/ente",
+        "websiteUrl": "https://ente.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/ente.png"
+      },
+      {
+        "name": "Immich",
+        "description": "Photo and video backup solution directly from your mobile phone (alternative to Google Photos)",
+        "githubRepo": "immich-app/immich",
+        "websiteUrl": "https://immich.app/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/immich.png"
+      },
+      {
+        "name": "LibrePhotos",
+        "description": "Photo management service with a slight focus on cool graphs (alternative to Google Photos)",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/LibrePhotos/librephotos",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "JIRA",
+    "proprietaryUrl": "https://www.atlassian.com/software/jira",
+    "category": "Project Management",
+    "alternatives": [
+      {
+        "name": "Plane",
+        "description": "Alternative to Linear, JIRA, Trello and Height",
+        "githubRepo": "makeplane/plane",
+        "websiteUrl": "https://plane.so/",
+        "stars": "makeplane/plane",
+        "iconPath": "/icons/oss-alt/plane.png"
+      },
+      {
+        "name": "Taiga",
+        "description": "Project management software",
+        "githubRepo": "kaleidos-ventures/taiga-docker",
+        "websiteUrl": "https://www.taiga.io/",
+        "stars": "kaleidos-ventures/taiga-docker",
+        "iconPath": "/icons/oss-alt/taiga.png"
+      },
+      {
+        "name": "Huly",
+        "description": "All-in-one project management platform (alternative to Linear, Jira, Slack, Notion, Motion)",
+        "githubRepo": "hcengineering/platform",
+        "websiteUrl": "https://huly.io",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/huly.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Onenote",
+    "proprietaryUrl": "hhttps://www.onenote.com/n",
+    "category": "Notetaking",
+    "alternatives": [
+      {
+        "name": "Joplin",
+        "description": "Secure, Cross-platform, Open-Source  Markdown Note Taking App",
+        "githubRepo": "laurent22/joplin",
+        "websiteUrl": "https://joplinapp.org/",
+        "stars": "laurent22/joplin",
+        "iconPath": "/icons/oss-alt/joplin.png"
+      },
+      {
+        "name": "Notesnook",
+        "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
+        "githubRepo": "streetwriters/notesnook",
+        "websiteUrl": "https://notesnook.com/",
+        "stars": "streetwriters/notesnook",
+        "iconPath": "/icons/oss-alt/notesnook.png"
+      },
+      {
+        "name": "Trilium.cc",
+        "description": "Personal knowledge base",
+        "githubRepo": "zadam/trilium",
+        "websiteUrl": "https://trilium.cc/",
+        "stars": "zadam/trilium",
+        "iconPath": "/icons/oss-alt/trilium-cc.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "OpenVPN",
+    "proprietaryUrl": "https://openvpn.net/",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "Gravitl",
+        "description": "WireGuard virtual networking platform (VPN)",
+        "githubRepo": "gravitl/netmaker",
+        "websiteUrl": "https://gravitl.com",
+        "stars": "gravitl/netmaker",
+        "iconPath": "/icons/oss-alt/gravitl.png"
+      },
+      {
+        "name": "NetBird",
+        "description": "Zero Configuration Mesh VPN for Business",
+        "githubRepo": "netbirdio/netbird",
+        "websiteUrl": "https://netbird.io",
+        "stars": "netbirdio/netbird",
+        "iconPath": "/icons/oss-alt/netbird.png"
+      },
+      {
+        "name": "OmniEdge",
+        "description": "No-code P2P layer-2 mesh VPN for enterprise with zero config",
+        "githubRepo": "omniedgeio/omniedge",
+        "websiteUrl": "https://omniedge.io/",
+        "stars": "omniedgeio/omniedge",
+        "iconPath": "/icons/oss-alt/omniedge.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Tailscale",
+    "proprietaryUrl": "https://tailscale.com/",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "Gravitl",
+        "description": "WireGuard virtual networking platform (VPN)",
+        "githubRepo": "gravitl/netmaker",
+        "websiteUrl": "https://gravitl.com",
+        "stars": "gravitl/netmaker",
+        "iconPath": "/icons/oss-alt/gravitl.png"
+      },
+      {
+        "name": "NetBird",
+        "description": "Zero Configuration Mesh VPN for Business",
+        "githubRepo": "netbirdio/netbird",
+        "websiteUrl": "https://netbird.io",
+        "stars": "netbirdio/netbird",
+        "iconPath": "/icons/oss-alt/netbird.png"
+      },
+      {
+        "name": "Pangolin",
+        "description": "Identity-aware tunneled reverse proxy with dashboard UI, access control, and WireGuard-based tunnels (alternative to Cloudflare Tunnel, Tailscale)",
+        "githubRepo": "fosrl/pangolin",
+        "websiteUrl": "https://digpangolin.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/pangolin.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Twilio",
+    "proprietaryUrl": "https://www.twilio.com/",
+    "category": "Communication",
+    "alternatives": [
+      {
+        "name": "Fonoster",
+        "description": "APIs for SMS, voice and video",
+        "githubRepo": "fonoster/fonoster",
+        "websiteUrl": "https://fonoster.com/",
+        "stars": "fonoster/fonoster",
+        "iconPath": "/icons/oss-alt/fonoster.png"
+      },
+      {
+        "name": "LiveKit",
+        "description": "SFU and SDKs for high-performance, scalable WebRTC",
+        "githubRepo": "livekit/livekit-server",
+        "websiteUrl": "https://livekit.io/",
+        "stars": "livekit/livekit-server",
+        "iconPath": "/icons/oss-alt/livekit.png"
+      },
+      {
+        "name": "OpenVidu",
+        "description": "Platform and SDKs to build on-premises WebRTC video conferences",
+        "githubRepo": "OpenVidu/openvidu",
+        "websiteUrl": "https://openvidu.io/",
+        "stars": "OpenVidu/openvidu",
+        "iconPath": "/icons/oss-alt/openvidu.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Amazon Aurora",
+    "proprietaryUrl": "https://aws.amazon.com/rds/aurora/",
+    "category": "Relational database",
+    "alternatives": [
+      {
+        "name": "PingCAP",
+        "description": "NewSQL database that supports HTAP workloads",
+        "githubRepo": "pingcap/tidb",
+        "websiteUrl": "https://en.pingcap.com/",
+        "stars": "pingcap/tidb",
+        "iconPath": "/icons/oss-alt/pingcap.png"
+      },
+      {
+        "name": "Yugabyte",
+        "description": "High-performance distributed SQL database",
+        "githubRepo": "yugabyte/yugabyte-db",
+        "websiteUrl": "https://www.yugabyte.com/",
+        "stars": "yugabyte/yugabyte-db",
+        "iconPath": "/icons/oss-alt/yugabyte.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Amazon S3",
+    "proprietaryUrl": "https://aws.amazon.com/s3/",
+    "category": "Cloud Storage",
+    "alternatives": [
+      {
+        "name": "Minio",
+        "description": "S3 compatible object storage",
+        "githubRepo": "minio/minio",
+        "websiteUrl": "https://min.io/",
+        "stars": "minio/minio",
+        "iconPath": "/icons/oss-alt/minio.png"
+      },
+      {
+        "name": "Storj",
+        "description": "Decentralized cloud storage",
+        "githubRepo": "storj/storj",
+        "websiteUrl": "https://www.storj.io/",
+        "stars": "storj/storj",
+        "iconPath": "/icons/oss-alt/storj.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Circle",
+    "proprietaryUrl": "https://circle.so/",
+    "category": "Forum Software",
+    "alternatives": [
+      {
+        "name": "Discourse",
+        "description": "A platform for community discussion",
+        "githubRepo": "discourse/discourse",
+        "websiteUrl": "https://www.discourse.org/",
+        "stars": "discourse/discourse",
+        "iconPath": "/icons/oss-alt/discourse.png"
+      },
+      {
+        "name": "Vanilla",
+        "description": "A platform for community discussion",
+        "githubRepo": "vanilla/vanilla",
+        "websiteUrl": "https://vanillaforums.com/",
+        "stars": "vanilla/vanilla",
+        "iconPath": "/icons/oss-alt/vanilla.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Crowdin",
+    "proprietaryUrl": "https://crowdin.com/",
+    "category": "Localization (i18n)",
+    "alternatives": [
+      {
+        "name": "Tolgee",
+        "description": "Developer & translator friendly web-based localization platform",
+        "githubRepo": "tolgee/tolgee-platform",
+        "websiteUrl": "https://tolgee.io",
+        "stars": "tolgee/tolgee-platform",
+        "iconPath": "/icons/oss-alt/tolgee.png"
+      },
+      {
+        "name": "inlang",
+        "description": "Developer-first localization infrastructure built on git",
+        "githubRepo": "inlang/inlang",
+        "websiteUrl": "https://www.inlang.com/",
+        "stars": "inlang/inlang",
+        "iconPath": "/icons/oss-alt/inlang.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Elasticsearch",
+    "proprietaryUrl": null,
+    "category": "Search Engines",
+    "alternatives": [
+      {
+        "name": "Manticore Search",
+        "description": "Full-text search and data analytics, with fast response time for small, medium and big data (alternative to Elasticsearch)",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/manticoresoftware/manticoresearch/",
+        "stars": null,
+        "iconPath": null
+      },
+      {
+        "name": "ZincSearch",
+        "description": "Search engine that requires minimal resources (alternative to Elasticsearch)",
+        "githubRepo": "zincsearch/zincsearch",
+        "websiteUrl": "https://zincsearch.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/zincsearch.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Figma",
+    "proprietaryUrl": "https://www.figma.com/",
+    "category": "Design",
+    "alternatives": [
+      {
+        "name": "Modulz",
+        "description": "Code-based tool for designing and prototyping",
+        "githubRepo": "radix-ui/primitives",
+        "websiteUrl": "https://www.modulz.app/",
+        "stars": "radix-ui/primitives",
+        "iconPath": "/icons/oss-alt/modulz.png"
+      },
+      {
+        "name": "Penpot",
+        "description": "Design & prototyping platform",
+        "githubRepo": "penpot/penpot",
+        "websiteUrl": "https://penpot.app/",
+        "stars": "penpot/penpot",
+        "iconPath": "/icons/oss-alt/penpot.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Google Cloud Spanner",
+    "proprietaryUrl": "https://cloud.google.com/spanner/",
+    "category": "Relational database",
+    "alternatives": [
+      {
+        "name": "PingCAP",
+        "description": "NewSQL database that supports HTAP workloads",
+        "githubRepo": "pingcap/tidb",
+        "websiteUrl": "https://en.pingcap.com/",
+        "stars": "pingcap/tidb",
+        "iconPath": "/icons/oss-alt/pingcap.png"
+      },
+      {
+        "name": "Yugabyte",
+        "description": "High-performance distributed SQL database",
+        "githubRepo": "yugabyte/yugabyte-db",
+        "websiteUrl": "https://www.yugabyte.com/",
+        "stars": "yugabyte/yugabyte-db",
+        "iconPath": "/icons/oss-alt/yugabyte.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Hightouch",
+    "proprietaryUrl": "https://www.hightouch.io/",
+    "category": "Reverse ETL",
+    "alternatives": [
+      {
+        "name": "Castled",
+        "description": "Data synchronization framework focused on external apps",
+        "githubRepo": "castledio/castled",
+        "websiteUrl": "https://castled.io/",
+        "stars": "castledio/castled",
+        "iconPath": "/icons/oss-alt/castled.png"
+      },
+      {
+        "name": "Grouparoo",
+        "description": "Data synchronization framework",
+        "githubRepo": "grouparoo/grouparoo",
+        "websiteUrl": "https://www.grouparoo.com/",
+        "stars": "grouparoo/grouparoo",
+        "iconPath": "/icons/oss-alt/grouparoo.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Linear",
+    "proprietaryUrl": "https://linear.app/",
+    "category": "Project Management",
+    "alternatives": [
+      {
+        "name": "Plane",
+        "description": "Alternative to Linear, JIRA, Trello and Height",
+        "githubRepo": "makeplane/plane",
+        "websiteUrl": "https://plane.so/",
+        "stars": "makeplane/plane",
+        "iconPath": "/icons/oss-alt/plane.png"
+      },
+      {
+        "name": "Huly",
+        "description": "All-in-one project management platform (alternative to Linear, Jira, Slack, Notion, Motion)",
+        "githubRepo": "hcengineering/platform",
+        "websiteUrl": "https://huly.io",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/huly.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Linktree",
+    "proprietaryUrl": null,
+    "category": "Personal Dashboards",
+    "alternatives": [
+      {
+        "name": "LinkStack",
+        "description": "Link all your social media platforms easily accessible on one page, customizable through an intuitive, easy to use user/admin interface (alternative to Linktree and Manylink)",
+        "githubRepo": "LinkStackOrg/LinkStack",
+        "websiteUrl": "https://linkstack.org/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/linkstack.png"
+      },
+      {
+        "name": "LittleLink",
+        "description": "Simplistic approach for links in bio with 100+ branded buttons (alternative to Linktree)",
+        "githubRepo": "sethcottle/littlelink",
+        "websiteUrl": "https://littlelink.io/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/littlelink.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Lokalise",
+    "proprietaryUrl": "https://www.lokalise.com/",
+    "category": "Localization (i18n)",
+    "alternatives": [
+      {
+        "name": "Tolgee",
+        "description": "Developer & translator friendly web-based localization platform",
+        "githubRepo": "tolgee/tolgee-platform",
+        "websiteUrl": "https://tolgee.io",
+        "stars": "tolgee/tolgee-platform",
+        "iconPath": "/icons/oss-alt/tolgee.png"
+      },
+      {
+        "name": "inlang",
+        "description": "Developer-first localization infrastructure built on git",
+        "githubRepo": "inlang/inlang",
+        "websiteUrl": "https://www.inlang.com/",
+        "stars": "inlang/inlang",
+        "iconPath": "/icons/oss-alt/inlang.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Mixpanel",
+    "proprietaryUrl": "https://mixpanel.com/",
+    "category": "Product Analytics",
+    "alternatives": [
+      {
+        "name": "Objectiv",
+        "description": "Product analytics infrastructure",
+        "githubRepo": "objectiv/objectiv-analytics",
+        "websiteUrl": "https://objectiv.io/",
+        "stars": "objectiv/objectiv-analytics",
+        "iconPath": "/icons/oss-alt/objectiv.png"
+      },
+      {
+        "name": "PostHog",
+        "description": "Product analytics platform",
+        "githubRepo": "PostHog/posthog",
+        "websiteUrl": "https://posthog.com/",
+        "stars": "PostHog/posthog",
+        "iconPath": "/icons/oss-alt/posthog.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Ngrok",
+    "proprietaryUrl": "https://ngrok.com",
+    "category": "Tunnelling",
+    "alternatives": [
+      {
+        "name": "Tunnelmole",
+        "description": "Get a Public URL for your local development enviornment",
+        "githubRepo": "robbie-cahill/tunnelmole-client",
+        "websiteUrl": "https://tunnelmole.com/",
+        "stars": "robbie-cahill/tunnelmole-client",
+        "iconPath": "/icons/oss-alt/tunnelmole.png"
+      },
+      {
+        "name": "OmniEdge",
+        "description": "No-code P2P layer-2 mesh VPN for enterprise with zero config",
+        "githubRepo": "omniedgeio/omniedge",
+        "websiteUrl": "https://omniedge.io/",
+        "stars": "omniedgeio/omniedge",
+        "iconPath": "/icons/oss-alt/omniedge.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Odoo",
+    "proprietaryUrl": "https://odoo.com/",
+    "category": "ERP",
+    "alternatives": [
+      {
+        "name": "DoliCloud",
+        "description": "Business management suite (ERP and CRM)",
+        "githubRepo": "Dolibarr/dolibarr",
+        "websiteUrl": "https://dolicloud.com",
+        "stars": "Dolibarr/dolibarr",
+        "iconPath": "/icons/oss-alt/dolicloud.png"
+      },
+      {
+        "name": "ERPNext",
+        "description": "Agile, modern, module based Business management suite",
+        "githubRepo": "frappe/erpnext",
+        "websiteUrl": "https://erpnext.com",
+        "stars": "frappe/erpnext",
+        "iconPath": "/icons/oss-alt/erpnext.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Pi-hole",
+    "proprietaryUrl": null,
+    "category": "DNS",
+    "alternatives": [
+      {
+        "name": "blocky",
+        "description": "Fast and lightweight DNS proxy as ad-blocker for local network with many features (alternative to Pi-hole)",
+        "githubRepo": "0xERR0R/blocky",
+        "websiteUrl": "https://0xerr0r.github.io/blocky/latest/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/blocky.png"
+      },
+      {
+        "name": "Numa",
+        "description": "Ad-blocking DNS resolver with DNSSEC-validating recursive resolution, DoH/DoT/Oblivious DoH, ephemeral overrides, and local service domains, in a single Rust binary (alternative to Pi-hole, AdGuard Home, NextDNS)",
+        "githubRepo": "razvandimescu/numa",
+        "websiteUrl": "https://numa.rs/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/numa.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "POEditor",
+    "proprietaryUrl": "https://poeditor.com/",
+    "category": "Localization (i18n)",
+    "alternatives": [
+      {
+        "name": "Tolgee",
+        "description": "Developer & translator friendly web-based localization platform",
+        "githubRepo": "tolgee/tolgee-platform",
+        "websiteUrl": "https://tolgee.io",
+        "stars": "tolgee/tolgee-platform",
+        "iconPath": "/icons/oss-alt/tolgee.png"
+      },
+      {
+        "name": "inlang",
+        "description": "Developer-first localization infrastructure built on git",
+        "githubRepo": "inlang/inlang",
+        "websiteUrl": "https://www.inlang.com/",
+        "stars": "inlang/inlang",
+        "iconPath": "/icons/oss-alt/inlang.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Reddit",
+    "proprietaryUrl": null,
+    "category": "Communication - Social Networks and Forums",
+    "alternatives": [
+      {
+        "name": "Lemmy",
+        "description": "Link aggregator for the fediverse (alternative to Reddit)",
+        "githubRepo": "LemmyNet/lemmy",
+        "websiteUrl": "https://join-lemmy.org/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/lemmy.png"
+      },
+      {
+        "name": "PieFed",
+        "description": "A link aggregator / reddit clone for the fediverse (alternative to Reddit)",
+        "githubRepo": "https://codeberg.org/rimu/pyfedi",
+        "websiteUrl": "https://join.piefed.social",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Splunk",
+    "proprietaryUrl": "https://www.splunk.com/",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "Matano",
+        "description": "Open source cloud-native security lake platform (SIEM alternative) for threat hunting, detection & response, and cybersecurity analytics at petabyte scale on AWS",
+        "githubRepo": "matanolabs/matano",
+        "websiteUrl": "https://www.matano.dev",
+        "stars": "matanolabs/matano",
+        "iconPath": "/icons/oss-alt/matano.png"
+      },
+      {
+        "name": "Graylog",
+        "description": "Log management platform",
+        "githubRepo": "Graylog2/graylog2-server",
+        "websiteUrl": "https://www.graylog.org/",
+        "stars": "Graylog2/graylog2-server",
+        "iconPath": "/icons/oss-alt/graylog.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Tableau",
+    "proprietaryUrl": "https://www.tableau.com/",
+    "category": "Business Intelligence",
+    "alternatives": [
+      {
+        "name": "Metabase",
+        "description": "Business intelligence software",
+        "githubRepo": "metabase/metabase",
+        "websiteUrl": "https://www.metabase.com/",
+        "stars": "metabase/metabase",
+        "iconPath": "/icons/oss-alt/metabase.png"
+      },
+      {
+        "name": "Preset",
+        "description": "Modern BI platform powered by Apache Superset",
+        "githubRepo": "apache/superset",
+        "websiteUrl": "https://www.preset.io",
+        "stars": "apache/superset",
+        "iconPath": "/icons/oss-alt/preset.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Todoist",
+    "proprietaryUrl": "https://todoist.com",
+    "category": "Project Management",
+    "alternatives": [
+      {
+        "name": "Vikunja",
+        "description": "The to-do app to organize your next project.",
+        "githubRepo": "go-vikunja/api",
+        "websiteUrl": "https://vikunja.io/",
+        "stars": "go-vikunja/api",
+        "iconPath": "/icons/oss-alt/vikunja.png"
+      },
+      {
+        "name": "Will Be Done",
+        "description": "Offline-first task manager with weekly planning, project boards, real-time sync, Vim keybindings, desktop quick add, and import from popular task managers (alternative to TickTick, Todoist)",
+        "githubRepo": "will-be-done/will-be-done",
+        "websiteUrl": "https://will-be-done.app/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/will-be-done.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Transifex",
+    "proprietaryUrl": "https://www.transifex.com/",
+    "category": "Localization (i18n)",
+    "alternatives": [
+      {
+        "name": "Tolgee",
+        "description": "Developer & translator friendly web-based localization platform",
+        "githubRepo": "tolgee/tolgee-platform",
+        "websiteUrl": "https://tolgee.io",
+        "stars": "tolgee/tolgee-platform",
+        "iconPath": "/icons/oss-alt/tolgee.png"
+      },
+      {
+        "name": "inlang",
+        "description": "Developer-first localization infrastructure built on git",
+        "githubRepo": "inlang/inlang",
+        "websiteUrl": "https://www.inlang.com/",
+        "stars": "inlang/inlang",
+        "iconPath": "/icons/oss-alt/inlang.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Tribe",
+    "proprietaryUrl": "https://tribe.so/",
+    "category": "Forum Software",
+    "alternatives": [
+      {
+        "name": "Discourse",
+        "description": "A platform for community discussion",
+        "githubRepo": "discourse/discourse",
+        "websiteUrl": "https://www.discourse.org/",
+        "stars": "discourse/discourse",
+        "iconPath": "/icons/oss-alt/discourse.png"
+      },
+      {
+        "name": "Vanilla",
+        "description": "A platform for community discussion",
+        "githubRepo": "vanilla/vanilla",
+        "websiteUrl": "https://vanillaforums.com/",
+        "stars": "vanilla/vanilla",
+        "iconPath": "/icons/oss-alt/vanilla.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "UserVoice",
+    "proprietaryUrl": null,
+    "category": "Polls and Events",
+    "alternatives": [
+      {
+        "name": "ClearFlask",
+        "description": "Community-feedback tool for managing incoming feedback and prioritizing a public roadmap (alternative to Canny, UserVoice, Upvoty)",
+        "githubRepo": "clearflask/clearflask",
+        "websiteUrl": "https://clearflask.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/clearflask.png"
+      },
+      {
+        "name": "Fider",
+        "description": "Open platform to collect and prioritize feedback (alternative to UserVoice)",
+        "githubRepo": "getfider/fider",
+        "websiteUrl": "https://fider.io",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/fider.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Vueform",
+    "proprietaryUrl": "https://vueform.com/",
+    "category": "Form Building",
+    "alternatives": [
+      {
+        "name": "FormKit",
+        "description": "A software to help build attractive forms",
+        "githubRepo": "formkit/formkit",
+        "websiteUrl": "https://formkit.com/",
+        "stars": "formkit/formkit",
+        "iconPath": "/icons/oss-alt/formkit.png"
+      },
+      {
+        "name": "Formio",
+        "description": "A Form and Data Management Platform for Progressive Web Applications",
+        "githubRepo": "formio/formio",
+        "websiteUrl": "https://form.io/",
+        "stars": "formio/formio",
+        "iconPath": "/icons/oss-alt/formio.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "AdGuard Home",
+    "proprietaryUrl": null,
+    "category": "DNS",
+    "alternatives": [
+      {
+        "name": "Numa",
+        "description": "Ad-blocking DNS resolver with DNSSEC-validating recursive resolution, DoH/DoT/Oblivious DoH, ephemeral overrides, and local service domains, in a single Rust binary (alternative to Pi-hole, AdGuard Home, NextDNS)",
+        "githubRepo": "razvandimescu/numa",
+        "websiteUrl": "https://numa.rs/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/numa.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Agora",
+    "proprietaryUrl": "https://agora.io/",
+    "category": "Video Conferencing",
+    "alternatives": [
+      {
+        "name": "LiveKit",
+        "description": "SFU and SDKs for high-performance, scalable WebRTC",
+        "githubRepo": "livekit/livekit-server",
+        "websiteUrl": "https://livekit.io/",
+        "stars": "livekit/livekit-server",
+        "iconPath": "/icons/oss-alt/livekit.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "AhaSlides",
+    "proprietaryUrl": null,
+    "category": "Polls and Events",
+    "alternatives": [
+      {
+        "name": "Claper",
+        "description": "The ultimate tool to interact with your audience (alternative to Slido, AhaSlides and Mentimeter)",
+        "githubRepo": "ClaperCo/Claper",
+        "websiteUrl": "https://claper.co/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/claper.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Amazon Lists",
+    "proprietaryUrl": null,
+    "category": "Task Management & To-do Lists",
+    "alternatives": [
+      {
+        "name": "Listaway",
+        "description": "List management app for creating and publicly sharing lists of items. Supports auth, admin tools, item notes and priorities, and opt-in public read-only links with randomized URLs (alternative to Amazon Lists)",
+        "githubRepo": "jeffrpowell/listaway",
+        "websiteUrl": "https://github.com/jeffrpowell/listaway/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/listaway.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Anodot",
+    "proprietaryUrl": "https://www.anodot.com/",
+    "category": "Observability and monitoring",
+    "alternatives": [
+      {
+        "name": "Chaos Genius",
+        "description": "ML powered analytics engine for outlier/anomaly detection and root cause analysis",
+        "githubRepo": "chaos-genius/chaos_genius",
+        "websiteUrl": "https://www.chaosgenius.io/",
+        "stars": "chaos-genius/chaos_genius",
+        "iconPath": "/icons/oss-alt/chaos-genius.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "apigee",
+    "proprietaryUrl": "https://cloud.google.com/apigee",
+    "category": "API Gateway",
+    "alternatives": [
+      {
+        "name": "Apache APISIX",
+        "description": "Cloud Native API Gateway under the Apache Software Foundation",
+        "githubRepo": "apache/apisix",
+        "websiteUrl": "https://github.com/apache/apisix",
+        "stars": "apache/apisix",
+        "iconPath": "/icons/oss-alt/apache-apisix.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Apple Photos",
+    "proprietaryUrl": null,
+    "category": "Photo Galleries",
+    "alternatives": [
+      {
+        "name": "Ente",
+        "description": "An end-to-end encrypted photo-sharing platform (alternative to Google Photos, Apple Photos)",
+        "githubRepo": "ente/ente",
+        "websiteUrl": "https://ente.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/ente.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "AWS Config",
+    "proprietaryUrl": "https://aws.amazon.com/config/",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "CloudQuery",
+        "description": "Assess, audit, and evaluate the configurations of your cloud assets.",
+        "githubRepo": "cloudquery/cloudquery",
+        "websiteUrl": "https://cloudquery.io/",
+        "stars": "cloudquery/cloudquery",
+        "iconPath": "/icons/oss-alt/cloudquery.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "AWS GuardDuty",
+    "proprietaryUrl": "https://aws.amazon.com/guardduty/",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "CloudQuery",
+        "description": "Assess, audit, and evaluate the configurations of your cloud assets.",
+        "githubRepo": "cloudquery/cloudquery",
+        "websiteUrl": "https://cloudquery.io/",
+        "stars": "cloudquery/cloudquery",
+        "iconPath": "/icons/oss-alt/cloudquery.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "AWS Kendra",
+    "proprietaryUrl": "https://aws.amazon.com/kendra/",
+    "category": "Enterprise Search",
+    "alternatives": [
+      {
+        "name": "deepset",
+        "description": "NLP platform to build enterprise-grade semantic search",
+        "githubRepo": "deepset-ai/haystack",
+        "websiteUrl": "https://www.deepset.ai/",
+        "stars": "deepset-ai/haystack",
+        "iconPath": "/icons/oss-alt/deepset.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "AWS Lookout",
+    "proprietaryUrl": "https://aws.amazon.com/lookout-for-metrics/",
+    "category": "Observability and monitoring",
+    "alternatives": [
+      {
+        "name": "Chaos Genius",
+        "description": "ML powered analytics engine for outlier/anomaly detection and root cause analysis",
+        "githubRepo": "chaos-genius/chaos_genius",
+        "websiteUrl": "https://www.chaosgenius.io/",
+        "stars": "chaos-genius/chaos_genius",
+        "iconPath": "/icons/oss-alt/chaos-genius.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "AWS Personalize",
+    "proprietaryUrl": "https://aws.amazon.com/personalize/",
+    "category": "ML Ops",
+    "alternatives": [
+      {
+        "name": "Metarank",
+        "description": "AutoML style personalized ranking",
+        "githubRepo": "metarank/metarank",
+        "websiteUrl": "https://metarank.ai",
+        "stars": "metarank/metarank",
+        "iconPath": "/icons/oss-alt/metarank.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "AWS VPC",
+    "proprietaryUrl": "https://aws.amazon.com/vpc/",
+    "category": "VPN as a Service",
+    "alternatives": [
+      {
+        "name": "OmniEdge",
+        "description": "No-code P2P layer-2 mesh VPN for enterprise with zero config",
+        "githubRepo": "omniedgeio/omniedge",
+        "websiteUrl": "https://omniedge.io/",
+        "stars": "omniedgeio/omniedge",
+        "iconPath": "/icons/oss-alt/omniedge.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "BigQuery ML",
+    "proprietaryUrl": "https://cloud.google.com/bigquery-ml/docs",
+    "category": "ML Ops",
+    "alternatives": [
+      {
+        "name": "MindsDB",
+        "description": "In-database machine learning platform",
+        "githubRepo": "mindsdb/mindsdb",
+        "websiteUrl": "https://mindsdb.com/",
+        "stars": "mindsdb/mindsdb",
+        "iconPath": "/icons/oss-alt/mindsdb.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Bitly",
+    "proprietaryUrl": "https://bitly.com/",
+    "category": "Marketing SaaS",
+    "alternatives": [
+      {
+        "name": "Dub",
+        "description": "Open-source Bitly Alternative with built-in analytics",
+        "githubRepo": "steven-tey/dub",
+        "websiteUrl": "https://dub.sh/",
+        "stars": "steven-tey/dub",
+        "iconPath": "/icons/oss-alt/dub.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Bloomberg",
+    "proprietaryUrl": "https://www.bloomberg.com/",
+    "category": "Financial Service",
+    "alternatives": [
+      {
+        "name": "OpenBB Terminal",
+        "description": "Investment research for everyone",
+        "githubRepo": "GamestonkTerminal/GamestonkTerminal",
+        "websiteUrl": "https://github.com/openbb-finance/OpenBBTerminal",
+        "stars": "GamestonkTerminal/GamestonkTerminal",
+        "iconPath": "/icons/oss-alt/openbb-terminal.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Bluesky",
+    "proprietaryUrl": null,
+    "category": "Blogging Platforms",
+    "alternatives": [
+      {
+        "name": "fx",
+        "description": "Micro-blog tool offering built-in syntax highlighting, mobile publishing and more (alternative to Twitter, Bluesky)",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/rikhuijzer/fx",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "bot",
+    "proprietaryUrl": null,
+    "category": "Communication - Custom Communication Systems",
+    "alternatives": [
+      {
+        "name": "Typebot",
+        "description": "Conversational app builder (alternative to Typeform and Landbot)",
+        "githubRepo": "baptisteArno/typebot.io",
+        "websiteUrl": "https://typebot.io",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/typebot.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Braze",
+    "proprietaryUrl": null,
+    "category": "Automation",
+    "alternatives": [
+      {
+        "name": "Dittofeed",
+        "description": "Omni-channel customer engagement and messaging automation platform (alternative to Braze, Customer.io, Iterable)",
+        "githubRepo": "dittofeed/dittofeed",
+        "websiteUrl": "https://www.dittofeed.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/dittofeed.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Buffer",
+    "proprietaryUrl": "https://buffer.com/",
+    "category": "Social Media",
+    "alternatives": [
+      {
+        "name": "Postiz",
+        "description": "Self-hosted social media scheduling tool",
+        "githubRepo": "gitroomhq/postiz-app",
+        "websiteUrl": "https://postiz.com",
+        "stars": "gitroomhq/postiz-app",
+        "iconPath": "/icons/oss-alt/postiz.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Calendly",
+    "proprietaryUrl": "https://calendly.com/",
+    "category": "Scheduling",
+    "alternatives": [
+      {
+        "name": "Cal.com",
+        "description": "Scheduling infrastructure, alternative to Calendly",
+        "githubRepo": "calendso/calendso",
+        "websiteUrl": "https://cal.com/",
+        "stars": "calendso/calendso",
+        "iconPath": "/icons/oss-alt/cal-com.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Canny",
+    "proprietaryUrl": null,
+    "category": "Polls and Events",
+    "alternatives": [
+      {
+        "name": "ClearFlask",
+        "description": "Community-feedback tool for managing incoming feedback and prioritizing a public roadmap (alternative to Canny, UserVoice, Upvoty)",
+        "githubRepo": "clearflask/clearflask",
+        "websiteUrl": "https://clearflask.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/clearflask.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Chargebee",
+    "proprietaryUrl": "https://www.chargebee.com/",
+    "category": "Financial Service",
+    "alternatives": [
+      {
+        "name": "Lago",
+        "description": "Open Source Billing API",
+        "githubRepo": "getlago/lago",
+        "websiteUrl": "https://www.getlago.com/",
+        "stars": "getlago/lago",
+        "iconPath": "/icons/oss-alt/lago.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "chat",
+    "proprietaryUrl": null,
+    "category": "Media Streaming - Video Streaming",
+    "alternatives": [
+      {
+        "name": "SyncTube",
+        "description": "Lightweight and very simple to setup CyTube alternative to watch videos with friends and chat",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/RblSb/SyncTube",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Checkly",
+    "proprietaryUrl": "https://www.checklyhq.com",
+    "category": "API Platform",
+    "alternatives": [
+      {
+        "name": "Step CI",
+        "description": "API Testing and Monitoring",
+        "githubRepo": "stepci/stepci",
+        "websiteUrl": "https://stepci.com/",
+        "stars": "stepci/stepci",
+        "iconPath": "/icons/oss-alt/step-ci.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Chromecast",
+    "proprietaryUrl": null,
+    "category": "Media Streaming - Multimedia Streaming",
+    "alternatives": [
+      {
+        "name": "NymphCast",
+        "description": "Turn your choice of Linux-capable hardware into an audio and video source for a television or powered speakers (alternative to Chromecast)",
+        "githubRepo": "MayaPosch/NymphCast",
+        "websiteUrl": "http://nyanko.ws/nymphcast.php",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/nymphcast.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Claude",
+    "proprietaryUrl": null,
+    "category": "Generative Artificial Intelligence (GenAI)",
+    "alternatives": [
+      {
+        "name": "LocalAI",
+        "description": "Run your AI models locally and generate images and audio (alternative to OpenAI and Claude)",
+        "githubRepo": "mudler/LocalAI",
+        "websiteUrl": "https://localai.io/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/localai.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Cloudflare Tunnel",
+    "proprietaryUrl": null,
+    "category": "Web Servers",
+    "alternatives": [
+      {
+        "name": "Pangolin",
+        "description": "Identity-aware tunneled reverse proxy with dashboard UI, access control, and WireGuard-based tunnels (alternative to Cloudflare Tunnel, Tailscale)",
+        "githubRepo": "fosrl/pangolin",
+        "websiteUrl": "https://digpangolin.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/pangolin.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Codespaces",
+    "proprietaryUrl": "https://github.com/features/codespaces",
+    "category": "Cloud Development Environment",
+    "alternatives": [
+      {
+        "name": "Gitpod",
+        "description": "Automated provisioning of cloud development environments with multiple git providers & IDEs",
+        "githubRepo": "gitpod-io/gitpod",
+        "websiteUrl": "https://gitpod.io",
+        "stars": "gitpod-io/gitpod",
+        "iconPath": "/icons/oss-alt/gitpod.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Common Room",
+    "proprietaryUrl": "https://www.commonroom.io/",
+    "category": "Community Platform",
+    "alternatives": [
+      {
+        "name": "crowd.dev",
+        "description": "Suite of community and data tools built to unlock community-led growth for your organization",
+        "githubRepo": "CrowdDotDev/crowd.dev",
+        "websiteUrl": "https://crowd.dev/",
+        "stars": "CrowdDotDev/crowd.dev",
+        "iconPath": "/icons/oss-alt/crowd-dev.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Commsor",
+    "proprietaryUrl": "https://www.commsor.com/",
+    "category": "Community Platform",
+    "alternatives": [
+      {
+        "name": "crowd.dev",
+        "description": "Suite of community and data tools built to unlock community-led growth for your organization",
+        "githubRepo": "CrowdDotDev/crowd.dev",
+        "websiteUrl": "https://crowd.dev/",
+        "stars": "CrowdDotDev/crowd.dev",
+        "iconPath": "/icons/oss-alt/crowd-dev.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Confluence",
+    "proprietaryUrl": null,
+    "category": "Wikis",
+    "alternatives": [
+      {
+        "name": "docmost Community Edition",
+        "description": "Collaborative wiki and documentation software (alternative to Confluence, Notion)",
+        "githubRepo": "docmost/docmost",
+        "websiteUrl": "https://docmost.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/docmost-community-edition.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Coscreen",
+    "proprietaryUrl": null,
+    "category": "Software Development - IDE & Tools",
+    "alternatives": [
+      {
+        "name": "Hopp",
+        "description": "Remote pair programming app with low-latency 4K screen sharing, drawing, and remote control, with clients for macOS and Windows (alternative to Tuple, Pop, Drovio, Coscreen)",
+        "githubRepo": "gethopp/hopp",
+        "websiteUrl": "https://gethopp.app",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/hopp.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Courier",
+    "proprietaryUrl": "https://www.courier.com/",
+    "category": "Communication",
+    "alternatives": [
+      {
+        "name": "Novu",
+        "description": "Components and APIs for email, sms, direct and push",
+        "githubRepo": "novuhq/novu",
+        "websiteUrl": "https://novu.co/",
+        "stars": "novuhq/novu",
+        "iconPath": "/icons/oss-alt/novu.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Customer",
+    "proprietaryUrl": null,
+    "category": "Automation",
+    "alternatives": [
+      {
+        "name": "Dittofeed",
+        "description": "Omni-channel customer engagement and messaging automation platform (alternative to Braze, Customer.io, Iterable)",
+        "githubRepo": "dittofeed/dittofeed",
+        "websiteUrl": "https://www.dittofeed.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/dittofeed.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "DataGrip",
+    "proprietaryUrl": null,
+    "category": "Database Management",
+    "alternatives": [
+      {
+        "name": "LibreDB Studio",
+        "description": "Browser-based SQL IDE for PostgreSQL, MySQL, Oracle, SQL Server, SQLite, MongoDB and Redis, with an optional AI assistant that writes SQL from natural language (alternative to DataGrip, DBeaver)",
+        "githubRepo": "libredb/libredb-studio",
+        "websiteUrl": "https://libredb.org",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/libredb-studio.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "DataStudio",
+    "proprietaryUrl": "https://datastudio.google.com/",
+    "category": "Business Intelligence",
+    "alternatives": [
+      {
+        "name": "Metabase",
+        "description": "Business intelligence software",
+        "githubRepo": "metabase/metabase",
+        "websiteUrl": "https://www.metabase.com/",
+        "stars": "metabase/metabase",
+        "iconPath": "/icons/oss-alt/metabase.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "DBeaver",
+    "proprietaryUrl": null,
+    "category": "Database Management",
+    "alternatives": [
+      {
+        "name": "LibreDB Studio",
+        "description": "Browser-based SQL IDE for PostgreSQL, MySQL, Oracle, SQL Server, SQLite, MongoDB and Redis, with an optional AI assistant that writes SQL from natural language (alternative to DataGrip, DBeaver)",
+        "githubRepo": "libredb/libredb-studio",
+        "websiteUrl": "https://libredb.org",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/libredb-studio.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Doodle",
+    "proprietaryUrl": null,
+    "category": "Booking and Scheduling",
+    "alternatives": [
+      {
+        "name": "Rallly",
+        "description": "Create polls to vote on dates and times (alternative to Doodle)",
+        "githubRepo": "lukevella/rallly",
+        "websiteUrl": "https://rallly.co",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/rallly.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Drovio",
+    "proprietaryUrl": null,
+    "category": "Software Development - IDE & Tools",
+    "alternatives": [
+      {
+        "name": "Hopp",
+        "description": "Remote pair programming app with low-latency 4K screen sharing, drawing, and remote control, with clients for macOS and Windows (alternative to Tuple, Pop, Drovio, Coscreen)",
+        "githubRepo": "gethopp/hopp",
+        "websiteUrl": "https://gethopp.app",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/hopp.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "eMastered",
+    "proprietaryUrl": null,
+    "category": "Automation",
+    "alternatives": [
+      {
+        "name": "Matchering",
+        "description": "Automated music mastering (alternative to LANDR, eMastered and MajorDecibel)",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/sergree/matchering",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Flickr",
+    "proprietaryUrl": null,
+    "category": "Photo Galleries",
+    "alternatives": [
+      {
+        "name": "Mediagoblin",
+        "description": "Media publishing platform that anyone can run (alternative to Flickr, YouTube, SoundCloud)",
+        "githubRepo": "https://git.savannah.gnu.org/cgit/mediagoblin.git/tree/",
+        "websiteUrl": "https://mediagoblin.org",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "FullStory",
+    "proprietaryUrl": "https://www.fullstory.com/",
+    "category": "Session replay software",
+    "alternatives": [
+      {
+        "name": "OpenReplay",
+        "description": "Session replay stack for developers",
+        "githubRepo": "openreplay/openreplay",
+        "websiteUrl": "https://openreplay.com/",
+        "stars": "openreplay/openreplay",
+        "iconPath": "/icons/oss-alt/openreplay.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "GameVault",
+    "proprietaryUrl": null,
+    "category": "Games - Administrative Utilities & Control Panels",
+    "alternatives": [
+      {
+        "name": "Drop",
+        "description": "Game distribution platform, designed for distributing and sharing DRM-free games efficiently (alternative to Steam, GameVault)",
+        "githubRepo": "Drop-OSS/drop",
+        "websiteUrl": "https://droposs.org",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/drop.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "GCP Cloud Asset Inventory",
+    "proprietaryUrl": "https://cloud.google.com/asset-inventory",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "CloudQuery",
+        "description": "Assess, audit, and evaluate the configurations of your cloud assets.",
+        "githubRepo": "cloudquery/cloudquery",
+        "websiteUrl": "https://cloudquery.io/",
+        "stars": "cloudquery/cloudquery",
+        "iconPath": "/icons/oss-alt/cloudquery.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "GitHub",
+    "proprietaryUrl": null,
+    "category": "Software Development - Project Management",
+    "alternatives": [
+      {
+        "name": "gitbucket",
+        "description": "Git platform powered with easy installation, high extensibility & GitHub API compatibility (alternative to GitHub)",
+        "githubRepo": "gitbucket/gitbucket",
+        "websiteUrl": "https://gitbucket.github.io/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/gitbucket.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "GitHub Dependabot",
+    "proprietaryUrl": "https://github.blog/2020-06-01-keep-all-your-packages-up-to-date-with-dependabot/",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "LunaTrace",
+        "description": "Dependency Vulnerability Scanner and SBOM Inventory",
+        "githubRepo": "lunasec-io/lunasec",
+        "websiteUrl": "https://www.lunasec.io/",
+        "stars": "lunasec-io/lunasec",
+        "iconPath": "/icons/oss-alt/lunatrace.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Gitter",
+    "proprietaryUrl": null,
+    "category": "Communication - Custom Communication Systems",
+    "alternatives": [
+      {
+        "name": "Rocket.Chat",
+        "description": "Communications platform that puts data protection first (alternative to Gitter.im and Slack)",
+        "githubRepo": "RocketChat/Rocket.Chat",
+        "websiteUrl": "https://rocket.chat/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/rocket-chat.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Google Forms",
+    "proprietaryUrl": "https://forms.google.com",
+    "category": "Form Building",
+    "alternatives": [
+      {
+        "name": "Formbricks",
+        "description": "Build forms and receive & manage submission data in one platform",
+        "githubRepo": "formbricks/formbricks",
+        "websiteUrl": "https://formbricks.com/",
+        "stars": "formbricks/formbricks",
+        "iconPath": "/icons/oss-alt/formbricks.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Google Reader",
+    "proprietaryUrl": null,
+    "category": "Feed Readers",
+    "alternatives": [
+      {
+        "name": "RSS Monster",
+        "description": "Easy to use web-based RSS aggregator and reader compatible with the Fever API (alternative to Google Reader)",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/pietheinstrengholt/rssmonster",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Google Timeline a",
+    "proprietaryUrl": null,
+    "category": "Maps and Global Positioning System (GPS)",
+    "alternatives": [
+      {
+        "name": "Dawarich",
+        "description": "Visualize your location history, track your movements, and analyze your travel patterns with complete privacy and control (alternative to Google Timeline a.k.a. Google Location History)",
+        "githubRepo": "Freika/dawarich",
+        "websiteUrl": "https://dawarich.app/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/dawarich.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "GreyNoise",
+    "proprietaryUrl": "https://www.greynoise.io/",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "CrowdSec",
+        "description": "Collaborative IPS able to analyze visitor behavior and to provide an adapted response to all kinds of attacks.",
+        "githubRepo": "crowdsecurity/crowdsec",
+        "websiteUrl": "http://crowdsec.net/",
+        "stars": "crowdsecurity/crowdsec",
+        "iconPath": "/icons/oss-alt/crowdsec.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Heap",
+    "proprietaryUrl": null,
+    "category": "Analytics",
+    "alternatives": [
+      {
+        "name": "PostHog",
+        "description": "Product analytics, session recording, feature flagging and a/b testing that you can self-host (alternative to Mixpanel, Amplitude, Heap, HotJar, Optimizely)",
+        "githubRepo": "posthog/posthog",
+        "websiteUrl": "https://posthog.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/posthog.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Height",
+    "proprietaryUrl": "https://height.app/",
+    "category": "Project Management",
+    "alternatives": [
+      {
+        "name": "Plane",
+        "description": "Alternative to Linear, JIRA, Trello and Height",
+        "githubRepo": "makeplane/plane",
+        "websiteUrl": "https://plane.so/",
+        "stars": "makeplane/plane",
+        "iconPath": "/icons/oss-alt/plane.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Help Scout",
+    "proprietaryUrl": null,
+    "category": "Ticketing",
+    "alternatives": [
+      {
+        "name": "FreeScout",
+        "description": "Email-based customer support application, help desk and shared mailbox (alternative to Zendesk and Help Scout)",
+        "githubRepo": "freescout-help-desk/freescout",
+        "websiteUrl": "https://freescout.net/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/freescout.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Hootsuite",
+    "proprietaryUrl": "https://hootsuite.com/",
+    "category": "Social Media",
+    "alternatives": [
+      {
+        "name": "Postiz",
+        "description": "Self-hosted social media scheduling tool",
+        "githubRepo": "gitroomhq/postiz-app",
+        "websiteUrl": "https://postiz.com",
+        "stars": "gitroomhq/postiz-app",
+        "iconPath": "/icons/oss-alt/postiz.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "HotJar",
+    "proprietaryUrl": null,
+    "category": "Analytics",
+    "alternatives": [
+      {
+        "name": "PostHog",
+        "description": "Product analytics, session recording, feature flagging and a/b testing that you can self-host (alternative to Mixpanel, Amplitude, Heap, HotJar, Optimizely)",
+        "githubRepo": "posthog/posthog",
+        "websiteUrl": "https://posthog.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/posthog.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Instagram",
+    "proprietaryUrl": null,
+    "category": "Communication - Social Networks and Forums",
+    "alternatives": [
+      {
+        "name": "PixelFed",
+        "description": "Ethical photo sharing platform, powered by ActivityPub federation (alternative to Instagram)",
+        "githubRepo": "pixelfed/pixelfed",
+        "websiteUrl": "https://pixelfed.social",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/pixelfed.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Integromat",
+    "proprietaryUrl": "https://www.integromat.com/",
+    "category": "Workflow automation",
+    "alternatives": [
+      {
+        "name": "Pipedream",
+        "description": "Workflow automation and API integration platform",
+        "githubRepo": "PipedreamHQ/pipedream",
+        "websiteUrl": "https://pipedream.com/",
+        "stars": "PipedreamHQ/pipedream",
+        "iconPath": "/icons/oss-alt/pipedream.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Kahoot",
+    "proprietaryUrl": null,
+    "category": "Games",
+    "alternatives": [
+      {
+        "name": "Razzia",
+        "description": "Quiz game platform, designed for smaller self-hosted events (alternative to Kahoot!)",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/Ralex91/Razzia",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Knock",
+    "proprietaryUrl": "https://knock.app/",
+    "category": "Communication",
+    "alternatives": [
+      {
+        "name": "Novu",
+        "description": "Components and APIs for email, sms, direct and push",
+        "githubRepo": "novuhq/novu",
+        "websiteUrl": "https://novu.co/",
+        "stars": "novuhq/novu",
+        "iconPath": "/icons/oss-alt/novu.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "L",
+    "proprietaryUrl": null,
+    "category": "Communication - Custom Communication Systems",
+    "alternatives": [
+      {
+        "name": "Typebot",
+        "description": "Conversational app builder (alternative to Typeform and Landbot)",
+        "githubRepo": "baptisteArno/typebot.io",
+        "websiteUrl": "https://typebot.io",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/typebot.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Landingfolio",
+    "proprietaryUrl": "https://www.landingfolio.com/",
+    "category": "Design",
+    "alternatives": [
+      {
+        "name": "21st.dev",
+        "description": "The NPM for Design Engineers",
+        "githubRepo": "rorkai/21st",
+        "websiteUrl": "https://21st.dev/",
+        "stars": "rorkai/21st",
+        "iconPath": "/icons/oss-alt/21st-dev.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "LANDR",
+    "proprietaryUrl": null,
+    "category": "Automation",
+    "alternatives": [
+      {
+        "name": "Matchering",
+        "description": "Automated music mastering (alternative to LANDR, eMastered and MajorDecibel)",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/sergree/matchering",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "LogRocket",
+    "proprietaryUrl": "https://logrocket.com/",
+    "category": "Session replay software",
+    "alternatives": [
+      {
+        "name": "OpenReplay",
+        "description": "Session replay stack for developers",
+        "githubRepo": "openreplay/openreplay",
+        "websiteUrl": "https://openreplay.com/",
+        "stars": "openreplay/openreplay",
+        "iconPath": "/icons/oss-alt/openreplay.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "MagicBell",
+    "proprietaryUrl": "https://www.magicbell.com/",
+    "category": "Communication",
+    "alternatives": [
+      {
+        "name": "Novu",
+        "description": "Components and APIs for email, sms, direct and push",
+        "githubRepo": "novuhq/novu",
+        "websiteUrl": "https://novu.co/",
+        "stars": "novuhq/novu",
+        "iconPath": "/icons/oss-alt/novu.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Mailchimp",
+    "proprietaryUrl": "https://mailchimp.com",
+    "category": "Email marketing",
+    "alternatives": [
+      {
+        "name": "Keila",
+        "description": "Email newsletter tool",
+        "githubRepo": "pentacent/keila",
+        "websiteUrl": "https://www.keila.io/",
+        "stars": "pentacent/keila",
+        "iconPath": "/icons/oss-alt/keila.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "mainstream cloud storage providers",
+    "proprietaryUrl": null,
+    "category": "File Transfer & Synchronization",
+    "alternatives": [
+      {
+        "name": "Pydio",
+        "description": "Turn any web server into a powerful file management system and an alternative to mainstream cloud storage providers",
+        "githubRepo": "pydio/cells",
+        "websiteUrl": "https://pydio.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/pydio.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "MajorDecibel",
+    "proprietaryUrl": null,
+    "category": "Automation",
+    "alternatives": [
+      {
+        "name": "Matchering",
+        "description": "Automated music mastering (alternative to LANDR, eMastered and MajorDecibel)",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/sergree/matchering",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Manylink",
+    "proprietaryUrl": null,
+    "category": "Personal Dashboards",
+    "alternatives": [
+      {
+        "name": "LinkStack",
+        "description": "Link all your social media platforms easily accessible on one page, customizable through an intuitive, easy to use user/admin interface (alternative to Linktree and Manylink)",
+        "githubRepo": "LinkStackOrg/LinkStack",
+        "websiteUrl": "https://linkstack.org/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/linkstack.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Medium",
+    "proprietaryUrl": "https://www.medium.com/",
+    "category": "CMS",
+    "alternatives": [
+      {
+        "name": "Ghost",
+        "description": "Headless Node.js publishing platform",
+        "githubRepo": "tryghost/ghost",
+        "websiteUrl": "https://ghost.org/",
+        "stars": "tryghost/ghost",
+        "iconPath": "/icons/oss-alt/ghost.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Mendix",
+    "proprietaryUrl": null,
+    "category": "Software Development - Low Code",
+    "alternatives": [
+      {
+        "name": "ToolJet",
+        "description": "Low-code framework to build & deploy internal tools with minimal engineering effort (alternative to Retool and Mendix)",
+        "githubRepo": "ToolJet/ToolJet",
+        "websiteUrl": "https://tooljet.io/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/tooljet.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Mentimeter",
+    "proprietaryUrl": null,
+    "category": "Polls and Events",
+    "alternatives": [
+      {
+        "name": "Claper",
+        "description": "The ultimate tool to interact with your audience (alternative to Slido, AhaSlides and Mentimeter)",
+        "githubRepo": "ClaperCo/Claper",
+        "websiteUrl": "https://claper.co/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/claper.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Microsoft Dynamics",
+    "proprietaryUrl": "https://dynamics.microsoft.com/",
+    "category": "ERP",
+    "alternatives": [
+      {
+        "name": "DoliCloud",
+        "description": "Business management suite (ERP and CRM)",
+        "githubRepo": "Dolibarr/dolibarr",
+        "websiteUrl": "https://dolicloud.com",
+        "stars": "Dolibarr/dolibarr",
+        "iconPath": "/icons/oss-alt/dolicloud.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Miro",
+    "proprietaryUrl": null,
+    "category": "Knowledge Management Tools",
+    "alternatives": [
+      {
+        "name": "AFFiNE Community Edition",
+        "description": "Next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, customizable and ready to use (alternative to Notion and Miro)",
+        "githubRepo": "toeverything/AFFiNE",
+        "websiteUrl": "https://affine.pro/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/affine-community-edition.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Mode Analytics",
+    "proprietaryUrl": "https://mode.com/",
+    "category": "Business Intelligence",
+    "alternatives": [
+      {
+        "name": "Preset",
+        "description": "Modern BI platform powered by Apache Superset",
+        "githubRepo": "apache/superset",
+        "websiteUrl": "https://www.preset.io",
+        "stars": "apache/superset",
+        "iconPath": "/icons/oss-alt/preset.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Motion",
+    "proprietaryUrl": null,
+    "category": "Software Development - Project Management",
+    "alternatives": [
+      {
+        "name": "Huly",
+        "description": "All-in-one project management platform (alternative to Linear, Jira, Slack, Notion, Motion)",
+        "githubRepo": "hcengineering/platform",
+        "websiteUrl": "https://huly.io",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/huly.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Newman",
+    "proprietaryUrl": "https://learning.postman.com/docs/running-collections/using-newman-cli/command-line-integration-with-newman/",
+    "category": "API Platform",
+    "alternatives": [
+      {
+        "name": "Keploy",
+        "description": "e2e Testing and Data Mocking",
+        "githubRepo": "keploy/keploy",
+        "websiteUrl": "https://keploy.io/",
+        "stars": "keploy/keploy",
+        "iconPath": "/icons/oss-alt/keploy.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Nextcloud",
+    "proprietaryUrl": null,
+    "category": "File Transfer & Synchronization",
+    "alternatives": [
+      {
+        "name": "bewCloud",
+        "description": "File sharing + sync, notes, and photos (alternative to Nextcloud and ownCloud's RSS reader)",
+        "githubRepo": "bewcloud/bewcloud",
+        "websiteUrl": "https://bewcloud.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/bewcloud.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "NextDNS",
+    "proprietaryUrl": null,
+    "category": "DNS",
+    "alternatives": [
+      {
+        "name": "Numa",
+        "description": "Ad-blocking DNS resolver with DNSSEC-validating recursive resolution, DoH/DoT/Oblivious DoH, ephemeral overrides, and local service domains, in a single Rust binary (alternative to Pi-hole, AdGuard Home, NextDNS)",
+        "githubRepo": "razvandimescu/numa",
+        "websiteUrl": "https://numa.rs/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/numa.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "OpenAI",
+    "proprietaryUrl": null,
+    "category": "Generative Artificial Intelligence (GenAI)",
+    "alternatives": [
+      {
+        "name": "LocalAI",
+        "description": "Run your AI models locally and generate images and audio (alternative to OpenAI and Claude)",
+        "githubRepo": "mudler/LocalAI",
+        "websiteUrl": "https://localai.io/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/localai.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "OpenVPN Access Server",
+    "proprietaryUrl": "https://openvpn.net/access-server/",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "Firezone",
+        "description": "VPN Server & Firewall for teams",
+        "githubRepo": "firezone/firezone",
+        "websiteUrl": "https://www.firez.one/",
+        "stars": "firezone/firezone",
+        "iconPath": "/icons/oss-alt/firezone.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Optimizely",
+    "proprietaryUrl": null,
+    "category": "Analytics",
+    "alternatives": [
+      {
+        "name": "PostHog",
+        "description": "Product analytics, session recording, feature flagging and a/b testing that you can self-host (alternative to Mixpanel, Amplitude, Heap, HotJar, Optimizely)",
+        "githubRepo": "posthog/posthog",
+        "websiteUrl": "https://posthog.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/posthog.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Oracle Fusion ERP Cloud",
+    "proprietaryUrl": "https://www.oracle.com/erp",
+    "category": "ERP",
+    "alternatives": [
+      {
+        "name": "DoliCloud",
+        "description": "Business management suite (ERP and CRM)",
+        "githubRepo": "Dolibarr/dolibarr",
+        "websiteUrl": "https://dolicloud.com",
+        "stars": "Dolibarr/dolibarr",
+        "iconPath": "/icons/oss-alt/dolicloud.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Oray",
+    "proprietaryUrl": "https://www.oray.com",
+    "category": "VPN as a Service",
+    "alternatives": [
+      {
+        "name": "OmniEdge",
+        "description": "No-code P2P layer-2 mesh VPN for enterprise with zero config",
+        "githubRepo": "omniedgeio/omniedge",
+        "websiteUrl": "https://omniedge.io/",
+        "stars": "omniedgeio/omniedge",
+        "iconPath": "/icons/oss-alt/omniedge.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Orbit",
+    "proprietaryUrl": "https://orbit.love/",
+    "category": "Community Platform",
+    "alternatives": [
+      {
+        "name": "crowd.dev",
+        "description": "Suite of community and data tools built to unlock community-led growth for your organization",
+        "githubRepo": "CrowdDotDev/crowd.dev",
+        "websiteUrl": "https://crowd.dev/",
+        "stars": "CrowdDotDev/crowd.dev",
+        "iconPath": "/icons/oss-alt/crowd-dev.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Outlier",
+    "proprietaryUrl": "https://outlier.ai/",
+    "category": "Observability and monitoring",
+    "alternatives": [
+      {
+        "name": "Chaos Genius",
+        "description": "ML powered analytics engine for outlier/anomaly detection and root cause analysis",
+        "githubRepo": "chaos-genius/chaos_genius",
+        "websiteUrl": "https://www.chaosgenius.io/",
+        "stars": "chaos-genius/chaos_genius",
+        "iconPath": "/icons/oss-alt/chaos-genius.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "ownCloud's RSS reader",
+    "proprietaryUrl": null,
+    "category": "File Transfer & Synchronization",
+    "alternatives": [
+      {
+        "name": "bewCloud",
+        "description": "File sharing + sync, notes, and photos (alternative to Nextcloud and ownCloud's RSS reader)",
+        "githubRepo": "bewcloud/bewcloud",
+        "websiteUrl": "https://bewcloud.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/bewcloud.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Palo Alto Prisma",
+    "proprietaryUrl": "https://www.paloaltonetworks.com/prisma/cloud",
+    "category": "Cloud-Native Application Protection Platform",
+    "alternatives": [
+      {
+        "name": "Deepfence ThreatMapper",
+        "description": "Apache v2, powerful runtime vulnerability and compliance scanner for kubernetes, virtual machines, cloud and serverless.",
+        "githubRepo": "deepfence/ThreatMapper",
+        "websiteUrl": "https://github.com/deepfence/ThreatMapper",
+        "stars": "deepfence/ThreatMapper",
+        "iconPath": "/icons/oss-alt/deepfence-threatmapper.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Perplexity AI",
+    "proprietaryUrl": null,
+    "category": "Generative Artificial Intelligence (GenAI)",
+    "alternatives": [
+      {
+        "name": "Vane",
+        "description": "AI-powered search engine (alternative to Perplexity AI)",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/ItzCrazyKns/Vane",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Plausible",
+    "proprietaryUrl": null,
+    "category": "Analytics",
+    "alternatives": [
+      {
+        "name": "HitKeep",
+        "description": "Privacy-first web analytics with goals, funnels, ecommerce tracking, and team management in a single binary with embedded DuckDB (alternative to Google Analytics, Plausible, Umami)",
+        "githubRepo": "pascalebeier/hitkeep",
+        "websiteUrl": "https://hitkeep.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/hitkeep.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Plextrac",
+    "proprietaryUrl": "https://plextrac.com//",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "Faraday",
+        "description": "Open Source Vulnerability Management and Orchestration Platform",
+        "githubRepo": "infobyte/faraday",
+        "websiteUrl": "https://faradaysec.com",
+        "stars": "infobyte/faraday",
+        "iconPath": "/icons/oss-alt/faraday.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Pop",
+    "proprietaryUrl": null,
+    "category": "Software Development - IDE & Tools",
+    "alternatives": [
+      {
+        "name": "Hopp",
+        "description": "Remote pair programming app with low-latency 4K screen sharing, drawing, and remote control, with clients for macOS and Windows (alternative to Tuple, Pop, Drovio, Coscreen)",
+        "githubRepo": "gethopp/hopp",
+        "websiteUrl": "https://gethopp.app",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/hopp.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Power BI",
+    "proprietaryUrl": "https://powerbi.microsoft.com/",
+    "category": "Business Intelligence",
+    "alternatives": [
+      {
+        "name": "Metabase",
+        "description": "Business intelligence software",
+        "githubRepo": "metabase/metabase",
+        "websiteUrl": "https://www.metabase.com/",
+        "stars": "metabase/metabase",
+        "iconPath": "/icons/oss-alt/metabase.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "PowerBI",
+    "proprietaryUrl": "https://powerbi.microsoft.com/",
+    "category": "Business Intelligence",
+    "alternatives": [
+      {
+        "name": "Preset",
+        "description": "Modern BI platform powered by Apache Superset",
+        "githubRepo": "apache/superset",
+        "websiteUrl": "https://www.preset.io",
+        "stars": "apache/superset",
+        "iconPath": "/icons/oss-alt/preset.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "PushBullet",
+    "proprietaryUrl": null,
+    "category": "Communication - Custom Communication Systems",
+    "alternatives": [
+      {
+        "name": "Gotify",
+        "description": "Notification server with Android and CLI clients (alternative to PushBullet)",
+        "githubRepo": "gotify/server",
+        "websiteUrl": "https://gotify.net/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/gotify.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Pusher",
+    "proprietaryUrl": "https://pusher.com/",
+    "category": "Webhooks",
+    "alternatives": [
+      {
+        "name": "Svix",
+        "description": "Webhooks as a Service",
+        "githubRepo": "svix/svix-webhooks",
+        "websiteUrl": "https://www.svix.com/",
+        "stars": "Svix/svix-webhooks",
+        "iconPath": "/icons/oss-alt/svix.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "QnA Maker",
+    "proprietaryUrl": "https://www.qnamaker.ai/",
+    "category": "Enterprise Search",
+    "alternatives": [
+      {
+        "name": "deepset",
+        "description": "NLP platform to build enterprise-grade semantic search",
+        "githubRepo": "deepset-ai/haystack",
+        "websiteUrl": "https://www.deepset.ai/",
+        "stars": "deepset-ai/haystack",
+        "iconPath": "/icons/oss-alt/deepset.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Qualtrics",
+    "proprietaryUrl": "https://www.qualtrics.com/",
+    "category": "Surveys",
+    "alternatives": [
+      {
+        "name": "LimeSurvey",
+        "description": "Online survey platform",
+        "githubRepo": "LimeSurvey/LimeSurvey",
+        "websiteUrl": "https://www.limesurvey.org/",
+        "stars": "LimeSurvey/LimeSurvey",
+        "iconPath": "/icons/oss-alt/limesurvey.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "React Hook Form",
+    "proprietaryUrl": "https://react-hook-form.com/",
+    "category": "Form Building",
+    "alternatives": [
+      {
+        "name": "Formbricks",
+        "description": "Build forms and receive & manage submission data in one platform",
+        "githubRepo": "formbricks/formbricks",
+        "websiteUrl": "https://formbricks.com/",
+        "stars": "formbricks/formbricks",
+        "iconPath": "/icons/oss-alt/formbricks.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Real-Debrid",
+    "proprietaryUrl": null,
+    "category": "Media Streaming - Video Streaming",
+    "alternatives": [
+      {
+        "name": "Tiramisu",
+        "description": "BitTorrent engine with a FUSE virtual filesystem that streams torrents live to Plex/Jellyfin without downloading (alternative to Real-Debrid)",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/MrRobotoGit/tiramisu",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "SAP Business One",
+    "proprietaryUrl": "https://www.sap.com/products/business-one.html",
+    "category": "ERP",
+    "alternatives": [
+      {
+        "name": "ERPNext",
+        "description": "Agile, modern, module based Business management suite",
+        "githubRepo": "frappe/erpnext",
+        "websiteUrl": "https://erpnext.com",
+        "stars": "frappe/erpnext",
+        "iconPath": "/icons/oss-alt/erpnext.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Sendinblue",
+    "proprietaryUrl": "https://www.sendinblue.com",
+    "category": "Email marketing",
+    "alternatives": [
+      {
+        "name": "Keila",
+        "description": "Email newsletter tool",
+        "githubRepo": "pentacent/keila",
+        "websiteUrl": "https://www.keila.io/",
+        "stars": "pentacent/keila",
+        "iconPath": "/icons/oss-alt/keila.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Shogun",
+    "proprietaryUrl": "https://getshogun.com/",
+    "category": "E-commerce",
+    "alternatives": [
+      {
+        "name": "Vue Storefront",
+        "description": "Frontend for e-commerce platform",
+        "githubRepo": "vuestorefront/vue-storefront",
+        "websiteUrl": "https://www.vuestorefront.io/",
+        "stars": "vuestorefront/vue-storefront",
+        "iconPath": "/icons/oss-alt/vue-storefront.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Sisu Data",
+    "proprietaryUrl": "https://sisudata.com/",
+    "category": "Observability and monitoring",
+    "alternatives": [
+      {
+        "name": "Chaos Genius",
+        "description": "ML powered analytics engine for outlier/anomaly detection and root cause analysis",
+        "githubRepo": "chaos-genius/chaos_genius",
+        "websiteUrl": "https://www.chaosgenius.io/",
+        "stars": "chaos-genius/chaos_genius",
+        "iconPath": "/icons/oss-alt/chaos-genius.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Slido",
+    "proprietaryUrl": null,
+    "category": "Polls and Events",
+    "alternatives": [
+      {
+        "name": "Claper",
+        "description": "The ultimate tool to interact with your audience (alternative to Slido, AhaSlides and Mentimeter)",
+        "githubRepo": "ClaperCo/Claper",
+        "websiteUrl": "https://claper.co/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/claper.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Smartbear",
+    "proprietaryUrl": "https://smartbear.com/",
+    "category": "API Platform",
+    "alternatives": [
+      {
+        "name": "Keploy",
+        "description": "e2e Testing and Data Mocking",
+        "githubRepo": "keploy/keploy",
+        "websiteUrl": "https://keploy.io/",
+        "stars": "keploy/keploy",
+        "iconPath": "/icons/oss-alt/keploy.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Snowflake",
+    "proprietaryUrl": "https://www.snowflake.com",
+    "category": "Cloud Data Warehouse",
+    "alternatives": [
+      {
+        "name": "Databend",
+        "description": "Elastic and Workload-Aware Modern Cloud Data Warehouse",
+        "githubRepo": "datafuselabs/databend",
+        "websiteUrl": "https://databend.rs",
+        "stars": "datafuselabs/databend",
+        "iconPath": "/icons/oss-alt/databend.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Snyk.io",
+    "proprietaryUrl": "https://snyk.io/",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "LunaTrace",
+        "description": "Dependency Vulnerability Scanner and SBOM Inventory",
+        "githubRepo": "lunasec-io/lunasec",
+        "websiteUrl": "https://www.lunasec.io/",
+        "stars": "lunasec-io/lunasec",
+        "iconPath": "/icons/oss-alt/lunatrace.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "SonaType Nexus",
+    "proprietaryUrl": "https://www.sonatype.com/products/vulnerability-scanner",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "LunaTrace",
+        "description": "Dependency Vulnerability Scanner and SBOM Inventory",
+        "githubRepo": "lunasec-io/lunasec",
+        "websiteUrl": "https://www.lunasec.io/",
+        "stars": "lunasec-io/lunasec",
+        "iconPath": "/icons/oss-alt/lunatrace.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "SoundCloud",
+    "proprietaryUrl": null,
+    "category": "Photo Galleries",
+    "alternatives": [
+      {
+        "name": "Mediagoblin",
+        "description": "Media publishing platform that anyone can run (alternative to Flickr, YouTube, SoundCloud)",
+        "githubRepo": "https://git.savannah.gnu.org/cgit/mediagoblin.git/tree/",
+        "websiteUrl": "https://mediagoblin.org",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "sshd",
+    "proprietaryUrl": null,
+    "category": "Remote Access",
+    "alternatives": [
+      {
+        "name": "ShellHub",
+        "description": "Modern SSH server for remotely accessing linux devices via command line (using any SSH client) or web-based user interface (alternative to sshd)",
+        "githubRepo": "shellhub-io/shellhub",
+        "websiteUrl": "https://www.shellhub.io",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/shellhub.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Steam",
+    "proprietaryUrl": null,
+    "category": "Games - Administrative Utilities & Control Panels",
+    "alternatives": [
+      {
+        "name": "Drop",
+        "description": "Game distribution platform, designed for distributing and sharing DRM-free games efficiently (alternative to Steam, GameVault)",
+        "githubRepo": "Drop-OSS/drop",
+        "websiteUrl": "https://droposs.org",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/drop.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "stream video",
+    "proprietaryUrl": null,
+    "category": "Media Streaming - Multimedia Streaming",
+    "alternatives": [
+      {
+        "name": "cmyflix",
+        "description": "Minimalist Plex/Jellyfin alternative to stream video",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/farfalleflickan/cmyflix",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Stripe Billing",
+    "proprietaryUrl": "https://stripe.com/billing",
+    "category": "Financial Service",
+    "alternatives": [
+      {
+        "name": "Lago",
+        "description": "Open Source Billing API",
+        "githubRepo": "getlago/lago",
+        "websiteUrl": "https://www.getlago.com/",
+        "stars": "getlago/lago",
+        "iconPath": "/icons/oss-alt/lago.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Substack",
+    "proprietaryUrl": "https://substack.com/",
+    "category": "CMS",
+    "alternatives": [
+      {
+        "name": "Ghost",
+        "description": "Headless Node.js publishing platform",
+        "githubRepo": "tryghost/ghost",
+        "websiteUrl": "https://ghost.org/",
+        "stars": "tryghost/ghost",
+        "iconPath": "/icons/oss-alt/ghost.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "SurveyMonkey",
+    "proprietaryUrl": "https://www.surveymonkey.com/",
+    "category": "Surveys",
+    "alternatives": [
+      {
+        "name": "LimeSurvey",
+        "description": "Online survey platform",
+        "githubRepo": "LimeSurvey/LimeSurvey",
+        "websiteUrl": "https://www.limesurvey.org/",
+        "stars": "LimeSurvey/LimeSurvey",
+        "iconPath": "/icons/oss-alt/limesurvey.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Tawk",
+    "proprietaryUrl": null,
+    "category": "Communication - Custom Communication Systems",
+    "alternatives": [
+      {
+        "name": "Tiledesk",
+        "description": "All-in-one customer engagement platform from lead-gen to post-sales, from WhatsApp to your website. With omni-channel live agents and AI-powered chatbots (alternative to Intercom, Zendesk, Tawk.to and Tidio)",
+        "githubRepo": "Tiledesk/tiledesk",
+        "websiteUrl": "https://tiledesk.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/tiledesk.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "TeamViewer",
+    "proprietaryUrl": "https://teamviewer.com",
+    "category": "Remote Desktop Application",
+    "alternatives": [
+      {
+        "name": "RustDesk",
+        "description": "Open source virtual / remote desktop infrastructure for everyone",
+        "githubRepo": "rustdesk/rustdesk",
+        "websiteUrl": "https://rustdesk.com/",
+        "stars": "rustdesk/rustdesk",
+        "iconPath": "/icons/oss-alt/rustdesk.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Tecton",
+    "proprietaryUrl": "https://www.tecton.ai/",
+    "category": "ML Ops",
+    "alternatives": [
+      {
+        "name": "Metarank",
+        "description": "AutoML style personalized ranking",
+        "githubRepo": "metarank/metarank",
+        "websiteUrl": "https://metarank.ai",
+        "stars": "metarank/metarank",
+        "iconPath": "/icons/oss-alt/metarank.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Telegram",
+    "proprietaryUrl": "https://www.telegram.org/",
+    "category": "Messaging",
+    "alternatives": [
+      {
+        "name": "Tinode",
+        "description": "General instant messaging",
+        "githubRepo": "tinode/chat",
+        "websiteUrl": "https://tinode.co/",
+        "stars": "tinode/chat",
+        "iconPath": "/icons/oss-alt/tinode.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Tenable Nessus",
+    "proprietaryUrl": "https://www.tenable.com/products/nessus",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "Nuclei",
+        "description": "Vulnerability scanner based on simple YAML based DSL",
+        "githubRepo": "projectdiscovery/nuclei",
+        "websiteUrl": "https://nuclei.projectdiscovery.io/",
+        "stars": "projectdiscovery/nuclei",
+        "iconPath": "/icons/oss-alt/nuclei.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "TickTick",
+    "proprietaryUrl": null,
+    "category": "Task Management & To-do Lists",
+    "alternatives": [
+      {
+        "name": "Will Be Done",
+        "description": "Offline-first task manager with weekly planning, project boards, real-time sync, Vim keybindings, desktop quick add, and import from popular task managers (alternative to TickTick, Todoist)",
+        "githubRepo": "will-be-done/will-be-done",
+        "websiteUrl": "https://will-be-done.app/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/will-be-done.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Tray",
+    "proprietaryUrl": "https://tray.io/",
+    "category": "Workflow automation",
+    "alternatives": [
+      {
+        "name": "Activepieces",
+        "description": "No-code business automation tool",
+        "githubRepo": "activepieces/activepieces",
+        "websiteUrl": "https://www.activepieces.com",
+        "stars": "activepieces/activepieces",
+        "iconPath": "/icons/oss-alt/activepieces.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Tuple",
+    "proprietaryUrl": null,
+    "category": "Software Development - IDE & Tools",
+    "alternatives": [
+      {
+        "name": "Hopp",
+        "description": "Remote pair programming app with low-latency 4K screen sharing, drawing, and remote control, with clients for macOS and Windows (alternative to Tuple, Pop, Drovio, Coscreen)",
+        "githubRepo": "gethopp/hopp",
+        "websiteUrl": "https://gethopp.app",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/hopp.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Twitch",
+    "proprietaryUrl": "https://www.twitch.tv/",
+    "category": "Streaming",
+    "alternatives": [
+      {
+        "name": "Glimesh",
+        "description": "Live streaming platform",
+        "githubRepo": "glimesh/glimesh.tv",
+        "websiteUrl": "https://glimesh.tv/",
+        "stars": "glimesh/glimesh.tv",
+        "iconPath": "/icons/oss-alt/glimesh.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Twitter",
+    "proprietaryUrl": null,
+    "category": "Blogging Platforms",
+    "alternatives": [
+      {
+        "name": "fx",
+        "description": "Micro-blog tool offering built-in syntax highlighting, mobile publishing and more (alternative to Twitter, Bluesky)",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/rikhuijzer/fx",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "UiPath",
+    "proprietaryUrl": "https://www.uipath.com/",
+    "category": "Robotic Process Automation (RPA)",
+    "alternatives": [
+      {
+        "name": "RoboCorp",
+        "description": "Set of tooling that allows to create automation packages",
+        "githubRepo": "robocorp/rcc",
+        "websiteUrl": "https://robocorp.com/",
+        "stars": "robocorp/rcc",
+        "iconPath": "/icons/oss-alt/robocorp.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Umami",
+    "proprietaryUrl": null,
+    "category": "Analytics",
+    "alternatives": [
+      {
+        "name": "HitKeep",
+        "description": "Privacy-first web analytics with goals, funnels, ecommerce tracking, and team management in a single binary with embedded DuckDB (alternative to Google Analytics, Plausible, Umami)",
+        "githubRepo": "pascalebeier/hitkeep",
+        "websiteUrl": "https://hitkeep.com/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/hitkeep.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Upvoty",
+    "proprietaryUrl": null,
+    "category": "Polls and Events",
+    "alternatives": [
+      {
+        "name": "ClearFlask",
+        "description": "Community-feedback tool for managing incoming feedback and prioritizing a public roadmap (alternative to Canny, UserVoice, Upvoty)",
+        "githubRepo": "clearflask/clearflask",
+        "websiteUrl": "https://clearflask.com",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/clearflask.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Vulcan",
+    "proprietaryUrl": "https://vulcan.io/",
+    "category": "Cybersecurity",
+    "alternatives": [
+      {
+        "name": "Faraday",
+        "description": "Open Source Vulnerability Management and Orchestration Platform",
+        "githubRepo": "infobyte/faraday",
+        "websiteUrl": "https://faradaysec.com",
+        "stars": "infobyte/faraday",
+        "iconPath": "/icons/oss-alt/faraday.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "WakaTime",
+    "proprietaryUrl": null,
+    "category": "Time Tracking",
+    "alternatives": [
+      {
+        "name": "Ziit",
+        "description": "The Swiss army knife of code time tracking (alternative to WakaTime)",
+        "githubRepo": "0pandadev/ziit",
+        "websiteUrl": "https://ziit.app",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/ziit.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "watch videos with friends",
+    "proprietaryUrl": null,
+    "category": "Media Streaming - Video Streaming",
+    "alternatives": [
+      {
+        "name": "SyncTube",
+        "description": "Lightweight and very simple to setup CyTube alternative to watch videos with friends and chat",
+        "githubRepo": null,
+        "websiteUrl": "https://github.com/RblSb/SyncTube",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Wayback Machine",
+    "proprietaryUrl": null,
+    "category": "Archiving and Digital Preservation (DP)",
+    "alternatives": [
+      {
+        "name": "ArchiveBox",
+        "description": "Create HTML & screenshot archives of sites from your bookmarks, browsing history, RSS feeds, or other sources (alternative to Wayback Machine)",
+        "githubRepo": "ArchiveBox/ArchiveBox",
+        "websiteUrl": "https://archivebox.io/",
+        "stars": null,
+        "iconPath": "/icons/oss-alt/archivebox.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "WhatsApp",
+    "proprietaryUrl": "https://www.whatsapp.com/",
+    "category": "Messaging",
+    "alternatives": [
+      {
+        "name": "Tinode",
+        "description": "General instant messaging",
+        "githubRepo": "tinode/chat",
+        "websiteUrl": "https://tinode.co/",
+        "stars": "tinode/chat",
+        "iconPath": "/icons/oss-alt/tinode.png"
+      }
+    ]
+  },
+  {
+    "proprietaryName": "YouTube",
+    "proprietaryUrl": null,
+    "category": "Photo Galleries",
+    "alternatives": [
+      {
+        "name": "Mediagoblin",
+        "description": "Media publishing platform that anyone can run (alternative to Flickr, YouTube, SoundCloud)",
+        "githubRepo": "https://git.savannah.gnu.org/cgit/mediagoblin.git/tree/",
+        "websiteUrl": "https://mediagoblin.org",
+        "stars": null,
+        "iconPath": null
+      }
+    ]
+  },
+  {
+    "proprietaryName": "Zoom",
+    "proprietaryUrl": "https://zoom.us/",
+    "category": "Video Conferencing",
+    "alternatives": [
+      {
+        "name": "Jitsi",
+        "description": "Video conferences platform and SDK",
+        "githubRepo": "jitsi/jitsi-meet",
+        "websiteUrl": "https://jitsi.org/meet",
+        "stars": "jitsi/jitsi-meet",
+        "iconPath": "/icons/oss-alt/jitsi.png"
+      }
+    ]
+  }
+]

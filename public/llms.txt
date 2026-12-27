@@ -1,0 +1,21 @@
+# Ossium
+
+Ossium is a free, MIT-licensed web application for discovering open-source repositories, contribution issues, GSoC organizations, OSS programs, bounties, and community resources.
+
+## Current features
+
+- Repository and issue discovery: https://ossium.in/home
+- Trending repositories: https://ossium.in/home/trending
+- GSoC organizations: https://ossium.in/home/gsoc
+- OSS programs: https://ossium.in/home/oss-programs
+- Bounties: https://ossium.in/home/bounties
+- Community forum: https://ossium.in/home/forum
+- Repo Analyzer: https://ossium.in/home/repo-analyzer
+
+Ossium has no paid plans. Account sign-in is required for personalized features. The application source is available under the MIT License.
+
+## Machine-readable resources
+
+- Full product and article export: https://ossium.in/llms-full.txt
+- Public API catalog: https://ossium.in/.well-known/api-catalog
+- OpenAPI description: https://ossium.in/openapi.json

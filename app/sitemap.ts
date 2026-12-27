@@ -1,0 +1,205 @@
+import type { MetadataRoute } from 'next';
+import { APP_URL } from '@/lib/constants';
+
+export default function sitemap(): MetadataRoute.Sitemap {
+    return [
+        {
+            url: APP_URL,
+            lastModified: new Date(),
+            changeFrequency: 'monthly',
+            priority: 1,
+        },
+        {
+            url: `${APP_URL}/home`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly',
+            priority: 0.8,
+        },
+        {
+            url: `${APP_URL}/.well-known/api-catalog`,
+            lastModified: new Date(),
+            changeFrequency: "weekly" as const,
+            priority: 0.5,
+        },
+        {
+            url: `${APP_URL}/openapi.json`,
+            lastModified: new Date(),
+            changeFrequency: "weekly" as const,
+            priority: 0.45,
+        },
+        {
+            url: `${APP_URL}/api/health`,
+            lastModified: new Date(),
+            changeFrequency: "daily" as const,
+            priority: 0.3,
+        },
+        {
+            url: `${APP_URL}/.well-known/openid-configuration`,
+            lastModified: new Date(),
+            changeFrequency: "monthly" as const,
+            priority: 0.4,
+        },
+        {
+            url: `${APP_URL}/.well-known/oauth-authorization-server`,
+            lastModified: new Date(),
+            changeFrequency: "monthly" as const,
+            priority: 0.4,
+        },
+        {
+            url: `${APP_URL}/.well-known/jwks.json`,
+            lastModified: new Date(),
+            changeFrequency: "monthly" as const,
+            priority: 0.35,
+        },
+        {
+            url: `${APP_URL}/.well-known/oauth-protected-resource`,
+            lastModified: new Date(),
+            changeFrequency: "monthly" as const,
+            priority: 0.4,
+        },
+        {
+            url: `${APP_URL}/auth.md`,
+            lastModified: new Date(),
+            changeFrequency: "monthly" as const,
+            priority: 0.45,
+        },
+        {
+            url: `${APP_URL}/.well-known/mcp/server-card.json`,
+            lastModified: new Date(),
+            changeFrequency: "monthly" as const,
+            priority: 0.45,
+        },
+        {
+            url: `${APP_URL}/.well-known/mcp.json`,
+            lastModified: new Date(),
+            changeFrequency: "monthly" as const,
+            priority: 0.4,
+        },
+        {
+            url: `${APP_URL}/.well-known/agent-skills/index.json`,
+            lastModified: new Date(),
+            changeFrequency: "weekly" as const,
+            priority: 0.45,
+        },
+        {
+            url: `${APP_URL}/llms.txt`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.4,
+        },
+        {
+            url: `${APP_URL}/llms-full.txt`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.45,
+        },
+        {
+            url: `${APP_URL}/ai.txt`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.4,
+        },
+        {
+            url: `${APP_URL}/auth`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.5,
+        },
+        {
+            url: `${APP_URL}/home/gsoc`,
+            lastModified: new Date(),
+            changeFrequency: 'yearly',
+            priority: 0.5,
+        },
+        {
+            url: `${APP_URL}/home/trending`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.5,
+        },
+        {
+            url: `${APP_URL}/home/curated-guide`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly',
+            priority: 0.55,
+        },
+        {
+            url: `${APP_URL}/home/web3`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.55,
+        },
+        {
+            url: `${APP_URL}/home/issues`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.5,
+        },
+        {
+            url: `${APP_URL}/home/contributors`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.5,
+        },
+        {
+            url: `${APP_URL}/home/bounties`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.5,
+        },
+        {
+            url: `${APP_URL}/home/resources`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly',
+            priority: 0.4,
+        },
+        {
+            url: `${APP_URL}/home/forum`,
+            lastModified: new Date(),
+            changeFrequency: 'daily',
+            priority: 0.4,
+        },
+        {
+            url: `${APP_URL}/eligibility`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly',
+            priority: 0.4,
+        },
+        {
+            url: `${APP_URL}/about`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly',
+            priority: 0.6,
+        },
+        {
+            url: `${APP_URL}/brand`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly',
+            priority: 0.55,
+        },
+        {
+            url: `${APP_URL}/oss-perks`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly',
+            priority: 0.65,
+        },
+        {
+            url: `${APP_URL}/privacy`,
+            lastModified: new Date(),
+            changeFrequency: 'yearly',
+            priority: 0.5,
+        },
+        {
+            url: `${APP_URL}/terms`,
+            lastModified: new Date(),
+            changeFrequency: 'yearly',
+            priority: 0.5,
+        },
+        {
+            url: `${APP_URL}/contact`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly',
+            priority: 0.5,
+        },
+    ];
+}
