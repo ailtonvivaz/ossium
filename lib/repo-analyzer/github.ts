@@ -4,6 +4,7 @@ import { MAX_TREE_ITEMS, MAX_FILE_TREE_DEPTH } from "./constants";
 import {
   metadataCache,
   treeCache,
+  importantPathsCache,
   branchesCache,
   filesCache,
 } from "./server-cache";
@@ -323,6 +324,20 @@ export async function fetchRepoTree(
 
       if (response.ok) {
         const data: GitHubTreeResponse = await response.json();
+
+        // Record these before the tree is capped below, or large repos would
+        // lose root files such as package.json. A tree truncated by GitHub
+        // can't prove that a file is missing, so skip it.
+        if (!data.truncated) {
+          const blobPaths = new Set<string>();
+          for (const item of data.tree) {
+            if (item.type === "blob") blobPaths.add(item.path);
+          }
+          importantPathsCache.set(
+            cacheKey,
+            IMPORTANT_FILES.filter((file) => blobPaths.has(file)),
+          );
+        }
 
         // Filter and limit in single pass
         const filteredItems: GitHubTreeItem[] = [];
@@ -662,8 +677,13 @@ export async function fetchImportantFiles(
   const maxTotalSize = 200000; // 200KB total (doubled from 100KB)
   const maxFileSize = 12000; // 12KB per file (increased from 8KB)
 
-  // Build the full file list: known important files + discovered source files
-  const allFiles = [...IMPORTANT_FILES];
+  // Build the full file list: known important files + discovered source files.
+  // Only request files that exist: a 404 still counts toward the Workers
+  // subrequest limit (50 per invocation on the free plan).
+  const existingFiles = importantPathsCache.get(
+    `${owner}/${repo}:${branch || "_default"}`,
+  );
+  const allFiles = [...(existingFiles ?? IMPORTANT_FILES)];
   if (tree) {
     const discovered = discoverSourceFiles(tree, 15);
     for (const file of discovered) {
