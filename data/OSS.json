@@ -2156,6 +2156,13 @@
     "overrideLogo": "no"
   },
   {
+    "logo": "https://github.com/serveroshq.png",
+    "company": "ServerOS",
+    "repo": "serveroshq/panel",
+    "category": "devops",
+    "overrideLogo": "no"
+  },
+  {
     "logo": "https://github.com/UPC.png",
     "company": "ravada",
     "repo": "UPC/ravada",

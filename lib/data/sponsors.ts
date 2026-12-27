@@ -26,10 +26,10 @@ export const sponsors: Sponsor[] = [
     description: "Serverless Data",
   },
   {
-    name: "Cloudflare",
-    url: "https://cloudflare.com/?ref=ossium.in",
-    logo: "https://thesvg.org/icons/cloudflare/default.svg",
-    description: "Edge Network",
+    name: "ServerOS",
+    url: "https://serveros.com/?utm_source=ossium.in&utm_medium=referral&utm_campaign=serveros_sponsor",
+    logo: "https://avatars.githubusercontent.com/u/300786045?v=4",
+    description: "Infrastructure Sponsor",
   },
   {
     name: "Your company",
