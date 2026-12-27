@@ -1,7 +1,9 @@
 "use client";
 
+import { Github } from "@/components/brand-icons";
 import Container from "@/components/ui/Container";
 import { signOut } from "@/lib/auth-client";
+import { OSS_REPO_URL } from "@/lib/constants";
 import { datasite } from "@/lib/datasite";
 import DashedFrame, {
   DashedEdge,
@@ -911,7 +913,7 @@ export default function Navbar() {
   const cta = (label: string, href: string) => (
     <Link
       href={href}
-      className="inline-flex items-center justify-center px-3 sm:px-4 py-1 h-[26px] sm:h-[28px] rounded-full bg-[#D6D6D6] text-black text-xs sm:text-sm font-semibold hover:bg-[#E5E5E5] transition-colors duration-200"
+      className="inline-flex shrink-0 items-center justify-center whitespace-nowrap px-3 sm:px-4 py-1 h-[26px] sm:h-[28px] rounded-full bg-[#D6D6D6] text-black text-xs sm:text-sm font-semibold hover:bg-[#E5E5E5] transition-colors duration-200"
     >
       {label}
     </Link>
@@ -980,6 +982,20 @@ export default function Navbar() {
 
             {/* Right — CTA + mobile toggle */}
             <div className="flex flex-1 items-center justify-end gap-1.5 sm:gap-2 shrink-0">
+              <a
+                href={OSS_REPO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Give Ossium a star on GitHub"
+                aria-label="Give Ossium a star on GitHub"
+                className="hidden min-[360px]:inline-flex h-[26px] sm:h-[28px] items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-[#3a3a3a] bg-[#151617] px-2 sm:px-3 text-neutral-300 transition-colors duration-200 hover:border-[#4a4a4a] hover:bg-[#1c1d1f] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0E0F10]"
+              >
+                <Github className="h-3.5 w-3.5 shrink-0" aria-hidden />
+                <span className="hidden min-[390px]:inline text-xs sm:text-sm font-medium">
+                  Give a star
+                </span>
+              </a>
+
               {isPending ? (
                 <div className="inline-flex items-center justify-center px-3 h-8">
                   <span className="animate-spin h-3 w-3 border-2 border-white/30 border-t-white rounded-full block" />

@@ -3,6 +3,7 @@
 import Container, { SECTION_Y } from "@/components/ui/Container";
 import DashedFrame, { DashedRule } from "@/components/landing/DashedFrame";
 import SectionHeading from "@/components/landing/SectionHeading";
+import { OSS_REPO_URL } from "@/lib/constants";
 import { ChevronDown } from "lucide-react";
 import { useState, type ReactNode } from "react";
 
@@ -23,6 +24,24 @@ const faqs: { question: string; answer: ReactNode }[] = [
     question: "Is Ossium really free?",
     answer:
       "Yes. Ossium is free to use. You don't need an account to explore projects; sign in for personalized features.",
+  },
+  {
+    question: "Is Ossium open source?",
+    answer: (
+      <>
+        Yes. Ossium is open source under the MIT license. You can read the code,
+        report issues, and contribute on{" "}
+        <a
+          href={OSS_REPO_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-neutral-200 underline underline-offset-2 hover:text-white"
+        >
+          GitHub
+        </a>
+        . If Ossium is useful to you, give the repository a star.
+      </>
+    ),
   },
   {
     question: "How does Ossium rank or recommend projects?",

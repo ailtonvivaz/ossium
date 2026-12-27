@@ -17,6 +17,10 @@ export const SOCIAL_URLS = {
   linkedin: "https://www.linkedin.com/company/mxcorpin",
 } as const;
 
+/** Public source repository (MIT licensed). */
+export const OSS_REPO_URL = "https://github.com/ig-imanish/ossium";
+export const OSS_CONTRIBUTING_URL = `${OSS_REPO_URL}/blob/main/CONTRIBUTING.md`;
+
 export const API_ENDPOINTS = {
   contributors: "/api/contributors",
   profile: "/api/profile",

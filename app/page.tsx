@@ -4,6 +4,7 @@ import Features from "@/components/landing/Features";
 import Footer from "@/components/landing/Footer";
 import Hero from "@/components/landing/Hero";
 import Navbar from "@/components/landing/Navbar";
+import OpenSource from "@/components/landing/OpenSource";
 import Testimonials from "@/components/landing/Testimonials";
 import { APP_CONFIG, APP_URL } from "@/lib/constants";
 import type { Metadata } from "next";
@@ -90,6 +91,7 @@ export default function Home() {
       <Hero />
       <Features />
       <Testimonials />
+      <OpenSource />
       <FAQ />
       <CtaCard />
       <Footer />

@@ -5,6 +5,7 @@ import DashedFrame, {
   DashedRule,
 } from "@/components/landing/DashedFrame";
 import { cn } from "@/lib/utils";
+import { OSS_CONTRIBUTING_URL, OSS_REPO_URL } from "@/lib/constants";
 import { ExternalLink } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -122,6 +123,8 @@ const navColumns = [
   {
     title: "Developers",
     links: [
+      { label: "Source Code", href: OSS_REPO_URL },
+      { label: "Contributing", href: OSS_CONTRIBUTING_URL },
       { label: "llms.txt", href: "/llms.txt" },
       { label: "llms-full.txt", href: "/llms-full.txt" },
       { label: "robots.txt", href: "/robots.txt" },

@@ -3,8 +3,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { Github } from "@/components/brand-icons";
 import Container, { SECTION_Y_BOTTOM } from "@/components/ui/Container";
 import DashedFrame, { DashedEdge } from "@/components/landing/DashedFrame";
+import { OSS_REPO_URL } from "@/lib/constants";
 import { sponsors } from "@/lib/data/sponsors";
 
 /**
@@ -29,6 +31,30 @@ export default function Hero() {
       <div className="absolute inset-x-0 bottom-0 h-16 sm:h-24 md:h-32 bg-gradient-to-t from-[#0E0F10] via-[#0E0F10]/80 to-transparent z-[1] pointer-events-none" />
 
       <Container className="relative flex flex-col items-center pt-16 sm:pt-20 md:pt-28 lg:pt-32">
+        {/* 1. Badge — open source */}
+        <div className="relative z-10 mb-5 sm:mb-6 md:mb-7 animate-fadeIn">
+          <a
+            href={OSS_REPO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex h-7 items-center gap-2 whitespace-nowrap rounded-md border border-[#3a3a3a] bg-[#0e0f10] px-3 text-xs sm:text-[13px] text-neutral-400 transition-colors duration-200 hover:border-[#4a4a4a] hover:text-neutral-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0E0F10]"
+          >
+            <Github
+              className="h-3.5 w-3.5 shrink-0 text-neutral-300"
+              aria-hidden
+            />
+            <span className="tracking-wide">Ossium is open source</span>
+            <span aria-hidden className="h-3.5 w-px bg-[#3a3a3a]" />
+            <span className="font-medium text-[#E5E5E5] transition-colors group-hover:text-white">
+              Give a star
+            </span>
+            <ArrowUpRight
+              className="h-3.5 w-3.5 shrink-0 text-neutral-500 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-neutral-300"
+              aria-hidden
+            />
+          </a>
+        </div>
+
         {/* 2. Heading */}
         <div className="relative z-10 text-center max-w-4xl mx-auto mb-3 sm:mb-4 md:mb-5 lg:mb-6 animate-fadeIn animation-delay-100 px-1">
           <h1
