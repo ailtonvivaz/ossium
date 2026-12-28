@@ -76,6 +76,26 @@ async function testAnalyzerRequests() {
   assert.ok(truncated.read.includes('README.md'));
   assert.ok(truncated.read.includes('package.json'));
   assert.ok(truncated.read.some((file) => sources.includes(file)));
+
+  // A truncated tree can list enough lower-priority important files to fill
+  // the budget while omitting an existing run manifest.
+  const lowerPriority = [
+    'tsconfig.json', 'pnpm-workspace.yaml', 'next.config.js', 'next.config.ts',
+    'next.config.mjs', 'vite.config.ts', 'vite.config.js', 'nuxt.config.ts',
+    'angular.json', 'svelte.config.js', 'astro.config.mjs', 'remix.config.js',
+    'tailwind.config.js', 'tailwind.config.ts', 'eslint.config.js',
+    '.eslintrc.js', '.eslintrc.json', 'biome.json', '.prettierrc',
+    '.prettierrc.json', 'prisma/schema.prisma', 'docker-compose.yml',
+    'docker-compose.yaml', 'compose.yml', 'Dockerfile', 'requirements.txt',
+    'pyproject.toml', 'setup.py', 'Pipfile', 'environment.yml', 'manage.py',
+    'Cargo.toml', 'go.mod', 'pom.xml', 'build.gradle',
+  ];
+  const crowded = await analyzeFakeRepo(
+    'crowded-truncated',
+    ['package.json', ...lowerPriority],
+    lowerPriority,
+  );
+  assert.ok(crowded.read.includes('package.json'));
 }
 
 testAnalyzerRequests().then(() => {

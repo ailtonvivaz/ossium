@@ -686,14 +686,16 @@ export async function fetchImportantFiles(
   const discovered = tree ? discoverSourceFiles(tree, 15) : [];
   const unverified = importantPaths?.complete
     ? []
-    : IMPORTANT_FILES.filter((file) => !existing.includes(file)).slice(
-        0,
-        Math.max(0, MAX_FILE_REQUESTS - existing.length - discovered.length),
-      );
-  const allFiles = [...existing, ...unverified, ...discovered].slice(
-    0,
-    MAX_FILE_REQUESTS,
-  );
+    : IMPORTANT_FILES.filter((file) => !existing.includes(file));
+  // A truncated tree may omit a run manifest even when many lower-priority
+  // files were listed. Keep room to probe the first few missing candidates.
+  const priorityProbes = unverified.slice(0, 8);
+  const allFiles = [
+    ...priorityProbes,
+    ...existing,
+    ...discovered,
+    ...unverified.slice(priorityProbes.length),
+  ].slice(0, MAX_FILE_REQUESTS);
 
   const fetchFile = async (
     file: string,
