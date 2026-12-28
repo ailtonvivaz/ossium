@@ -23,7 +23,7 @@ interface GitHubPR {
     user?: {
         login: string;
         avatar_url: string;
-    };
+    } | null;
 }
 
 interface GitHubIssue {
@@ -38,7 +38,47 @@ interface GitHubIssue {
     user?: {
         login: string;
         avatar_url: string;
-    };
+    } | null;
+}
+
+async function mapWithConcurrency<T, R>(
+    items: readonly T[],
+    concurrency: number,
+    mapper: (item: T, index: number) => Promise<R>
+): Promise<R[]> {
+    const results = new Array<R>(items.length);
+    let nextIndex = 0;
+
+    const workers = Array.from({ length: Math.min(concurrency, items.length) }, async () => {
+        while (true) {
+            const index = nextIndex++;
+            if (index >= items.length) return;
+            results[index] = await mapper(items[index]!, index);
+        }
+    });
+
+    await Promise.all(workers);
+    return results;
+}
+
+function logSyncError(operation: string, error: unknown): string {
+    const errorId = randomUUID();
+    const cause = error instanceof Error && error.cause instanceof Error
+        ? error.cause
+        : null;
+    const causeCode = cause && 'code' in cause && typeof cause.code === 'string'
+        ? cause.code
+        : undefined;
+
+    // Drizzle's wrapped error includes SQL and bound parameters. Keep logs
+    // limited to safe metadata so account IDs and query values are not exposed.
+    console.error(`GitHub sync ${operation} failed`, {
+        errorId,
+        errorName: error instanceof Error ? error.name : 'UnknownError',
+        causeName: cause?.name,
+        causeCode,
+    });
+    return errorId;
 }
 
 async function fetchGitHubData(username: string, tokens: string[]) {
@@ -50,54 +90,79 @@ async function fetchGitHubData(username: string, tokens: string[]) {
     };
 
     // Fetch user's PRs (created by them)
-    const prsResponse = await fetch(
-        `https://api.github.com/search/issues?q=author:${username}+type:pr&per_page=100&sort=created&order=desc`,
-        { headers }
-    );
+    const [prsResponse, issuesResponse] = await Promise.all([
+        fetch(
+            `https://api.github.com/search/issues?q=author:${username}+type:pr&per_page=100&sort=created&order=desc`,
+            { headers, signal: AbortSignal.timeout(15_000) }
+        ),
+        fetch(
+            `https://api.github.com/search/issues?q=author:${username}+type:issue&per_page=100&sort=created&order=desc`,
+            { headers, signal: AbortSignal.timeout(15_000) }
+        ),
+    ]);
 
     if (!prsResponse.ok) {
         throw new Error(`GitHub API error: ${prsResponse.statusText}`);
     }
-
-    const prsData = await prsResponse.json();
-    const prItems = prsData.items || [];
-
-    // Fetch detailed info for each PR to get additions/deletions
-    const detailedPRs: GitHubPR[] = [];
-    for (const pr of prItems.slice(0, 50)) { // Limit to recent 50 PRs to avoid rate limits
-        const prUrl = pr.pull_request.url;
-        const prResponse = await fetch(prUrl, { headers });
-        if (prResponse.ok) {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            const prDetail: any = await prResponse.json();
-            detailedPRs.push({
-                number: prDetail.number,
-                state: prDetail.state,
-                title: prDetail.title,
-                html_url: prDetail.html_url,
-                created_at: prDetail.created_at,
-                merged_at: prDetail.merged_at,
-                additions: prDetail.additions || 0,
-                deletions: prDetail.deletions || 0,
-                commits: prDetail.commits || 0,
-                changed_files: prDetail.changed_files || 0,
-                labels: prDetail.labels || [],
-                user: prDetail.user || null
-            });
-        }
-    }
-
-    // Fetch user's issues (created by them)
-    const issuesResponse = await fetch(
-        `https://api.github.com/search/issues?q=author:${username}+type:issue&per_page=100&sort=created&order=desc`,
-        { headers }
-    );
-
     if (!issuesResponse.ok) {
         throw new Error(`GitHub API error: ${issuesResponse.statusText}`);
     }
 
-    const issuesData = await issuesResponse.json();
+    const [prsData, issuesData] = await Promise.all([
+        prsResponse.json() as Promise<{ items?: Array<{ pull_request?: { url?: string } }> }>,
+        issuesResponse.json() as Promise<{ items?: Array<{
+            number: number;
+            state: string;
+            title: string;
+            html_url: string;
+            created_at: string;
+            closed_at: string | null;
+            comments?: number;
+            labels?: Array<{ name: string }>;
+            user?: GitHubIssue['user'];
+        }> }>,
+    ]);
+    const prItems = prsData.items || [];
+
+    // Fetch details concurrently but cap fanout to keep syncs quick without
+    // exhausting GitHub's API rate limit.
+    const detailedPRResults: Array<GitHubPR | null> = await mapWithConcurrency(prItems.slice(0, 50), 8, async (pr): Promise<GitHubPR | null> => {
+        const prUrl = pr.pull_request?.url;
+        if (!prUrl) return null;
+        const prResponse = await fetch(prUrl, { headers, signal: AbortSignal.timeout(15_000) });
+        if (!prResponse.ok) return null;
+
+        const prDetail = await prResponse.json() as {
+            number: number;
+            state: string;
+            title: string;
+            html_url: string;
+            created_at: string;
+            merged_at: string | null;
+            additions?: number;
+            deletions?: number;
+            commits?: number;
+            changed_files?: number;
+            labels?: Array<{ name: string }>;
+            user?: GitHubPR['user'];
+        };
+        return {
+            number: prDetail.number,
+            state: prDetail.state,
+            title: prDetail.title,
+            html_url: prDetail.html_url,
+            created_at: prDetail.created_at,
+            merged_at: prDetail.merged_at,
+            additions: prDetail.additions || 0,
+            deletions: prDetail.deletions || 0,
+            commits: prDetail.commits || 0,
+            changed_files: prDetail.changed_files || 0,
+            labels: prDetail.labels || [],
+            user: prDetail.user || null
+        } satisfies GitHubPR;
+    });
+    const detailedPRs = detailedPRResults.filter((pr): pr is GitHubPR => pr !== null);
+
     const issues: GitHubIssue[] = (issuesData.items || []).map((issue: {
         number: number;
         state: string;
@@ -107,10 +172,7 @@ async function fetchGitHubData(username: string, tokens: string[]) {
         closed_at: string | null;
         comments?: number;
         labels?: Array<{ name: string }>;
-        user?: {
-            login: string;
-            avatar_url: string;
-        };
+        user?: GitHubIssue['user'];
     }) => ({
         number: issue.number,
         state: issue.state,
@@ -262,6 +324,20 @@ export async function POST(request: NextRequest) {
             .orderBy(desc(trackedPr.createdAt))
             .limit(50);
 
+        // Repository metadata is used only for merged PR validation. Cache it
+        // once per repository and fetch distinct repositories concurrently.
+        const mergedRepositories = Array.from(new Set(prs
+            .filter(pr => pr.merged_at)
+            .map(pr => pr.html_url.replace('https://github.com/', '').split('/pull/')[0])
+            .filter(repo => repo.includes('/'))));
+        const repositoryData = new Map<string, Awaited<ReturnType<typeof fetchRepoData>>>();
+        await mapWithConcurrency(mergedRepositories, 8, async (repo) => {
+            const [repoOwner, repoName] = repo.split('/');
+            if (repoOwner && repoName) {
+                repositoryData.set(repo, await fetchRepoData(repoOwner, repoName, token));
+            }
+        });
+
         // Save PRs to trackedPr table
         for (const pr of prs) {
             try {
@@ -298,7 +374,7 @@ export async function POST(request: NextRequest) {
                     .limit(1);
 
                 // Validate PR for leaderboard
-                const repoData = token ? await fetchRepoData(repoOwner, repoName, token) : null;
+                const repoData = repositoryData.get(`${repoOwner}/${repoName}`) || null;
                 const validationResult = await validatePRForLeaderboard({
                     repoOwner,
                     repoName,
@@ -377,7 +453,7 @@ export async function POST(request: NextRequest) {
                     });
                 }
             } catch (prError) {
-                console.error(`Error processing PR ${pr?.number || 'unknown'}:`, prError);
+                logSyncError('PR processing', prError);
                 // Continue with next PR instead of failing entire sync
                 continue;
             }
@@ -469,7 +545,7 @@ export async function POST(request: NextRequest) {
                         });
                     }
                 } catch (issueError) {
-                    console.error(`Error processing issue ${issue?.number || 'unknown'}:`, issueError);
+                    logSyncError('issue processing', issueError);
                     // Continue with next issue instead of failing entire sync
                 }
             }),
@@ -558,9 +634,12 @@ export async function POST(request: NextRequest) {
             message: `Successfully synced ${prs.length} PRs and ${issues.length} issues from GitHub`
         });
     } catch (error) {
-        console.error('Error syncing GitHub data:', error);
+        const errorId = logSyncError('request', error);
         return NextResponse.json(
-            { error: error instanceof Error ? error.message : 'Failed to sync GitHub data' },
+            {
+                error: 'GitHub sync failed. Please try again later.',
+                errorId,
+            },
             { status: 500 }
         );
     }
