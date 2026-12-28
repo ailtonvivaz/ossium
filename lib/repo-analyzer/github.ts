@@ -1,6 +1,10 @@
 import { FileNode, FileStats, RepoMetadata, BranchInfo } from "./types";
 import { getLanguageFromExtension, getFileExtension } from "./utils";
-import { MAX_TREE_ITEMS, MAX_FILE_TREE_DEPTH } from "./constants";
+import {
+  MAX_FILE_REQUESTS,
+  MAX_FILE_TREE_DEPTH,
+  MAX_TREE_ITEMS,
+} from "./constants";
 import {
   metadataCache,
   treeCache,
@@ -326,18 +330,15 @@ export async function fetchRepoTree(
         const data: GitHubTreeResponse = await response.json();
 
         // Record these before the tree is capped below, or large repos would
-        // lose root files such as package.json. A tree truncated by GitHub
-        // can't prove that a file is missing, so skip it.
-        if (!data.truncated) {
-          const blobPaths = new Set<string>();
-          for (const item of data.tree) {
-            if (item.type === "blob") blobPaths.add(item.path);
-          }
-          importantPathsCache.set(
-            cacheKey,
-            IMPORTANT_FILES.filter((file) => blobPaths.has(file)),
-          );
+        // lose root files such as package.json.
+        const blobPaths = new Set<string>();
+        for (const item of data.tree) {
+          if (item.type === "blob") blobPaths.add(item.path);
         }
+        importantPathsCache.set(cacheKey, {
+          existing: IMPORTANT_FILES.filter((file) => blobPaths.has(file)),
+          complete: !data.truncated,
+        });
 
         // Filter and limit in single pass
         const filteredItems: GitHubTreeItem[] = [];
@@ -533,14 +534,11 @@ const IMPORTANT_FILES = [
   "src/main.cpp",
   "src/main.c",
   "include/types.h",
-  "CMakeLists.txt",
   "SConstruct",
   "SCsub",
   // Source files — Java/Kotlin
   "src/main/java/Main.java",
-  "build.gradle.kts",
   // Ruby
-  "Gemfile",
   "config/routes.rb",
   "app/controllers/application_controller.rb",
 ];
@@ -677,21 +675,25 @@ export async function fetchImportantFiles(
   const maxTotalSize = 200000; // 200KB total (doubled from 100KB)
   const maxFileSize = 12000; // 12KB per file (increased from 8KB)
 
-  // Build the full file list: known important files + discovered source files.
-  // Only request files that exist: a 404 still counts toward the Workers
-  // subrequest limit (50 per invocation on the free plan).
-  const existingFiles = importantPathsCache.get(
+  // Build the file list: important files in the tree + discovered source files.
+  // A 404 still counts toward the Workers subrequest limit, so files that
+  // aren't in the tree are only tried when the tree is incomplete, in priority
+  // order, with whatever is left of the request budget.
+  const importantPaths = importantPathsCache.get(
     `${owner}/${repo}:${branch || "_default"}`,
   );
-  const allFiles = [...(existingFiles ?? IMPORTANT_FILES)];
-  if (tree) {
-    const discovered = discoverSourceFiles(tree, 15);
-    for (const file of discovered) {
-      if (!allFiles.includes(file)) {
-        allFiles.push(file);
-      }
-    }
-  }
+  const existing = importantPaths?.existing ?? [];
+  const discovered = tree ? discoverSourceFiles(tree, 15) : [];
+  const unverified = importantPaths?.complete
+    ? []
+    : IMPORTANT_FILES.filter((file) => !existing.includes(file)).slice(
+        0,
+        Math.max(0, MAX_FILE_REQUESTS - existing.length - discovered.length),
+      );
+  const allFiles = [...existing, ...unverified, ...discovered].slice(
+    0,
+    MAX_FILE_REQUESTS,
+  );
 
   const fetchFile = async (
     file: string,
