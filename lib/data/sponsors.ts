@@ -20,10 +20,10 @@ export const sponsors: Sponsor[] = [
     description: "Database",
   },
   {
-    name: "Upstash",
-    url: "https://upstash.com/?ref=ossium.in",
-    logo: "https://thesvg.org/icons/upstash/default.svg",
-    description: "Serverless Data",
+    name: "DataSite",
+    url: "https://datasite.sh/?utm_source=ossium.in&utm_medium=referral&utm_campaign=datasite_sponsor",
+    logo: "https://docs.datasite.sh/mintlify-assets/_mintlify/favicons/datasite/zB7qEvIsHjQcAoyt/_generated/favicon/android-chrome-192x192.png",
+    description: "Analytics Sponsor",
   },
   {
     name: "ServerOS",
