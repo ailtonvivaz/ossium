@@ -437,15 +437,21 @@ function SettingsContent() {
 
   const handleSync = useCallback(async () => {
     setSyncing(true);
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), 60_000);
 
     try {
       const response = await fetch('/api/user/sync', {
-        method: 'POST'
+        method: 'POST',
+        signal: controller.signal,
       });
 
       if (!response.ok) {
         const errorData = await response.json().catch(() => ({ error: 'Unknown error' }));
-        throw new Error(errorData.error || `Sync failed with status ${response.status}`);
+        const reference = typeof errorData.errorId === 'string'
+          ? ` (reference: ${errorData.errorId})`
+          : '';
+        throw new Error(`${errorData.error || `Sync failed with status ${response.status}`}${reference}`);
       }
 
       const result = await response.json();
@@ -454,8 +460,13 @@ function SettingsContent() {
       await fetchUserData({ force: true });
     } catch (error) {
       console.error('Error syncing GitHub data:', error);
-      toast.error(error instanceof Error ? `Failed to sync: ${error.message}` : 'Failed to sync GitHub data');
+      if (controller.signal.aborted) {
+        toast.error('GitHub sync is taking too long. It may still finish in the background; wait before trying again.');
+      } else {
+        toast.error(error instanceof Error ? `Failed to sync: ${error.message}` : 'Failed to sync GitHub data');
+      }
     } finally {
+      window.clearTimeout(timeoutId);
       setSyncing(false);
     }
   }, [fetchUserData]);

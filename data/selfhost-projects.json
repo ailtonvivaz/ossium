@@ -2198,5 +2198,16 @@
     "demoUrl": null,
     "iconPath": "/icons/selfhost/isso.png",
     "license": "MIT"
+  },
+  {
+    "name": "ServerOS",
+    "slug": "serveros",
+    "description": "Self-hosted panel for managing Linux servers, deployments, monitoring, updates, and backups",
+    "category": "Server Management",
+    "websiteUrl": "https://serveros.com/",
+    "sourceCodeUrl": "https://github.com/serveroshq/panel",
+    "demoUrl": null,
+    "iconPath": "https://avatars.githubusercontent.com/u/300786045?v=4",
+    "license": "AGPL-3.0"
   }
 ]
